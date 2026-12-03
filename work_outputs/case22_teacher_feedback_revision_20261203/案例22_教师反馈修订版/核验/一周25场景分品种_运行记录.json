@@ -1,0 +1,2002 @@
+[
+  {
+    "scenario": "P10_MTTR480",
+    "replication": 1,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 14.6863414
+  },
+  {
+    "scenario": "P02_Arrival15",
+    "replication": 1,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 16.8474396
+  },
+  {
+    "scenario": "P08_MTBF12000",
+    "replication": 1,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 19.0555197
+  },
+  {
+    "scenario": "P07_MTBF3000",
+    "replication": 1,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 21.3407814
+  },
+  {
+    "scenario": "P11_AddM4",
+    "replication": 1,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 22.6967039
+  },
+  {
+    "scenario": "P06_NoSetup",
+    "replication": 1,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 23.8418929
+  },
+  {
+    "scenario": "P05_Setup7p5",
+    "replication": 1,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 25.0086281
+  },
+  {
+    "scenario": "P03_Buffer25",
+    "replication": 1,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 26.0925567
+  },
+  {
+    "scenario": "P09_MTTR120",
+    "replication": 1,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 26.8840987
+  },
+  {
+    "scenario": "P04_Buffer100",
+    "replication": 1,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 29.3166319
+  },
+  {
+    "scenario": "P00_Base",
+    "replication": 1,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 30.7367575
+  },
+  {
+    "scenario": "R03_Age120",
+    "replication": 1,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 32.6682648
+  },
+  {
+    "scenario": "R02_Age60",
+    "replication": 1,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 33.8904422
+  },
+  {
+    "scenario": "P12_NoFailure",
+    "replication": 1,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 35.4027658
+  },
+  {
+    "scenario": "P01_Arrival7p5",
+    "replication": 1,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 38.0389139
+  },
+  {
+    "scenario": "R01_SameFamily",
+    "replication": 1,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 40.1062058
+  },
+  {
+    "scenario": "R08_Buffer_Age",
+    "replication": 1,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 22.3303038
+  },
+  {
+    "scenario": "R07_Buffer_Same",
+    "replication": 1,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 24.8635685
+  },
+  {
+    "scenario": "R12_M4_Age",
+    "replication": 1,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 21.02855
+  },
+  {
+    "scenario": "R10_Setup_Age",
+    "replication": 1,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 24.7232712
+  },
+  {
+    "scenario": "P00_Base",
+    "replication": 2,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 22.310087
+  },
+  {
+    "scenario": "P02_Arrival15",
+    "replication": 2,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 21.2214046
+  },
+  {
+    "scenario": "R09_Setup_Same",
+    "replication": 1,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 32.9946058
+  },
+  {
+    "scenario": "R11_M4_Same",
+    "replication": 1,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 32.7291149
+  },
+  {
+    "scenario": "R04_Age240",
+    "replication": 1,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 45.5883661
+  },
+  {
+    "scenario": "P03_Buffer25",
+    "replication": 2,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 28.3734257
+  },
+  {
+    "scenario": "P01_Arrival7p5",
+    "replication": 2,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 32.8270564
+  },
+  {
+    "scenario": "R06_Load_Age",
+    "replication": 1,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 45.9992554
+  },
+  {
+    "scenario": "P05_Setup7p5",
+    "replication": 2,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 31.8339262
+  },
+  {
+    "scenario": "R05_Load_Same",
+    "replication": 1,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 54.614806
+  },
+  {
+    "scenario": "P04_Buffer100",
+    "replication": 2,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 38.2613792
+  },
+  {
+    "scenario": "P06_NoSetup",
+    "replication": 2,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 36.3443885
+  },
+  {
+    "scenario": "P11_AddM4",
+    "replication": 2,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 26.5389268
+  },
+  {
+    "scenario": "P10_MTTR480",
+    "replication": 2,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 29.3104334
+  },
+  {
+    "scenario": "P12_NoFailure",
+    "replication": 2,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 26.2933452
+  },
+  {
+    "scenario": "P08_MTBF12000",
+    "replication": 2,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 34.823681
+  },
+  {
+    "scenario": "P07_MTBF3000",
+    "replication": 2,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 36.6809997
+  },
+  {
+    "scenario": "P09_MTTR120",
+    "replication": 2,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 34.428422
+  },
+  {
+    "scenario": "R02_Age60",
+    "replication": 2,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 25.7634635
+  },
+  {
+    "scenario": "R01_SameFamily",
+    "replication": 2,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 29.1271311
+  },
+  {
+    "scenario": "R03_Age120",
+    "replication": 2,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 27.3953661
+  },
+  {
+    "scenario": "R04_Age240",
+    "replication": 2,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 26.1675335
+  },
+  {
+    "scenario": "R07_Buffer_Same",
+    "replication": 2,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 21.3533277
+  },
+  {
+    "scenario": "P02_Arrival15",
+    "replication": 3,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 10.435705
+  },
+  {
+    "scenario": "R08_Buffer_Age",
+    "replication": 2,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 21.6271924
+  },
+  {
+    "scenario": "R05_Load_Same",
+    "replication": 2,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 30.4866731
+  },
+  {
+    "scenario": "R06_Load_Age",
+    "replication": 2,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 30.7332138
+  },
+  {
+    "scenario": "P03_Buffer25",
+    "replication": 3,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 14.160865
+  },
+  {
+    "scenario": "P00_Base",
+    "replication": 3,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 19.1970771
+  },
+  {
+    "scenario": "R12_M4_Age",
+    "replication": 2,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 21.7566145
+  },
+  {
+    "scenario": "P01_Arrival7p5",
+    "replication": 3,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 20.8926918
+  },
+  {
+    "scenario": "R09_Setup_Same",
+    "replication": 2,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 29.3447139
+  },
+  {
+    "scenario": "P04_Buffer100",
+    "replication": 3,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 19.6233578
+  },
+  {
+    "scenario": "P05_Setup7p5",
+    "replication": 3,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 19.0627119
+  },
+  {
+    "scenario": "R10_Setup_Age",
+    "replication": 2,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 29.5786918
+  },
+  {
+    "scenario": "R11_M4_Same",
+    "replication": 2,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 28.7266545
+  },
+  {
+    "scenario": "P07_MTBF3000",
+    "replication": 3,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 19.2383321
+  },
+  {
+    "scenario": "P06_NoSetup",
+    "replication": 3,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 21.1845427
+  },
+  {
+    "scenario": "P08_MTBF12000",
+    "replication": 3,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 18.9020671
+  },
+  {
+    "scenario": "P09_MTTR120",
+    "replication": 3,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 20.5625801
+  },
+  {
+    "scenario": "P10_MTTR480",
+    "replication": 3,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 20.5975409
+  },
+  {
+    "scenario": "P11_AddM4",
+    "replication": 3,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 20.6991671
+  },
+  {
+    "scenario": "P12_NoFailure",
+    "replication": 3,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 20.4820739
+  },
+  {
+    "scenario": "R01_SameFamily",
+    "replication": 3,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 21.9053762
+  },
+  {
+    "scenario": "R08_Buffer_Age",
+    "replication": 3,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 14.5839093
+  },
+  {
+    "scenario": "R02_Age60",
+    "replication": 3,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 22.0735036
+  },
+  {
+    "scenario": "R07_Buffer_Same",
+    "replication": 3,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 17.1990965
+  },
+  {
+    "scenario": "R03_Age120",
+    "replication": 3,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 23.6277877
+  },
+  {
+    "scenario": "R04_Age240",
+    "replication": 3,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 24.423064
+  },
+  {
+    "scenario": "R11_M4_Same",
+    "replication": 3,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 17.5744788
+  },
+  {
+    "scenario": "R10_Setup_Age",
+    "replication": 3,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 20.245428
+  },
+  {
+    "scenario": "R09_Setup_Same",
+    "replication": 3,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 21.7089943
+  },
+  {
+    "scenario": "P02_Arrival15",
+    "replication": 4,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 14.8775543
+  },
+  {
+    "scenario": "R06_Load_Age",
+    "replication": 3,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 27.0260278
+  },
+  {
+    "scenario": "P00_Base",
+    "replication": 4,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 19.289481
+  },
+  {
+    "scenario": "R05_Load_Same",
+    "replication": 3,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 29.5697293
+  },
+  {
+    "scenario": "P03_Buffer25",
+    "replication": 4,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 17.6463151
+  },
+  {
+    "scenario": "R12_M4_Age",
+    "replication": 3,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 24.576813
+  },
+  {
+    "scenario": "P01_Arrival7p5",
+    "replication": 4,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 23.0738673
+  },
+  {
+    "scenario": "P07_MTBF3000",
+    "replication": 4,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 15.7583487
+  },
+  {
+    "scenario": "P04_Buffer100",
+    "replication": 4,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 21.1910701
+  },
+  {
+    "scenario": "P08_MTBF12000",
+    "replication": 4,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 16.1243808
+  },
+  {
+    "scenario": "P05_Setup7p5",
+    "replication": 4,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 20.8560398
+  },
+  {
+    "scenario": "P10_MTTR480",
+    "replication": 4,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 15.6835874
+  },
+  {
+    "scenario": "P09_MTTR120",
+    "replication": 4,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 16.5259457
+  },
+  {
+    "scenario": "P12_NoFailure",
+    "replication": 4,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 15.2894334
+  },
+  {
+    "scenario": "P11_AddM4",
+    "replication": 4,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 16.6568429
+  },
+  {
+    "scenario": "P06_NoSetup",
+    "replication": 4,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 24.010434
+  },
+  {
+    "scenario": "R02_Age60",
+    "replication": 4,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 18.9401437
+  },
+  {
+    "scenario": "R03_Age120",
+    "replication": 4,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 20.768489
+  },
+  {
+    "scenario": "R01_SameFamily",
+    "replication": 4,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 25.5366947
+  },
+  {
+    "scenario": "R04_Age240",
+    "replication": 4,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 24.9118538
+  },
+  {
+    "scenario": "R07_Buffer_Same",
+    "replication": 4,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 23.2017184
+  },
+  {
+    "scenario": "R08_Buffer_Age",
+    "replication": 4,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 24.4064473
+  },
+  {
+    "scenario": "R12_M4_Age",
+    "replication": 4,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 22.322169
+  },
+  {
+    "scenario": "R10_Setup_Age",
+    "replication": 4,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 25.2699395
+  },
+  {
+    "scenario": "R09_Setup_Same",
+    "replication": 4,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 27.7480063
+  },
+  {
+    "scenario": "R11_M4_Same",
+    "replication": 4,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 27.2942051
+  },
+  {
+    "scenario": "P00_Base",
+    "replication": 5,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 28.1233479
+  },
+  {
+    "scenario": "R06_Load_Age",
+    "replication": 4,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 37.1467915
+  },
+  {
+    "scenario": "P02_Arrival15",
+    "replication": 5,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 30.1725591
+  },
+  {
+    "scenario": "R05_Load_Same",
+    "replication": 4,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 41.416558
+  },
+  {
+    "scenario": "P03_Buffer25",
+    "replication": 5,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 34.7622535
+  },
+  {
+    "scenario": "P01_Arrival7p5",
+    "replication": 5,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 43.5180558
+  },
+  {
+    "scenario": "P07_MTBF3000",
+    "replication": 5,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 31.1478453
+  },
+  {
+    "scenario": "P08_MTBF12000",
+    "replication": 5,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 30.5085882
+  },
+  {
+    "scenario": "P09_MTTR120",
+    "replication": 5,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 29.2726716
+  },
+  {
+    "scenario": "P11_AddM4",
+    "replication": 5,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 27.1684097
+  },
+  {
+    "scenario": "P05_Setup7p5",
+    "replication": 5,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 42.2408061
+  },
+  {
+    "scenario": "P12_NoFailure",
+    "replication": 5,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 29.828718
+  },
+  {
+    "scenario": "P10_MTTR480",
+    "replication": 5,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 34.4598269
+  },
+  {
+    "scenario": "P04_Buffer100",
+    "replication": 5,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 51.0968265
+  },
+  {
+    "scenario": "P06_NoSetup",
+    "replication": 5,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 47.4920522
+  },
+  {
+    "scenario": "R01_SameFamily",
+    "replication": 5,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 36.4039624
+  },
+  {
+    "scenario": "R03_Age120",
+    "replication": 5,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 38.2439317
+  },
+  {
+    "scenario": "R02_Age60",
+    "replication": 5,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 41.6702973
+  },
+  {
+    "scenario": "R04_Age240",
+    "replication": 5,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 41.101127
+  },
+  {
+    "scenario": "R08_Buffer_Age",
+    "replication": 5,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 30.9097552
+  },
+  {
+    "scenario": "P02_Arrival15",
+    "replication": 6,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 21.0007035
+  },
+  {
+    "scenario": "P00_Base",
+    "replication": 6,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 26.6524245
+  },
+  {
+    "scenario": "R05_Load_Same",
+    "replication": 5,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 50.0757563
+  },
+  {
+    "scenario": "R09_Setup_Same",
+    "replication": 5,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 39.3489165
+  },
+  {
+    "scenario": "P03_Buffer25",
+    "replication": 6,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 29.2446362
+  },
+  {
+    "scenario": "R10_Setup_Age",
+    "replication": 5,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 41.6663573
+  },
+  {
+    "scenario": "R06_Load_Age",
+    "replication": 5,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 54.8525019
+  },
+  {
+    "scenario": "R12_M4_Age",
+    "replication": 5,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 42.6822835
+  },
+  {
+    "scenario": "R07_Buffer_Same",
+    "replication": 5,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 50.2691538
+  },
+  {
+    "scenario": "R11_M4_Same",
+    "replication": 5,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 46.0015882
+  },
+  {
+    "scenario": "P01_Arrival7p5",
+    "replication": 6,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 41.0073279
+  },
+  {
+    "scenario": "P04_Buffer100",
+    "replication": 6,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 38.002507
+  },
+  {
+    "scenario": "P05_Setup7p5",
+    "replication": 6,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 35.4869433
+  },
+  {
+    "scenario": "P06_NoSetup",
+    "replication": 6,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 35.9757143
+  },
+  {
+    "scenario": "P10_MTTR480",
+    "replication": 6,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 26.0190621
+  },
+  {
+    "scenario": "P07_MTBF3000",
+    "replication": 6,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 35.37791
+  },
+  {
+    "scenario": "P09_MTTR120",
+    "replication": 6,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 30.1988536
+  },
+  {
+    "scenario": "P11_AddM4",
+    "replication": 6,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 29.2506176
+  },
+  {
+    "scenario": "P08_MTBF12000",
+    "replication": 6,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 37.8121846
+  },
+  {
+    "scenario": "R02_Age60",
+    "replication": 6,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 26.5144073
+  },
+  {
+    "scenario": "R03_Age120",
+    "replication": 6,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 27.6040303
+  },
+  {
+    "scenario": "P12_NoFailure",
+    "replication": 6,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 33.9309769
+  },
+  {
+    "scenario": "R01_SameFamily",
+    "replication": 6,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 33.4254011
+  },
+  {
+    "scenario": "R04_Age240",
+    "replication": 6,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 28.7504598
+  },
+  {
+    "scenario": "R07_Buffer_Same",
+    "replication": 6,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 27.6960874
+  },
+  {
+    "scenario": "R08_Buffer_Age",
+    "replication": 6,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 26.9570439
+  },
+  {
+    "scenario": "R05_Load_Same",
+    "replication": 6,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 36.149718
+  },
+  {
+    "scenario": "R06_Load_Age",
+    "replication": 6,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 36.1443302
+  },
+  {
+    "scenario": "R12_M4_Age",
+    "replication": 6,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 25.3370475
+  },
+  {
+    "scenario": "R09_Setup_Same",
+    "replication": 6,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 33.6730398
+  },
+  {
+    "scenario": "P02_Arrival15",
+    "replication": 7,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 22.6322168
+  },
+  {
+    "scenario": "P00_Base",
+    "replication": 7,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 27.8466114
+  },
+  {
+    "scenario": "R10_Setup_Age",
+    "replication": 6,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 34.4431481
+  },
+  {
+    "scenario": "R11_M4_Same",
+    "replication": 6,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 34.5041152
+  },
+  {
+    "scenario": "P03_Buffer25",
+    "replication": 7,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 26.3615328
+  },
+  {
+    "scenario": "P01_Arrival7p5",
+    "replication": 7,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 32.9635843
+  },
+  {
+    "scenario": "P05_Setup7p5",
+    "replication": 7,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 25.9851057
+  },
+  {
+    "scenario": "P07_MTBF3000",
+    "replication": 7,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 24.5223318
+  },
+  {
+    "scenario": "P04_Buffer100",
+    "replication": 7,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 29.1235017
+  },
+  {
+    "scenario": "P08_MTBF12000",
+    "replication": 7,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 25.2724033
+  },
+  {
+    "scenario": "P06_NoSetup",
+    "replication": 7,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 28.5439827
+  },
+  {
+    "scenario": "P09_MTTR120",
+    "replication": 7,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 25.0481006
+  },
+  {
+    "scenario": "P11_AddM4",
+    "replication": 7,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 22.1071037
+  },
+  {
+    "scenario": "P12_NoFailure",
+    "replication": 7,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 21.4915138
+  },
+  {
+    "scenario": "P10_MTTR480",
+    "replication": 7,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 25.1023199
+  },
+  {
+    "scenario": "R02_Age60",
+    "replication": 7,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 19.7573446
+  },
+  {
+    "scenario": "R03_Age120",
+    "replication": 7,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 19.1294101
+  },
+  {
+    "scenario": "R04_Age240",
+    "replication": 7,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 19.2362092
+  },
+  {
+    "scenario": "R01_SameFamily",
+    "replication": 7,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 24.181857
+  },
+  {
+    "scenario": "R07_Buffer_Same",
+    "replication": 7,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 18.0147154
+  },
+  {
+    "scenario": "R06_Load_Age",
+    "replication": 7,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 20.8918008
+  },
+  {
+    "scenario": "R05_Load_Same",
+    "replication": 7,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 24.3958108
+  },
+  {
+    "scenario": "R08_Buffer_Age",
+    "replication": 7,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 19.0647379
+  },
+  {
+    "scenario": "P02_Arrival15",
+    "replication": 8,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 12.8261646
+  },
+  {
+    "scenario": "R10_Setup_Age",
+    "replication": 7,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 19.8939559
+  },
+  {
+    "scenario": "R09_Setup_Same",
+    "replication": 7,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 21.7762602
+  },
+  {
+    "scenario": "R12_M4_Age",
+    "replication": 7,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 19.6400673
+  },
+  {
+    "scenario": "P00_Base",
+    "replication": 8,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 19.1621988
+  },
+  {
+    "scenario": "P03_Buffer25",
+    "replication": 8,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 16.1755041
+  },
+  {
+    "scenario": "R11_M4_Same",
+    "replication": 7,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 22.9250546
+  },
+  {
+    "scenario": "P05_Setup7p5",
+    "replication": 8,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 16.5426923
+  },
+  {
+    "scenario": "P04_Buffer100",
+    "replication": 8,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 18.7934236
+  },
+  {
+    "scenario": "P01_Arrival7p5",
+    "replication": 8,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 22.4338158
+  },
+  {
+    "scenario": "P06_NoSetup",
+    "replication": 8,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 18.653095
+  },
+  {
+    "scenario": "P07_MTBF3000",
+    "replication": 8,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 17.9749916
+  },
+  {
+    "scenario": "P08_MTBF12000",
+    "replication": 8,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 17.5627879
+  },
+  {
+    "scenario": "P09_MTTR120",
+    "replication": 8,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 17.5154938
+  },
+  {
+    "scenario": "P10_MTTR480",
+    "replication": 8,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 16.9327009
+  },
+  {
+    "scenario": "P11_AddM4",
+    "replication": 8,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 17.6581429
+  },
+  {
+    "scenario": "P12_NoFailure",
+    "replication": 8,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 17.4018131
+  },
+  {
+    "scenario": "R02_Age60",
+    "replication": 8,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 17.059697
+  },
+  {
+    "scenario": "R03_Age120",
+    "replication": 8,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 17.6990868
+  },
+  {
+    "scenario": "R07_Buffer_Same",
+    "replication": 8,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 14.7838113
+  },
+  {
+    "scenario": "R08_Buffer_Age",
+    "replication": 8,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 14.7471183
+  },
+  {
+    "scenario": "R04_Age240",
+    "replication": 8,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 20.1968229
+  },
+  {
+    "scenario": "R06_Load_Age",
+    "replication": 8,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 19.786353
+  },
+  {
+    "scenario": "R01_SameFamily",
+    "replication": 8,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 25.0916145
+  },
+  {
+    "scenario": "R05_Load_Same",
+    "replication": 8,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 22.9720669
+  },
+  {
+    "scenario": "R10_Setup_Age",
+    "replication": 8,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 18.099262
+  },
+  {
+    "scenario": "R09_Setup_Same",
+    "replication": 8,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 20.411783
+  },
+  {
+    "scenario": "R11_M4_Same",
+    "replication": 8,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 19.7656609
+  },
+  {
+    "scenario": "P02_Arrival15",
+    "replication": 9,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 16.272527
+  },
+  {
+    "scenario": "R12_M4_Age",
+    "replication": 8,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 20.4584863
+  },
+  {
+    "scenario": "P00_Base",
+    "replication": 9,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 20.7002883
+  },
+  {
+    "scenario": "P03_Buffer25",
+    "replication": 9,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 18.7212292
+  },
+  {
+    "scenario": "P01_Arrival7p5",
+    "replication": 9,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 23.3483574
+  },
+  {
+    "scenario": "P07_MTBF3000",
+    "replication": 9,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 18.037224
+  },
+  {
+    "scenario": "P06_NoSetup",
+    "replication": 9,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 21.0548926
+  },
+  {
+    "scenario": "P08_MTBF12000",
+    "replication": 9,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 20.5805719
+  },
+  {
+    "scenario": "P05_Setup7p5",
+    "replication": 9,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 26.4710304
+  },
+  {
+    "scenario": "P09_MTTR120",
+    "replication": 9,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 22.043481
+  },
+  {
+    "scenario": "P04_Buffer100",
+    "replication": 9,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 29.390047
+  },
+  {
+    "scenario": "P10_MTTR480",
+    "replication": 9,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 23.8404392
+  },
+  {
+    "scenario": "P11_AddM4",
+    "replication": 9,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 23.7672096
+  },
+  {
+    "scenario": "P12_NoFailure",
+    "replication": 9,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 24.0289134
+  },
+  {
+    "scenario": "R01_SameFamily",
+    "replication": 9,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 24.7778274
+  },
+  {
+    "scenario": "R02_Age60",
+    "replication": 9,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 25.1254876
+  },
+  {
+    "scenario": "R03_Age120",
+    "replication": 9,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 25.2685694
+  },
+  {
+    "scenario": "R04_Age240",
+    "replication": 9,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 25.8443231
+  },
+  {
+    "scenario": "R08_Buffer_Age",
+    "replication": 9,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 20.484596
+  },
+  {
+    "scenario": "R07_Buffer_Same",
+    "replication": 9,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 23.9219323
+  },
+  {
+    "scenario": "P02_Arrival15",
+    "replication": 10,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 12.9785891
+  },
+  {
+    "scenario": "R05_Load_Same",
+    "replication": 9,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 30.7387771
+  },
+  {
+    "scenario": "R09_Setup_Same",
+    "replication": 9,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 23.4212664
+  },
+  {
+    "scenario": "R06_Load_Age",
+    "replication": 9,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 30.8454823
+  },
+  {
+    "scenario": "R10_Setup_Age",
+    "replication": 9,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 23.5833744
+  },
+  {
+    "scenario": "P00_Base",
+    "replication": 10,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 20.468502
+  },
+  {
+    "scenario": "R12_M4_Age",
+    "replication": 9,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 22.6369517
+  },
+  {
+    "scenario": "R11_M4_Same",
+    "replication": 9,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 23.5250758
+  },
+  {
+    "scenario": "P03_Buffer25",
+    "replication": 10,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 19.3739526
+  },
+  {
+    "scenario": "P01_Arrival7p5",
+    "replication": 10,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 24.3812781
+  },
+  {
+    "scenario": "P05_Setup7p5",
+    "replication": 10,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 22.6342502
+  },
+  {
+    "scenario": "P04_Buffer100",
+    "replication": 10,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 25.4327431
+  },
+  {
+    "scenario": "P06_NoSetup",
+    "replication": 10,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 23.9045242
+  },
+  {
+    "scenario": "P07_MTBF3000",
+    "replication": 10,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 23.0407249
+  },
+  {
+    "scenario": "P08_MTBF12000",
+    "replication": 10,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 22.825837
+  },
+  {
+    "scenario": "P09_MTTR120",
+    "replication": 10,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 22.4972728
+  },
+  {
+    "scenario": "P10_MTTR480",
+    "replication": 10,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 21.4701303
+  },
+  {
+    "scenario": "P11_AddM4",
+    "replication": 10,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 20.9855181
+  },
+  {
+    "scenario": "P12_NoFailure",
+    "replication": 10,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 20.0813979
+  },
+  {
+    "scenario": "R02_Age60",
+    "replication": 10,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 19.9853839
+  },
+  {
+    "scenario": "R01_SameFamily",
+    "replication": 10,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 22.4128337
+  },
+  {
+    "scenario": "R03_Age120",
+    "replication": 10,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 21.2979772
+  },
+  {
+    "scenario": "R04_Age240",
+    "replication": 10,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 21.8533419
+  },
+  {
+    "scenario": "R07_Buffer_Same",
+    "replication": 10,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 18.445638
+  },
+  {
+    "scenario": "R08_Buffer_Age",
+    "replication": 10,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 14.8725361
+  },
+  {
+    "scenario": "R05_Load_Same",
+    "replication": 10,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 23.9438024
+  },
+  {
+    "scenario": "R06_Load_Age",
+    "replication": 10,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 22.9695913
+  },
+  {
+    "scenario": "R10_Setup_Age",
+    "replication": 10,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 14.2905042
+  },
+  {
+    "scenario": "R09_Setup_Same",
+    "replication": 10,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 15.6860946
+  },
+  {
+    "scenario": "R12_M4_Age",
+    "replication": 10,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 12.2652054
+  },
+  {
+    "scenario": "R11_M4_Same",
+    "replication": 10,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 13.9656588
+  }
+]

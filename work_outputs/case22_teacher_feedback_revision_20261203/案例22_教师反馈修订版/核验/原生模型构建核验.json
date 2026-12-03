@@ -1,0 +1,19 @@
+{
+  "base_sha256": "c974d3d000ccfa5fc67ecfddef0c1d63255779f774b209187f8906f93bedd13e",
+  "revised_sha256": "dadd600b74417741426b6b7757eef06b3cea31e3e72f41d3221754c97468f45a",
+  "saved_and_reloaded": true,
+  "design_errors": [],
+  "existing_argument_bindings_verified": 39,
+  "experiments": [
+    "Case22_Comparison",
+    "Case22_Economics_2400min",
+    "Case22_RunLength_2400min",
+    "Case22_RunLength_4800min",
+    "Case22_RunLength_9600min",
+    "Case22_RunLength_19200min",
+    "Case22_Lesson5_Parameter_Rule_2400min",
+    "Case22_CrossPlatform_2400min_30Rep",
+    "Case22_Quota_Short"
+  ],
+  "before_experiment_sha256": "7aad00190b28168420aa27dd3f12f7b3eccd8664dd0519a3a569a40b1a16b514"
+}

@@ -1,0 +1,1366 @@
+{
+  "experiment_name": "Case22_Quota_Short",
+  "start_time": "2026-11-20T08:00:00",
+  "run_minutes": 2400,
+  "warmup_minutes": 0,
+  "replications": 3,
+  "responses": [
+    {
+      "name": "EndMin",
+      "expression": "EndMin"
+    },
+    {
+      "name": "ActualRunEndMin",
+      "expression": "NowMin"
+    },
+    {
+      "name": "CompleteWindow",
+      "expression": "Math.If(EndMin == HorizonMin,1,0)"
+    },
+    {
+      "name": "RunLengthMatchesWindow",
+      "expression": "Math.If(NowMin == HorizonMin,1,0)"
+    },
+    {
+      "name": "EndAuditComplete",
+      "expression": "EndAuditComplete"
+    },
+    {
+      "name": "FormalRunEligible",
+      "expression": "Math.If(EndAuditComplete == 1 && EndMin == 2400 && HorizonMin == 2400 && NowMin == HorizonMin,1,0)"
+    },
+    {
+      "name": "Arrived",
+      "expression": "Arrived"
+    },
+    {
+      "name": "Completed",
+      "expression": "Completed"
+    },
+    {
+      "name": "External",
+      "expression": "External"
+    },
+    {
+      "name": "Wip",
+      "expression": "Wip"
+    },
+    {
+      "name": "Revenue",
+      "expression": "Revenue"
+    },
+    {
+      "name": "ActiveMin",
+      "expression": "ActiveMin"
+    },
+    {
+      "name": "DoneP1",
+      "expression": "Done[1]"
+    },
+    {
+      "name": "DoneP2",
+      "expression": "Done[2]"
+    },
+    {
+      "name": "DoneP3",
+      "expression": "Done[3]"
+    },
+    {
+      "name": "DoneP4",
+      "expression": "Done[4]"
+    },
+    {
+      "name": "ThroughputPerHour",
+      "expression": "Completed/Math.Max(EndMin,0.000000001)*60"
+    },
+    {
+      "name": "OperatingCost",
+      "expression": "CostHour/60*ActiveMin"
+    },
+    {
+      "name": "OperatingContribution",
+      "expression": "Revenue-CostHour/60*ActiveMin"
+    },
+    {
+      "name": "CapitalInvestment",
+      "expression": "AddM4*InvestmentPerMachine"
+    },
+    {
+      "name": "CountConservationError",
+      "expression": "Arrived-Completed-Wip-External"
+    },
+    {
+      "name": "WipContentsError",
+      "expression": "(EndActualBuffer[1] + EndActualBuffer[2] + EndActualBuffer[3] + EndActualBuffer[4] + EndActualBuffer[5] + EndActualWork[1] + EndActualWork[2] + EndActualWork[3] + EndActualWork[4] + EndActualWork[5] + EndActualWork[6] + EndActualWork[7] + EndActualWork[8] + EndActualWork[9])-Wip"
+    },
+    {
+      "name": "WipDirectContentsError",
+      "expression": "(Buffer_1.Contents + Buffer_2.Contents + Buffer_3.Contents + Buffer_4.Contents + Buffer_5.Contents + Work_1.Contents + Work_2.Contents + Work_3.Contents + Work_4.Contents + Work_5.Contents + Work_6.Contents + Work_7.Contents + Work_8.Contents + Work_9.Contents)-Wip"
+    },
+    {
+      "name": "OutsideContentsError",
+      "expression": "EndActualOutside-External"
+    },
+    {
+      "name": "PhysicalCountError",
+      "expression": "EndPhysicalTotal-Wip-External"
+    },
+    {
+      "name": "ProductCountError",
+      "expression": "Done[1]+Done[2]+Done[3]+Done[4]-Completed"
+    },
+    {
+      "name": "RevenueError",
+      "expression": "Revenue-(Done[1]*Price[1]+Done[2]*Price[2]+Done[3]*Price[3]+Done[4]*Price[4])"
+    },
+    {
+      "name": "Machine1_Enabled",
+      "expression": "Enabled[1]"
+    },
+    {
+      "name": "Machine1_Allocated",
+      "expression": "EndResourceAllocated[1]"
+    },
+    {
+      "name": "Machine1_TimeConservationError",
+      "expression": "Math.If(Enabled[1] == 1, (Dur[1,1] + Dur[1,2] + Dur[1,3] + Dur[1,4] + Dur[1,5])-EndMin, 0)"
+    },
+    {
+      "name": "Machine1_IdleMin",
+      "expression": "Dur[1,1]"
+    },
+    {
+      "name": "Machine1_IdleFraction",
+      "expression": "Dur[1,1]/Math.Max(EndMin,0.000000001)"
+    },
+    {
+      "name": "Machine1_SetupMin",
+      "expression": "Dur[1,2]"
+    },
+    {
+      "name": "Machine1_SetupFraction",
+      "expression": "Dur[1,2]/Math.Max(EndMin,0.000000001)"
+    },
+    {
+      "name": "Machine1_ProcessingMin",
+      "expression": "Dur[1,3]"
+    },
+    {
+      "name": "Machine1_ProcessingFraction",
+      "expression": "Dur[1,3]/Math.Max(EndMin,0.000000001)"
+    },
+    {
+      "name": "Machine1_RepairMin",
+      "expression": "Dur[1,4]"
+    },
+    {
+      "name": "Machine1_RepairFraction",
+      "expression": "Dur[1,4]/Math.Max(EndMin,0.000000001)"
+    },
+    {
+      "name": "Machine1_BlockedMin",
+      "expression": "Dur[1,5]"
+    },
+    {
+      "name": "Machine1_BlockedFraction",
+      "expression": "Dur[1,5]/Math.Max(EndMin,0.000000001)"
+    },
+    {
+      "name": "Machine1_SetupCount",
+      "expression": "SetupCount[1]"
+    },
+    {
+      "name": "Machine1_FailureCount",
+      "expression": "FailureCount[1]"
+    },
+    {
+      "name": "Machine2_Enabled",
+      "expression": "Enabled[2]"
+    },
+    {
+      "name": "Machine2_Allocated",
+      "expression": "EndResourceAllocated[2]"
+    },
+    {
+      "name": "Machine2_TimeConservationError",
+      "expression": "Math.If(Enabled[2] == 1, (Dur[2,1] + Dur[2,2] + Dur[2,3] + Dur[2,4] + Dur[2,5])-EndMin, 0)"
+    },
+    {
+      "name": "Machine2_IdleMin",
+      "expression": "Dur[2,1]"
+    },
+    {
+      "name": "Machine2_IdleFraction",
+      "expression": "Dur[2,1]/Math.Max(EndMin,0.000000001)"
+    },
+    {
+      "name": "Machine2_SetupMin",
+      "expression": "Dur[2,2]"
+    },
+    {
+      "name": "Machine2_SetupFraction",
+      "expression": "Dur[2,2]/Math.Max(EndMin,0.000000001)"
+    },
+    {
+      "name": "Machine2_ProcessingMin",
+      "expression": "Dur[2,3]"
+    },
+    {
+      "name": "Machine2_ProcessingFraction",
+      "expression": "Dur[2,3]/Math.Max(EndMin,0.000000001)"
+    },
+    {
+      "name": "Machine2_RepairMin",
+      "expression": "Dur[2,4]"
+    },
+    {
+      "name": "Machine2_RepairFraction",
+      "expression": "Dur[2,4]/Math.Max(EndMin,0.000000001)"
+    },
+    {
+      "name": "Machine2_BlockedMin",
+      "expression": "Dur[2,5]"
+    },
+    {
+      "name": "Machine2_BlockedFraction",
+      "expression": "Dur[2,5]/Math.Max(EndMin,0.000000001)"
+    },
+    {
+      "name": "Machine2_SetupCount",
+      "expression": "SetupCount[2]"
+    },
+    {
+      "name": "Machine2_FailureCount",
+      "expression": "FailureCount[2]"
+    },
+    {
+      "name": "Machine3_Enabled",
+      "expression": "Enabled[3]"
+    },
+    {
+      "name": "Machine3_Allocated",
+      "expression": "EndResourceAllocated[3]"
+    },
+    {
+      "name": "Machine3_TimeConservationError",
+      "expression": "Math.If(Enabled[3] == 1, (Dur[3,1] + Dur[3,2] + Dur[3,3] + Dur[3,4] + Dur[3,5])-EndMin, 0)"
+    },
+    {
+      "name": "Machine3_IdleMin",
+      "expression": "Dur[3,1]"
+    },
+    {
+      "name": "Machine3_IdleFraction",
+      "expression": "Dur[3,1]/Math.Max(EndMin,0.000000001)"
+    },
+    {
+      "name": "Machine3_SetupMin",
+      "expression": "Dur[3,2]"
+    },
+    {
+      "name": "Machine3_SetupFraction",
+      "expression": "Dur[3,2]/Math.Max(EndMin,0.000000001)"
+    },
+    {
+      "name": "Machine3_ProcessingMin",
+      "expression": "Dur[3,3]"
+    },
+    {
+      "name": "Machine3_ProcessingFraction",
+      "expression": "Dur[3,3]/Math.Max(EndMin,0.000000001)"
+    },
+    {
+      "name": "Machine3_RepairMin",
+      "expression": "Dur[3,4]"
+    },
+    {
+      "name": "Machine3_RepairFraction",
+      "expression": "Dur[3,4]/Math.Max(EndMin,0.000000001)"
+    },
+    {
+      "name": "Machine3_BlockedMin",
+      "expression": "Dur[3,5]"
+    },
+    {
+      "name": "Machine3_BlockedFraction",
+      "expression": "Dur[3,5]/Math.Max(EndMin,0.000000001)"
+    },
+    {
+      "name": "Machine3_SetupCount",
+      "expression": "SetupCount[3]"
+    },
+    {
+      "name": "Machine3_FailureCount",
+      "expression": "FailureCount[3]"
+    },
+    {
+      "name": "Machine4_Enabled",
+      "expression": "Enabled[4]"
+    },
+    {
+      "name": "Machine4_Allocated",
+      "expression": "EndResourceAllocated[4]"
+    },
+    {
+      "name": "Machine4_TimeConservationError",
+      "expression": "Math.If(Enabled[4] == 1, (Dur[4,1] + Dur[4,2] + Dur[4,3] + Dur[4,4] + Dur[4,5])-EndMin, 0)"
+    },
+    {
+      "name": "Machine4_IdleMin",
+      "expression": "Dur[4,1]"
+    },
+    {
+      "name": "Machine4_IdleFraction",
+      "expression": "Dur[4,1]/Math.Max(EndMin,0.000000001)"
+    },
+    {
+      "name": "Machine4_SetupMin",
+      "expression": "Dur[4,2]"
+    },
+    {
+      "name": "Machine4_SetupFraction",
+      "expression": "Dur[4,2]/Math.Max(EndMin,0.000000001)"
+    },
+    {
+      "name": "Machine4_ProcessingMin",
+      "expression": "Dur[4,3]"
+    },
+    {
+      "name": "Machine4_ProcessingFraction",
+      "expression": "Dur[4,3]/Math.Max(EndMin,0.000000001)"
+    },
+    {
+      "name": "Machine4_RepairMin",
+      "expression": "Dur[4,4]"
+    },
+    {
+      "name": "Machine4_RepairFraction",
+      "expression": "Dur[4,4]/Math.Max(EndMin,0.000000001)"
+    },
+    {
+      "name": "Machine4_BlockedMin",
+      "expression": "Dur[4,5]"
+    },
+    {
+      "name": "Machine4_BlockedFraction",
+      "expression": "Dur[4,5]/Math.Max(EndMin,0.000000001)"
+    },
+    {
+      "name": "Machine4_SetupCount",
+      "expression": "SetupCount[4]"
+    },
+    {
+      "name": "Machine4_FailureCount",
+      "expression": "FailureCount[4]"
+    },
+    {
+      "name": "Machine5_Enabled",
+      "expression": "Enabled[5]"
+    },
+    {
+      "name": "Machine5_Allocated",
+      "expression": "EndResourceAllocated[5]"
+    },
+    {
+      "name": "Machine5_TimeConservationError",
+      "expression": "Math.If(Enabled[5] == 1, (Dur[5,1] + Dur[5,2] + Dur[5,3] + Dur[5,4] + Dur[5,5])-EndMin, 0)"
+    },
+    {
+      "name": "Machine5_IdleMin",
+      "expression": "Dur[5,1]"
+    },
+    {
+      "name": "Machine5_IdleFraction",
+      "expression": "Dur[5,1]/Math.Max(EndMin,0.000000001)"
+    },
+    {
+      "name": "Machine5_SetupMin",
+      "expression": "Dur[5,2]"
+    },
+    {
+      "name": "Machine5_SetupFraction",
+      "expression": "Dur[5,2]/Math.Max(EndMin,0.000000001)"
+    },
+    {
+      "name": "Machine5_ProcessingMin",
+      "expression": "Dur[5,3]"
+    },
+    {
+      "name": "Machine5_ProcessingFraction",
+      "expression": "Dur[5,3]/Math.Max(EndMin,0.000000001)"
+    },
+    {
+      "name": "Machine5_RepairMin",
+      "expression": "Dur[5,4]"
+    },
+    {
+      "name": "Machine5_RepairFraction",
+      "expression": "Dur[5,4]/Math.Max(EndMin,0.000000001)"
+    },
+    {
+      "name": "Machine5_BlockedMin",
+      "expression": "Dur[5,5]"
+    },
+    {
+      "name": "Machine5_BlockedFraction",
+      "expression": "Dur[5,5]/Math.Max(EndMin,0.000000001)"
+    },
+    {
+      "name": "Machine5_SetupCount",
+      "expression": "SetupCount[5]"
+    },
+    {
+      "name": "Machine5_FailureCount",
+      "expression": "FailureCount[5]"
+    },
+    {
+      "name": "Machine6_Enabled",
+      "expression": "Enabled[6]"
+    },
+    {
+      "name": "Machine6_Allocated",
+      "expression": "EndResourceAllocated[6]"
+    },
+    {
+      "name": "Machine6_TimeConservationError",
+      "expression": "Math.If(Enabled[6] == 1, (Dur[6,1] + Dur[6,2] + Dur[6,3] + Dur[6,4] + Dur[6,5])-EndMin, 0)"
+    },
+    {
+      "name": "Machine6_IdleMin",
+      "expression": "Dur[6,1]"
+    },
+    {
+      "name": "Machine6_IdleFraction",
+      "expression": "Dur[6,1]/Math.Max(EndMin,0.000000001)"
+    },
+    {
+      "name": "Machine6_SetupMin",
+      "expression": "Dur[6,2]"
+    },
+    {
+      "name": "Machine6_SetupFraction",
+      "expression": "Dur[6,2]/Math.Max(EndMin,0.000000001)"
+    },
+    {
+      "name": "Machine6_ProcessingMin",
+      "expression": "Dur[6,3]"
+    },
+    {
+      "name": "Machine6_ProcessingFraction",
+      "expression": "Dur[6,3]/Math.Max(EndMin,0.000000001)"
+    },
+    {
+      "name": "Machine6_RepairMin",
+      "expression": "Dur[6,4]"
+    },
+    {
+      "name": "Machine6_RepairFraction",
+      "expression": "Dur[6,4]/Math.Max(EndMin,0.000000001)"
+    },
+    {
+      "name": "Machine6_BlockedMin",
+      "expression": "Dur[6,5]"
+    },
+    {
+      "name": "Machine6_BlockedFraction",
+      "expression": "Dur[6,5]/Math.Max(EndMin,0.000000001)"
+    },
+    {
+      "name": "Machine6_SetupCount",
+      "expression": "SetupCount[6]"
+    },
+    {
+      "name": "Machine6_FailureCount",
+      "expression": "FailureCount[6]"
+    },
+    {
+      "name": "Machine7_Enabled",
+      "expression": "Enabled[7]"
+    },
+    {
+      "name": "Machine7_Allocated",
+      "expression": "EndResourceAllocated[7]"
+    },
+    {
+      "name": "Machine7_TimeConservationError",
+      "expression": "Math.If(Enabled[7] == 1, (Dur[7,1] + Dur[7,2] + Dur[7,3] + Dur[7,4] + Dur[7,5])-EndMin, 0)"
+    },
+    {
+      "name": "Machine7_IdleMin",
+      "expression": "Dur[7,1]"
+    },
+    {
+      "name": "Machine7_IdleFraction",
+      "expression": "Dur[7,1]/Math.Max(EndMin,0.000000001)"
+    },
+    {
+      "name": "Machine7_SetupMin",
+      "expression": "Dur[7,2]"
+    },
+    {
+      "name": "Machine7_SetupFraction",
+      "expression": "Dur[7,2]/Math.Max(EndMin,0.000000001)"
+    },
+    {
+      "name": "Machine7_ProcessingMin",
+      "expression": "Dur[7,3]"
+    },
+    {
+      "name": "Machine7_ProcessingFraction",
+      "expression": "Dur[7,3]/Math.Max(EndMin,0.000000001)"
+    },
+    {
+      "name": "Machine7_RepairMin",
+      "expression": "Dur[7,4]"
+    },
+    {
+      "name": "Machine7_RepairFraction",
+      "expression": "Dur[7,4]/Math.Max(EndMin,0.000000001)"
+    },
+    {
+      "name": "Machine7_BlockedMin",
+      "expression": "Dur[7,5]"
+    },
+    {
+      "name": "Machine7_BlockedFraction",
+      "expression": "Dur[7,5]/Math.Max(EndMin,0.000000001)"
+    },
+    {
+      "name": "Machine7_SetupCount",
+      "expression": "SetupCount[7]"
+    },
+    {
+      "name": "Machine7_FailureCount",
+      "expression": "FailureCount[7]"
+    },
+    {
+      "name": "Machine8_Enabled",
+      "expression": "Enabled[8]"
+    },
+    {
+      "name": "Machine8_Allocated",
+      "expression": "EndResourceAllocated[8]"
+    },
+    {
+      "name": "Machine8_TimeConservationError",
+      "expression": "Math.If(Enabled[8] == 1, (Dur[8,1] + Dur[8,2] + Dur[8,3] + Dur[8,4] + Dur[8,5])-EndMin, 0)"
+    },
+    {
+      "name": "Machine8_IdleMin",
+      "expression": "Dur[8,1]"
+    },
+    {
+      "name": "Machine8_IdleFraction",
+      "expression": "Dur[8,1]/Math.Max(EndMin,0.000000001)"
+    },
+    {
+      "name": "Machine8_SetupMin",
+      "expression": "Dur[8,2]"
+    },
+    {
+      "name": "Machine8_SetupFraction",
+      "expression": "Dur[8,2]/Math.Max(EndMin,0.000000001)"
+    },
+    {
+      "name": "Machine8_ProcessingMin",
+      "expression": "Dur[8,3]"
+    },
+    {
+      "name": "Machine8_ProcessingFraction",
+      "expression": "Dur[8,3]/Math.Max(EndMin,0.000000001)"
+    },
+    {
+      "name": "Machine8_RepairMin",
+      "expression": "Dur[8,4]"
+    },
+    {
+      "name": "Machine8_RepairFraction",
+      "expression": "Dur[8,4]/Math.Max(EndMin,0.000000001)"
+    },
+    {
+      "name": "Machine8_BlockedMin",
+      "expression": "Dur[8,5]"
+    },
+    {
+      "name": "Machine8_BlockedFraction",
+      "expression": "Dur[8,5]/Math.Max(EndMin,0.000000001)"
+    },
+    {
+      "name": "Machine8_SetupCount",
+      "expression": "SetupCount[8]"
+    },
+    {
+      "name": "Machine8_FailureCount",
+      "expression": "FailureCount[8]"
+    },
+    {
+      "name": "Machine9_Enabled",
+      "expression": "Enabled[9]"
+    },
+    {
+      "name": "Machine9_Allocated",
+      "expression": "EndResourceAllocated[9]"
+    },
+    {
+      "name": "Machine9_TimeConservationError",
+      "expression": "Math.If(Enabled[9] == 1, (Dur[9,1] + Dur[9,2] + Dur[9,3] + Dur[9,4] + Dur[9,5])-EndMin, 0)"
+    },
+    {
+      "name": "Machine9_IdleMin",
+      "expression": "Dur[9,1]"
+    },
+    {
+      "name": "Machine9_IdleFraction",
+      "expression": "Dur[9,1]/Math.Max(EndMin,0.000000001)"
+    },
+    {
+      "name": "Machine9_SetupMin",
+      "expression": "Dur[9,2]"
+    },
+    {
+      "name": "Machine9_SetupFraction",
+      "expression": "Dur[9,2]/Math.Max(EndMin,0.000000001)"
+    },
+    {
+      "name": "Machine9_ProcessingMin",
+      "expression": "Dur[9,3]"
+    },
+    {
+      "name": "Machine9_ProcessingFraction",
+      "expression": "Dur[9,3]/Math.Max(EndMin,0.000000001)"
+    },
+    {
+      "name": "Machine9_RepairMin",
+      "expression": "Dur[9,4]"
+    },
+    {
+      "name": "Machine9_RepairFraction",
+      "expression": "Dur[9,4]/Math.Max(EndMin,0.000000001)"
+    },
+    {
+      "name": "Machine9_BlockedMin",
+      "expression": "Dur[9,5]"
+    },
+    {
+      "name": "Machine9_BlockedFraction",
+      "expression": "Dur[9,5]/Math.Max(EndMin,0.000000001)"
+    },
+    {
+      "name": "Machine9_SetupCount",
+      "expression": "SetupCount[9]"
+    },
+    {
+      "name": "Machine9_FailureCount",
+      "expression": "FailureCount[9]"
+    },
+    {
+      "name": "M1_IdleFraction",
+      "expression": "(Enabled[1]*Dur[1,1] + Enabled[2]*Dur[2,1])/((Enabled[1] + Enabled[2])*Math.Max(EndMin,0.000000001))"
+    },
+    {
+      "name": "M1_SetupFraction",
+      "expression": "(Enabled[1]*Dur[1,2] + Enabled[2]*Dur[2,2])/((Enabled[1] + Enabled[2])*Math.Max(EndMin,0.000000001))"
+    },
+    {
+      "name": "M1_ProcessingFraction",
+      "expression": "(Enabled[1]*Dur[1,3] + Enabled[2]*Dur[2,3])/((Enabled[1] + Enabled[2])*Math.Max(EndMin,0.000000001))"
+    },
+    {
+      "name": "M1_RepairFraction",
+      "expression": "(Enabled[1]*Dur[1,4] + Enabled[2]*Dur[2,4])/((Enabled[1] + Enabled[2])*Math.Max(EndMin,0.000000001))"
+    },
+    {
+      "name": "M1_BlockedFraction",
+      "expression": "(Enabled[1]*Dur[1,5] + Enabled[2]*Dur[2,5])/((Enabled[1] + Enabled[2])*Math.Max(EndMin,0.000000001))"
+    },
+    {
+      "name": "M1_MaxQueue",
+      "expression": "MaxBuf[1]"
+    },
+    {
+      "name": "M1_FinalBuffer",
+      "expression": "EndActualBuffer[1]"
+    },
+    {
+      "name": "M1_BufferCountError",
+      "expression": "EndActualBuffer[1]-Buf[1]"
+    },
+    {
+      "name": "M1_PendingCountError",
+      "expression": "EndActualPending[1]-EndExpectedPending[1]"
+    },
+    {
+      "name": "M2_IdleFraction",
+      "expression": "(Enabled[3]*Dur[3,1])/((Enabled[3])*Math.Max(EndMin,0.000000001))"
+    },
+    {
+      "name": "M2_SetupFraction",
+      "expression": "(Enabled[3]*Dur[3,2])/((Enabled[3])*Math.Max(EndMin,0.000000001))"
+    },
+    {
+      "name": "M2_ProcessingFraction",
+      "expression": "(Enabled[3]*Dur[3,3])/((Enabled[3])*Math.Max(EndMin,0.000000001))"
+    },
+    {
+      "name": "M2_RepairFraction",
+      "expression": "(Enabled[3]*Dur[3,4])/((Enabled[3])*Math.Max(EndMin,0.000000001))"
+    },
+    {
+      "name": "M2_BlockedFraction",
+      "expression": "(Enabled[3]*Dur[3,5])/((Enabled[3])*Math.Max(EndMin,0.000000001))"
+    },
+    {
+      "name": "M2_MaxQueue",
+      "expression": "MaxBuf[2]"
+    },
+    {
+      "name": "M2_FinalBuffer",
+      "expression": "EndActualBuffer[2]"
+    },
+    {
+      "name": "M2_BufferCountError",
+      "expression": "EndActualBuffer[2]-Buf[2]"
+    },
+    {
+      "name": "M2_PendingCountError",
+      "expression": "EndActualPending[2]-EndExpectedPending[2]"
+    },
+    {
+      "name": "M3_IdleFraction",
+      "expression": "(Enabled[4]*Dur[4,1] + Enabled[5]*Dur[5,1])/((Enabled[4] + Enabled[5])*Math.Max(EndMin,0.000000001))"
+    },
+    {
+      "name": "M3_SetupFraction",
+      "expression": "(Enabled[4]*Dur[4,2] + Enabled[5]*Dur[5,2])/((Enabled[4] + Enabled[5])*Math.Max(EndMin,0.000000001))"
+    },
+    {
+      "name": "M3_ProcessingFraction",
+      "expression": "(Enabled[4]*Dur[4,3] + Enabled[5]*Dur[5,3])/((Enabled[4] + Enabled[5])*Math.Max(EndMin,0.000000001))"
+    },
+    {
+      "name": "M3_RepairFraction",
+      "expression": "(Enabled[4]*Dur[4,4] + Enabled[5]*Dur[5,4])/((Enabled[4] + Enabled[5])*Math.Max(EndMin,0.000000001))"
+    },
+    {
+      "name": "M3_BlockedFraction",
+      "expression": "(Enabled[4]*Dur[4,5] + Enabled[5]*Dur[5,5])/((Enabled[4] + Enabled[5])*Math.Max(EndMin,0.000000001))"
+    },
+    {
+      "name": "M3_MaxQueue",
+      "expression": "MaxBuf[3]"
+    },
+    {
+      "name": "M3_FinalBuffer",
+      "expression": "EndActualBuffer[3]"
+    },
+    {
+      "name": "M3_BufferCountError",
+      "expression": "EndActualBuffer[3]-Buf[3]"
+    },
+    {
+      "name": "M3_PendingCountError",
+      "expression": "EndActualPending[3]-EndExpectedPending[3]"
+    },
+    {
+      "name": "M4_IdleFraction",
+      "expression": "(Enabled[6]*Dur[6,1] + Enabled[7]*Dur[7,1])/((Enabled[6] + Enabled[7])*Math.Max(EndMin,0.000000001))"
+    },
+    {
+      "name": "M4_SetupFraction",
+      "expression": "(Enabled[6]*Dur[6,2] + Enabled[7]*Dur[7,2])/((Enabled[6] + Enabled[7])*Math.Max(EndMin,0.000000001))"
+    },
+    {
+      "name": "M4_ProcessingFraction",
+      "expression": "(Enabled[6]*Dur[6,3] + Enabled[7]*Dur[7,3])/((Enabled[6] + Enabled[7])*Math.Max(EndMin,0.000000001))"
+    },
+    {
+      "name": "M4_RepairFraction",
+      "expression": "(Enabled[6]*Dur[6,4] + Enabled[7]*Dur[7,4])/((Enabled[6] + Enabled[7])*Math.Max(EndMin,0.000000001))"
+    },
+    {
+      "name": "M4_BlockedFraction",
+      "expression": "(Enabled[6]*Dur[6,5] + Enabled[7]*Dur[7,5])/((Enabled[6] + Enabled[7])*Math.Max(EndMin,0.000000001))"
+    },
+    {
+      "name": "M4_MaxQueue",
+      "expression": "MaxBuf[4]"
+    },
+    {
+      "name": "M4_FinalBuffer",
+      "expression": "EndActualBuffer[4]"
+    },
+    {
+      "name": "M4_BufferCountError",
+      "expression": "EndActualBuffer[4]-Buf[4]"
+    },
+    {
+      "name": "M4_PendingCountError",
+      "expression": "EndActualPending[4]-EndExpectedPending[4]"
+    },
+    {
+      "name": "M5_IdleFraction",
+      "expression": "(Enabled[8]*Dur[8,1] + Enabled[9]*Dur[9,1])/((Enabled[8] + Enabled[9])*Math.Max(EndMin,0.000000001))"
+    },
+    {
+      "name": "M5_SetupFraction",
+      "expression": "(Enabled[8]*Dur[8,2] + Enabled[9]*Dur[9,2])/((Enabled[8] + Enabled[9])*Math.Max(EndMin,0.000000001))"
+    },
+    {
+      "name": "M5_ProcessingFraction",
+      "expression": "(Enabled[8]*Dur[8,3] + Enabled[9]*Dur[9,3])/((Enabled[8] + Enabled[9])*Math.Max(EndMin,0.000000001))"
+    },
+    {
+      "name": "M5_RepairFraction",
+      "expression": "(Enabled[8]*Dur[8,4] + Enabled[9]*Dur[9,4])/((Enabled[8] + Enabled[9])*Math.Max(EndMin,0.000000001))"
+    },
+    {
+      "name": "M5_BlockedFraction",
+      "expression": "(Enabled[8]*Dur[8,5] + Enabled[9]*Dur[9,5])/((Enabled[8] + Enabled[9])*Math.Max(EndMin,0.000000001))"
+    },
+    {
+      "name": "M5_MaxQueue",
+      "expression": "MaxBuf[5]"
+    },
+    {
+      "name": "M5_FinalBuffer",
+      "expression": "EndActualBuffer[5]"
+    },
+    {
+      "name": "M5_BufferCountError",
+      "expression": "EndActualBuffer[5]-Buf[5]"
+    },
+    {
+      "name": "M5_PendingCountError",
+      "expression": "EndActualPending[5]-EndExpectedPending[5]"
+    },
+    {
+      "name": "Input_HorizonMin",
+      "expression": "HorizonMin"
+    },
+    {
+      "name": "Input_ArrivalMeanMin",
+      "expression": "ArrivalMeanMin"
+    },
+    {
+      "name": "Input_BufferCap",
+      "expression": "BufferCap"
+    },
+    {
+      "name": "Input_SetupMin",
+      "expression": "SetupMin"
+    },
+    {
+      "name": "Input_CV",
+      "expression": "CV"
+    },
+    {
+      "name": "Input_MTBFMin",
+      "expression": "MTBFMin"
+    },
+    {
+      "name": "Input_MTTRMin",
+      "expression": "MTTRMin"
+    },
+    {
+      "name": "Input_FailOn",
+      "expression": "FailOn"
+    },
+    {
+      "name": "Input_Policy",
+      "expression": "Policy"
+    },
+    {
+      "name": "Input_AgeMin",
+      "expression": "AgeMin"
+    },
+    {
+      "name": "Input_AddM4",
+      "expression": "AddM4"
+    },
+    {
+      "name": "Input_CostHour",
+      "expression": "CostHour"
+    },
+    {
+      "name": "Input_InvestmentPerMachine",
+      "expression": "InvestmentPerMachine"
+    },
+    {
+      "name": "T_ReleaseWaitMin_Count",
+      "expression": "T_ReleaseWaitMin.NumberObservations"
+    },
+    {
+      "name": "T_ReleaseWaitMin_Mean",
+      "expression": "T_ReleaseWaitMin.Average"
+    },
+    {
+      "name": "T_QueueWait_1_Min_Count",
+      "expression": "T_QueueWait_1_Min.NumberObservations"
+    },
+    {
+      "name": "T_QueueWait_1_Min_Mean",
+      "expression": "T_QueueWait_1_Min.Average"
+    },
+    {
+      "name": "T_QueueWait_2_Min_Count",
+      "expression": "T_QueueWait_2_Min.NumberObservations"
+    },
+    {
+      "name": "T_QueueWait_2_Min_Mean",
+      "expression": "T_QueueWait_2_Min.Average"
+    },
+    {
+      "name": "T_QueueWait_3_Min_Count",
+      "expression": "T_QueueWait_3_Min.NumberObservations"
+    },
+    {
+      "name": "T_QueueWait_3_Min_Mean",
+      "expression": "T_QueueWait_3_Min.Average"
+    },
+    {
+      "name": "T_QueueWait_4_Min_Count",
+      "expression": "T_QueueWait_4_Min.NumberObservations"
+    },
+    {
+      "name": "T_QueueWait_4_Min_Mean",
+      "expression": "T_QueueWait_4_Min.Average"
+    },
+    {
+      "name": "T_QueueWait_5_Min_Count",
+      "expression": "T_QueueWait_5_Min.NumberObservations"
+    },
+    {
+      "name": "T_QueueWait_5_Min_Mean",
+      "expression": "T_QueueWait_5_Min.Average"
+    },
+    {
+      "name": "T_CycleMin_Count",
+      "expression": "T_CycleMin.NumberObservations"
+    },
+    {
+      "name": "T_CycleMin_Mean",
+      "expression": "T_CycleMin.Average"
+    },
+    {
+      "name": "T_FlowMin_Count",
+      "expression": "T_FlowMin.NumberObservations"
+    },
+    {
+      "name": "T_FlowMin_Mean",
+      "expression": "T_FlowMin.Average"
+    },
+    {
+      "name": "T_Censored_1_Min_Count",
+      "expression": "T_Censored_1_Min.NumberObservations"
+    },
+    {
+      "name": "T_Censored_1_Min_Mean",
+      "expression": "T_Censored_1_Min.Average"
+    },
+    {
+      "name": "T_Censored_2_Min_Count",
+      "expression": "T_Censored_2_Min.NumberObservations"
+    },
+    {
+      "name": "T_Censored_2_Min_Mean",
+      "expression": "T_Censored_2_Min.Average"
+    },
+    {
+      "name": "T_Censored_3_Min_Count",
+      "expression": "T_Censored_3_Min.NumberObservations"
+    },
+    {
+      "name": "T_Censored_3_Min_Mean",
+      "expression": "T_Censored_3_Min.Average"
+    },
+    {
+      "name": "T_Censored_4_Min_Count",
+      "expression": "T_Censored_4_Min.NumberObservations"
+    },
+    {
+      "name": "T_Censored_4_Min_Mean",
+      "expression": "T_Censored_4_Min.Average"
+    },
+    {
+      "name": "T_Censored_5_Min_Count",
+      "expression": "T_Censored_5_Min.NumberObservations"
+    },
+    {
+      "name": "T_Censored_5_Min_Mean",
+      "expression": "T_Censored_5_Min.Average"
+    },
+    {
+      "name": "S_Buf_1_Mean",
+      "expression": "S_Buf_1.Average"
+    },
+    {
+      "name": "S_Buf_2_Mean",
+      "expression": "S_Buf_2.Average"
+    },
+    {
+      "name": "S_Buf_3_Mean",
+      "expression": "S_Buf_3.Average"
+    },
+    {
+      "name": "S_Buf_4_Mean",
+      "expression": "S_Buf_4.Average"
+    },
+    {
+      "name": "S_Buf_5_Mean",
+      "expression": "S_Buf_5.Average"
+    },
+    {
+      "name": "S_Wip_Mean",
+      "expression": "S_Wip.Average"
+    },
+    {
+      "name": "S_External_Mean",
+      "expression": "S_External.Average"
+    },
+    {
+      "name": "S_Full_1_Mean",
+      "expression": "S_Full_1.Average"
+    },
+    {
+      "name": "S_Full_2_Mean",
+      "expression": "S_Full_2.Average"
+    },
+    {
+      "name": "S_Full_3_Mean",
+      "expression": "S_Full_3.Average"
+    },
+    {
+      "name": "S_Full_4_Mean",
+      "expression": "S_Full_4.Average"
+    },
+    {
+      "name": "S_Full_5_Mean",
+      "expression": "S_Full_5.Average"
+    },
+    {
+      "name": "BatchCount",
+      "expression": "BatchSerial"
+    },
+    {
+      "name": "E01_Revenue",
+      "expression": "Revenue"
+    },
+    {
+      "name": "E02_OperatingCost",
+      "expression": "(CostHour/60*ActiveMin)"
+    },
+    {
+      "name": "E03_Contribution",
+      "expression": "(Revenue-(CostHour/60*ActiveMin))"
+    },
+    {
+      "name": "E04_ContributionPerHour",
+      "expression": "Math.If(((EndMin/60)) > 0, (1)*((Revenue-(CostHour/60*ActiveMin)))/Math.Max(((EndMin/60)),0.000000001), -1)"
+    },
+    {
+      "name": "E05_ContributionMarginPct",
+      "expression": "Math.If((Revenue) > 0, (100)*((Revenue-(CostHour/60*ActiveMin)))/Math.Max((Revenue),0.000000001), -1)"
+    },
+    {
+      "name": "E06_RevenuePerCompleted",
+      "expression": "Math.If((Completed) > 0, (1)*(Revenue)/Math.Max((Completed),0.000000001), -1)"
+    },
+    {
+      "name": "E07_PeriodCostPerCompleted",
+      "expression": "Math.If((Completed) > 0, (1)*((CostHour/60*ActiveMin))/Math.Max((Completed),0.000000001), -1)"
+    },
+    {
+      "name": "E08_ContributionPerCompleted",
+      "expression": "Math.If((Completed) > 0, (1)*((Revenue-(CostHour/60*ActiveMin)))/Math.Max((Completed),0.000000001), -1)"
+    },
+    {
+      "name": "E09_RevenuePerActiveHour",
+      "expression": "Math.If(((ActiveMin/60)) > 0, (1)*(Revenue)/Math.Max(((ActiveMin/60)),0.000000001), -1)"
+    },
+    {
+      "name": "E10_ContributionPerCapacityHour",
+      "expression": "Math.If((((8+AddM4)*(EndMin/60))) > 0, (1)*((Revenue-(CostHour/60*ActiveMin)))/Math.Max((((8+AddM4)*(EndMin/60))),0.000000001), -1)"
+    },
+    {
+      "name": "E11_ProcessingCost",
+      "expression": "CostHour/60*(Dur[1,3] + Dur[2,3] + Dur[3,3] + Dur[4,3] + Dur[5,3] + Dur[6,3] + Dur[7,3] + Dur[8,3] + Dur[9,3])"
+    },
+    {
+      "name": "E12_SetupCost",
+      "expression": "CostHour/60*(Dur[1,2] + Dur[2,2] + Dur[3,2] + Dur[4,2] + Dur[5,2] + Dur[6,2] + Dur[7,2] + Dur[8,2] + Dur[9,2])"
+    },
+    {
+      "name": "E13_SetupCostSharePct",
+      "expression": "Math.If((ActiveMin) > 0, (100)*((Dur[1,2] + Dur[2,2] + Dur[3,2] + Dur[4,2] + Dur[5,2] + Dur[6,2] + Dur[7,2] + Dur[8,2] + Dur[9,2]))/Math.Max((ActiveMin),0.000000001), -1)"
+    },
+    {
+      "name": "E14_ProcessingHours",
+      "expression": "(Dur[1,3] + Dur[2,3] + Dur[3,3] + Dur[4,3] + Dur[5,3] + Dur[6,3] + Dur[7,3] + Dur[8,3] + Dur[9,3])/60"
+    },
+    {
+      "name": "E15_SetupHours",
+      "expression": "(Dur[1,2] + Dur[2,2] + Dur[3,2] + Dur[4,2] + Dur[5,2] + Dur[6,2] + Dur[7,2] + Dur[8,2] + Dur[9,2])/60"
+    },
+    {
+      "name": "E16_BlockedHours",
+      "expression": "(Dur[1,5] + Dur[2,5] + Dur[3,5] + Dur[4,5] + Dur[5,5] + Dur[6,5] + Dur[7,5] + Dur[8,5] + Dur[9,5])/60"
+    },
+    {
+      "name": "E17_RepairHours",
+      "expression": "(Dur[1,4] + Dur[2,4] + Dur[3,4] + Dur[4,4] + Dur[5,4] + Dur[6,4] + Dur[7,4] + Dur[8,4] + Dur[9,4])/60"
+    },
+    {
+      "name": "E18_IdleHours",
+      "expression": "(Dur[1,1] + Dur[2,1] + Dur[3,1] + Dur[4,1] + Dur[5,1] + Dur[6,1] + Dur[7,1] + Dur[8,1] + Dur[9,1])/60"
+    },
+    {
+      "name": "E19_ProductiveCapacityPct",
+      "expression": "Math.If((((8+AddM4)*EndMin)) > 0, (100)*((Dur[1,3] + Dur[2,3] + Dur[3,3] + Dur[4,3] + Dur[5,3] + Dur[6,3] + Dur[7,3] + Dur[8,3] + Dur[9,3]))/Math.Max((((8+AddM4)*EndMin)),0.000000001), -1)"
+    },
+    {
+      "name": "E20_BlockedCapacityPct",
+      "expression": "Math.If((((8+AddM4)*EndMin)) > 0, (100)*((Dur[1,5] + Dur[2,5] + Dur[3,5] + Dur[4,5] + Dur[5,5] + Dur[6,5] + Dur[7,5] + Dur[8,5] + Dur[9,5]))/Math.Max((((8+AddM4)*EndMin)),0.000000001), -1)"
+    },
+    {
+      "name": "E21_WipUnitHours",
+      "expression": "S_Wip.Average*(EndMin/60)"
+    },
+    {
+      "name": "E22_OutsideUnitHours",
+      "expression": "S_External.Average*(EndMin/60)"
+    },
+    {
+      "name": "E23_EndUnfinished",
+      "expression": "Wip+External"
+    },
+    {
+      "name": "E24_WindowCompletionPct",
+      "expression": "Math.If((Arrived) > 0, (100)*(Completed)/Math.Max((Arrived),0.000000001), -1)"
+    },
+    {
+      "name": "E25_OutsideSharePct",
+      "expression": "Math.If((Arrived) > 0, (100)*(External)/Math.Max((Arrived),0.000000001), -1)"
+    },
+    {
+      "name": "E26_MixDeviationPct",
+      "expression": "Math.If(Completed>0,50*(Math.Abs(Done[1]/Math.Max(Completed,1)-0.30)+Math.Abs(Done[2]/Math.Max(Completed,1)-0.25)+Math.Abs(Done[3]/Math.Max(Completed,1)-0.25)+Math.Abs(Done[4]/Math.Max(Completed,1)-0.20)),-1)"
+    },
+    {
+      "name": "E27_P1OutputSharePct",
+      "expression": "Math.If((Completed) > 0, (100)*(Done[1])/Math.Max((Completed),0.000000001), -1)"
+    },
+    {
+      "name": "E28_P2OutputSharePct",
+      "expression": "Math.If((Completed) > 0, (100)*(Done[2])/Math.Max((Completed),0.000000001), -1)"
+    },
+    {
+      "name": "E29_P3OutputSharePct",
+      "expression": "Math.If((Completed) > 0, (100)*(Done[3])/Math.Max((Completed),0.000000001), -1)"
+    },
+    {
+      "name": "E30_P4OutputSharePct",
+      "expression": "Math.If((Completed) > 0, (100)*(Done[4])/Math.Max((Completed),0.000000001), -1)"
+    },
+    {
+      "name": "E31_P1Revenue",
+      "expression": "Done[1]*Price[1]"
+    },
+    {
+      "name": "E32_P2Revenue",
+      "expression": "Done[2]*Price[2]"
+    },
+    {
+      "name": "E33_P3Revenue",
+      "expression": "Done[3]*Price[3]"
+    },
+    {
+      "name": "E34_P4Revenue",
+      "expression": "Done[4]*Price[4]"
+    },
+    {
+      "name": "E35_M2ActivePct",
+      "expression": "Math.If((EndMin) > 0, (100)*((Dur[3,2]+Dur[3,3]))/Math.Max((EndMin),0.000000001), -1)"
+    },
+    {
+      "name": "E36_M1BlockedPct",
+      "expression": "Math.If(((2*EndMin)) > 0, (100)*((Dur[1,5]+Dur[2,5]))/Math.Max(((2*EndMin)),0.000000001), -1)"
+    },
+    {
+      "name": "E37_AddedCapital",
+      "expression": "AddM4*InvestmentPerMachine"
+    },
+    {
+      "name": "E38_TotalSetups",
+      "expression": "SetupCount[1]+SetupCount[2]+SetupCount[3]+SetupCount[4]+SetupCount[5]+SetupCount[6]+SetupCount[7]+SetupCount[8]+SetupCount[9]"
+    },
+    {
+      "name": "E39_CostSplitError",
+      "expression": "(CostHour/60*ActiveMin)-CostHour/60*((Dur[1,2] + Dur[2,2] + Dur[3,2] + Dur[4,2] + Dur[5,2] + Dur[6,2] + Dur[7,2] + Dur[8,2] + Dur[9,2])+(Dur[1,3] + Dur[2,3] + Dur[3,3] + Dur[4,3] + Dur[5,3] + Dur[6,3] + Dur[7,3] + Dur[8,3] + Dur[9,3]))"
+    },
+    {
+      "name": "E40_CapacityHoursError",
+      "expression": "((Dur[1,1] + Dur[2,1] + Dur[3,1] + Dur[4,1] + Dur[5,1] + Dur[6,1] + Dur[7,1] + Dur[8,1] + Dur[9,1])+(Dur[1,2] + Dur[2,2] + Dur[3,2] + Dur[4,2] + Dur[5,2] + Dur[6,2] + Dur[7,2] + Dur[8,2] + Dur[9,2])+(Dur[1,3] + Dur[2,3] + Dur[3,3] + Dur[4,3] + Dur[5,3] + Dur[6,3] + Dur[7,3] + Dur[8,3] + Dur[9,3])+(Dur[1,4] + Dur[2,4] + Dur[3,4] + Dur[4,4] + Dur[5,4] + Dur[6,4] + Dur[7,4] + Dur[8,4] + Dur[9,4])+(Dur[1,5] + Dur[2,5] + Dur[3,5] + Dur[4,5] + Dur[5,5] + Dur[6,5] + Dur[7,5] + Dur[8,5] + Dur[9,5]))/60-((8+AddM4)*(EndMin/60))"
+    },
+    {
+      "name": "M2Competitions",
+      "expression": "M2Competitions"
+    },
+    {
+      "name": "M2WinsP1",
+      "expression": "M2WinsP1"
+    },
+    {
+      "name": "M2NextSlot",
+      "expression": "M2NextSlot"
+    },
+    {
+      "name": "M2PhaseErrors",
+      "expression": "M2PhaseErrors"
+    },
+    {
+      "name": "ArrivedP1",
+      "expression": "TypeArrivals[1]"
+    },
+    {
+      "name": "ExternalP1",
+      "expression": "TypeArrivals[1]-TypeEntry[1]"
+    },
+    {
+      "name": "WipP1",
+      "expression": "TypeEntry[1]-Done[1]"
+    },
+    {
+      "name": "ArrivedP2",
+      "expression": "TypeArrivals[2]"
+    },
+    {
+      "name": "ExternalP2",
+      "expression": "TypeArrivals[2]-TypeEntry[2]"
+    },
+    {
+      "name": "WipP2",
+      "expression": "TypeEntry[2]-Done[2]"
+    },
+    {
+      "name": "ArrivedP3",
+      "expression": "TypeArrivals[3]"
+    },
+    {
+      "name": "ExternalP3",
+      "expression": "TypeArrivals[3]-TypeEntry[3]"
+    },
+    {
+      "name": "WipP3",
+      "expression": "TypeEntry[3]-Done[3]"
+    },
+    {
+      "name": "ArrivedP4",
+      "expression": "TypeArrivals[4]"
+    },
+    {
+      "name": "ExternalP4",
+      "expression": "TypeArrivals[4]-TypeEntry[4]"
+    },
+    {
+      "name": "WipP4",
+      "expression": "TypeEntry[4]-Done[4]"
+    },
+    {
+      "name": "M2PendingP1",
+      "expression": "M2Pending[1]"
+    },
+    {
+      "name": "M2AdmittedP1",
+      "expression": "M2Admissions[1]"
+    },
+    {
+      "name": "M2AdmittedWaitSumP1",
+      "expression": "M2WaitSum[1]"
+    },
+    {
+      "name": "M2CensoredWaitSumP1",
+      "expression": "M2Pending[1]*EndMin-M2PendingSince[1]"
+    },
+    {
+      "name": "M2PendingP3",
+      "expression": "M2Pending[3]"
+    },
+    {
+      "name": "M2AdmittedP3",
+      "expression": "M2Admissions[3]"
+    },
+    {
+      "name": "M2AdmittedWaitSumP3",
+      "expression": "M2WaitSum[3]"
+    },
+    {
+      "name": "M2CensoredWaitSumP3",
+      "expression": "M2Pending[3]*EndMin-M2PendingSince[3]"
+    }
+  ],
+  "scenarios": [
+    {
+      "name": "A_FIFO",
+      "controls": {
+        "HorizonMin": "2400",
+        "ArrivalMeanMin": "10",
+        "BufferCap": "50",
+        "SetupMin": "15",
+        "CV": "0.1",
+        "MTBFMin": "6000",
+        "MTTRMin": "240",
+        "FailOn": "1",
+        "Policy": "0",
+        "AgeMin": "120",
+        "AddM4": "0",
+        "CostHour": "100",
+        "InvestmentPerMachine": "500000",
+        "NowMin": "60 * Run.TimeNow",
+        "M2Quota": "0"
+      },
+      "replications": 3
+    },
+    {
+      "name": "B_QuotaFamily",
+      "controls": {
+        "HorizonMin": "2400",
+        "ArrivalMeanMin": "10",
+        "BufferCap": "50",
+        "SetupMin": "15",
+        "CV": "0.1",
+        "MTBFMin": "6000",
+        "MTTRMin": "240",
+        "FailOn": "1",
+        "Policy": "1",
+        "AgeMin": "120",
+        "AddM4": "0",
+        "CostHour": "100",
+        "InvestmentPerMachine": "500000",
+        "NowMin": "60 * Run.TimeNow",
+        "M2Quota": "1"
+      },
+      "replications": 3
+    },
+    {
+      "name": "C_QuotaFamilyAddM4",
+      "controls": {
+        "HorizonMin": "2400",
+        "ArrivalMeanMin": "10",
+        "BufferCap": "50",
+        "SetupMin": "15",
+        "CV": "0.1",
+        "MTBFMin": "6000",
+        "MTTRMin": "240",
+        "FailOn": "1",
+        "Policy": "1",
+        "AgeMin": "120",
+        "AddM4": "1",
+        "CostHour": "100",
+        "InvestmentPerMachine": "500000",
+        "NowMin": "60 * Run.TimeNow",
+        "M2Quota": "1"
+      },
+      "replications": 3
+    }
+  ]
+}

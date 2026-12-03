@@ -1,0 +1,628 @@
+{
+  "experiment_name": "Case22_WeeklyBalance_2400",
+  "start_time": "2026-11-20T08:00:00",
+  "run_minutes": 2400,
+  "warmup_minutes": 0,
+  "replications": 10,
+  "responses": [
+    {
+      "name": "EndMin",
+      "expression": "EndMin"
+    },
+    {
+      "name": "Completed",
+      "expression": "Completed"
+    },
+    {
+      "name": "External",
+      "expression": "External"
+    },
+    {
+      "name": "Arrived",
+      "expression": "Arrived"
+    },
+    {
+      "name": "Wip",
+      "expression": "Wip"
+    },
+    {
+      "name": "ArrivedP1",
+      "expression": "TypeArrivals[1]"
+    },
+    {
+      "name": "DoneP1",
+      "expression": "Done[1]"
+    },
+    {
+      "name": "ExternalP1",
+      "expression": "TypeArrivals[1]-TypeEntry[1]"
+    },
+    {
+      "name": "WipP1",
+      "expression": "TypeEntry[1]-Done[1]"
+    },
+    {
+      "name": "ArrivedP2",
+      "expression": "TypeArrivals[2]"
+    },
+    {
+      "name": "DoneP2",
+      "expression": "Done[2]"
+    },
+    {
+      "name": "ExternalP2",
+      "expression": "TypeArrivals[2]-TypeEntry[2]"
+    },
+    {
+      "name": "WipP2",
+      "expression": "TypeEntry[2]-Done[2]"
+    },
+    {
+      "name": "ArrivedP3",
+      "expression": "TypeArrivals[3]"
+    },
+    {
+      "name": "DoneP3",
+      "expression": "Done[3]"
+    },
+    {
+      "name": "ExternalP3",
+      "expression": "TypeArrivals[3]-TypeEntry[3]"
+    },
+    {
+      "name": "WipP3",
+      "expression": "TypeEntry[3]-Done[3]"
+    },
+    {
+      "name": "ArrivedP4",
+      "expression": "TypeArrivals[4]"
+    },
+    {
+      "name": "DoneP4",
+      "expression": "Done[4]"
+    },
+    {
+      "name": "ExternalP4",
+      "expression": "TypeArrivals[4]-TypeEntry[4]"
+    },
+    {
+      "name": "WipP4",
+      "expression": "TypeEntry[4]-Done[4]"
+    },
+    {
+      "name": "WipContentsError",
+      "expression": "(EndActualBuffer[1] + EndActualBuffer[2] + EndActualBuffer[3] + EndActualBuffer[4] + EndActualBuffer[5] + EndActualWork[1] + EndActualWork[2] + EndActualWork[3] + EndActualWork[4] + EndActualWork[5] + EndActualWork[6] + EndActualWork[7] + EndActualWork[8] + EndActualWork[9])-Wip"
+    },
+    {
+      "name": "WipDirectContentsError",
+      "expression": "(Buffer_1.Contents + Buffer_2.Contents + Buffer_3.Contents + Buffer_4.Contents + Buffer_5.Contents + Work_1.Contents + Work_2.Contents + Work_3.Contents + Work_4.Contents + Work_5.Contents + Work_6.Contents + Work_7.Contents + Work_8.Contents + Work_9.Contents)-Wip"
+    }
+  ],
+  "scenarios": [
+    {
+      "name": "P00_Base",
+      "replications": 10,
+      "controls": {
+        "HorizonMin": "2400",
+        "ArrivalMeanMin": "10",
+        "BufferCap": "50",
+        "SetupMin": "15",
+        "CV": "0.1",
+        "MTBFMin": "6000",
+        "MTTRMin": "240",
+        "FailOn": "1",
+        "Policy": "0",
+        "AgeMin": "120",
+        "AddM4": "0",
+        "CostHour": "100",
+        "InvestmentPerMachine": "500000",
+        "NowMin": "60 * Run.TimeNow",
+        "M2Quota": "0"
+      }
+    },
+    {
+      "name": "P01_Arrival7p5",
+      "replications": 10,
+      "controls": {
+        "HorizonMin": "2400",
+        "ArrivalMeanMin": "7.5",
+        "BufferCap": "50",
+        "SetupMin": "15",
+        "CV": "0.1",
+        "MTBFMin": "6000",
+        "MTTRMin": "240",
+        "FailOn": "1",
+        "Policy": "0",
+        "AgeMin": "120",
+        "AddM4": "0",
+        "CostHour": "100",
+        "InvestmentPerMachine": "500000",
+        "NowMin": "60 * Run.TimeNow",
+        "M2Quota": "0"
+      }
+    },
+    {
+      "name": "P02_Arrival15",
+      "replications": 10,
+      "controls": {
+        "HorizonMin": "2400",
+        "ArrivalMeanMin": "15",
+        "BufferCap": "50",
+        "SetupMin": "15",
+        "CV": "0.1",
+        "MTBFMin": "6000",
+        "MTTRMin": "240",
+        "FailOn": "1",
+        "Policy": "0",
+        "AgeMin": "120",
+        "AddM4": "0",
+        "CostHour": "100",
+        "InvestmentPerMachine": "500000",
+        "NowMin": "60 * Run.TimeNow",
+        "M2Quota": "0"
+      }
+    },
+    {
+      "name": "P03_Buffer25",
+      "replications": 10,
+      "controls": {
+        "HorizonMin": "2400",
+        "ArrivalMeanMin": "10",
+        "BufferCap": "25",
+        "SetupMin": "15",
+        "CV": "0.1",
+        "MTBFMin": "6000",
+        "MTTRMin": "240",
+        "FailOn": "1",
+        "Policy": "0",
+        "AgeMin": "120",
+        "AddM4": "0",
+        "CostHour": "100",
+        "InvestmentPerMachine": "500000",
+        "NowMin": "60 * Run.TimeNow",
+        "M2Quota": "0"
+      }
+    },
+    {
+      "name": "P04_Buffer100",
+      "replications": 10,
+      "controls": {
+        "HorizonMin": "2400",
+        "ArrivalMeanMin": "10",
+        "BufferCap": "100",
+        "SetupMin": "15",
+        "CV": "0.1",
+        "MTBFMin": "6000",
+        "MTTRMin": "240",
+        "FailOn": "1",
+        "Policy": "0",
+        "AgeMin": "120",
+        "AddM4": "0",
+        "CostHour": "100",
+        "InvestmentPerMachine": "500000",
+        "NowMin": "60 * Run.TimeNow",
+        "M2Quota": "0"
+      }
+    },
+    {
+      "name": "P05_Setup7p5",
+      "replications": 10,
+      "controls": {
+        "HorizonMin": "2400",
+        "ArrivalMeanMin": "10",
+        "BufferCap": "50",
+        "SetupMin": "7.5",
+        "CV": "0.1",
+        "MTBFMin": "6000",
+        "MTTRMin": "240",
+        "FailOn": "1",
+        "Policy": "0",
+        "AgeMin": "120",
+        "AddM4": "0",
+        "CostHour": "100",
+        "InvestmentPerMachine": "500000",
+        "NowMin": "60 * Run.TimeNow",
+        "M2Quota": "0"
+      }
+    },
+    {
+      "name": "P06_NoSetup",
+      "replications": 10,
+      "controls": {
+        "HorizonMin": "2400",
+        "ArrivalMeanMin": "10",
+        "BufferCap": "50",
+        "SetupMin": "0",
+        "CV": "0.1",
+        "MTBFMin": "6000",
+        "MTTRMin": "240",
+        "FailOn": "1",
+        "Policy": "0",
+        "AgeMin": "120",
+        "AddM4": "0",
+        "CostHour": "100",
+        "InvestmentPerMachine": "500000",
+        "NowMin": "60 * Run.TimeNow",
+        "M2Quota": "0"
+      }
+    },
+    {
+      "name": "P07_MTBF3000",
+      "replications": 10,
+      "controls": {
+        "HorizonMin": "2400",
+        "ArrivalMeanMin": "10",
+        "BufferCap": "50",
+        "SetupMin": "15",
+        "CV": "0.1",
+        "MTBFMin": "3000",
+        "MTTRMin": "240",
+        "FailOn": "1",
+        "Policy": "0",
+        "AgeMin": "120",
+        "AddM4": "0",
+        "CostHour": "100",
+        "InvestmentPerMachine": "500000",
+        "NowMin": "60 * Run.TimeNow",
+        "M2Quota": "0"
+      }
+    },
+    {
+      "name": "P08_MTBF12000",
+      "replications": 10,
+      "controls": {
+        "HorizonMin": "2400",
+        "ArrivalMeanMin": "10",
+        "BufferCap": "50",
+        "SetupMin": "15",
+        "CV": "0.1",
+        "MTBFMin": "12000",
+        "MTTRMin": "240",
+        "FailOn": "1",
+        "Policy": "0",
+        "AgeMin": "120",
+        "AddM4": "0",
+        "CostHour": "100",
+        "InvestmentPerMachine": "500000",
+        "NowMin": "60 * Run.TimeNow",
+        "M2Quota": "0"
+      }
+    },
+    {
+      "name": "P09_MTTR120",
+      "replications": 10,
+      "controls": {
+        "HorizonMin": "2400",
+        "ArrivalMeanMin": "10",
+        "BufferCap": "50",
+        "SetupMin": "15",
+        "CV": "0.1",
+        "MTBFMin": "6000",
+        "MTTRMin": "120",
+        "FailOn": "1",
+        "Policy": "0",
+        "AgeMin": "120",
+        "AddM4": "0",
+        "CostHour": "100",
+        "InvestmentPerMachine": "500000",
+        "NowMin": "60 * Run.TimeNow",
+        "M2Quota": "0"
+      }
+    },
+    {
+      "name": "P10_MTTR480",
+      "replications": 10,
+      "controls": {
+        "HorizonMin": "2400",
+        "ArrivalMeanMin": "10",
+        "BufferCap": "50",
+        "SetupMin": "15",
+        "CV": "0.1",
+        "MTBFMin": "6000",
+        "MTTRMin": "480",
+        "FailOn": "1",
+        "Policy": "0",
+        "AgeMin": "120",
+        "AddM4": "0",
+        "CostHour": "100",
+        "InvestmentPerMachine": "500000",
+        "NowMin": "60 * Run.TimeNow",
+        "M2Quota": "0"
+      }
+    },
+    {
+      "name": "P11_AddM4",
+      "replications": 10,
+      "controls": {
+        "HorizonMin": "2400",
+        "ArrivalMeanMin": "10",
+        "BufferCap": "50",
+        "SetupMin": "15",
+        "CV": "0.1",
+        "MTBFMin": "6000",
+        "MTTRMin": "240",
+        "FailOn": "1",
+        "Policy": "0",
+        "AgeMin": "120",
+        "AddM4": "1",
+        "CostHour": "100",
+        "InvestmentPerMachine": "500000",
+        "NowMin": "60 * Run.TimeNow",
+        "M2Quota": "0"
+      }
+    },
+    {
+      "name": "P12_NoFailure",
+      "replications": 10,
+      "controls": {
+        "HorizonMin": "2400",
+        "ArrivalMeanMin": "10",
+        "BufferCap": "50",
+        "SetupMin": "15",
+        "CV": "0.1",
+        "MTBFMin": "6000",
+        "MTTRMin": "240",
+        "FailOn": "0",
+        "Policy": "0",
+        "AgeMin": "120",
+        "AddM4": "0",
+        "CostHour": "100",
+        "InvestmentPerMachine": "500000",
+        "NowMin": "60 * Run.TimeNow",
+        "M2Quota": "0"
+      }
+    },
+    {
+      "name": "R01_SameFamily",
+      "replications": 10,
+      "controls": {
+        "HorizonMin": "2400",
+        "ArrivalMeanMin": "10",
+        "BufferCap": "50",
+        "SetupMin": "15",
+        "CV": "0.1",
+        "MTBFMin": "6000",
+        "MTTRMin": "240",
+        "FailOn": "1",
+        "Policy": "1",
+        "AgeMin": "120",
+        "AddM4": "0",
+        "CostHour": "100",
+        "InvestmentPerMachine": "500000",
+        "NowMin": "60 * Run.TimeNow",
+        "M2Quota": "0"
+      }
+    },
+    {
+      "name": "R02_Age60",
+      "replications": 10,
+      "controls": {
+        "HorizonMin": "2400",
+        "ArrivalMeanMin": "10",
+        "BufferCap": "50",
+        "SetupMin": "15",
+        "CV": "0.1",
+        "MTBFMin": "6000",
+        "MTTRMin": "240",
+        "FailOn": "1",
+        "Policy": "2",
+        "AgeMin": "60",
+        "AddM4": "0",
+        "CostHour": "100",
+        "InvestmentPerMachine": "500000",
+        "NowMin": "60 * Run.TimeNow",
+        "M2Quota": "0"
+      }
+    },
+    {
+      "name": "R03_Age120",
+      "replications": 10,
+      "controls": {
+        "HorizonMin": "2400",
+        "ArrivalMeanMin": "10",
+        "BufferCap": "50",
+        "SetupMin": "15",
+        "CV": "0.1",
+        "MTBFMin": "6000",
+        "MTTRMin": "240",
+        "FailOn": "1",
+        "Policy": "2",
+        "AgeMin": "120",
+        "AddM4": "0",
+        "CostHour": "100",
+        "InvestmentPerMachine": "500000",
+        "NowMin": "60 * Run.TimeNow",
+        "M2Quota": "0"
+      }
+    },
+    {
+      "name": "R04_Age240",
+      "replications": 10,
+      "controls": {
+        "HorizonMin": "2400",
+        "ArrivalMeanMin": "10",
+        "BufferCap": "50",
+        "SetupMin": "15",
+        "CV": "0.1",
+        "MTBFMin": "6000",
+        "MTTRMin": "240",
+        "FailOn": "1",
+        "Policy": "2",
+        "AgeMin": "240",
+        "AddM4": "0",
+        "CostHour": "100",
+        "InvestmentPerMachine": "500000",
+        "NowMin": "60 * Run.TimeNow",
+        "M2Quota": "0"
+      }
+    },
+    {
+      "name": "R05_Load_Same",
+      "replications": 10,
+      "controls": {
+        "HorizonMin": "2400",
+        "ArrivalMeanMin": "7.5",
+        "BufferCap": "50",
+        "SetupMin": "15",
+        "CV": "0.1",
+        "MTBFMin": "6000",
+        "MTTRMin": "240",
+        "FailOn": "1",
+        "Policy": "1",
+        "AgeMin": "120",
+        "AddM4": "0",
+        "CostHour": "100",
+        "InvestmentPerMachine": "500000",
+        "NowMin": "60 * Run.TimeNow",
+        "M2Quota": "0"
+      }
+    },
+    {
+      "name": "R06_Load_Age",
+      "replications": 10,
+      "controls": {
+        "HorizonMin": "2400",
+        "ArrivalMeanMin": "7.5",
+        "BufferCap": "50",
+        "SetupMin": "15",
+        "CV": "0.1",
+        "MTBFMin": "6000",
+        "MTTRMin": "240",
+        "FailOn": "1",
+        "Policy": "2",
+        "AgeMin": "120",
+        "AddM4": "0",
+        "CostHour": "100",
+        "InvestmentPerMachine": "500000",
+        "NowMin": "60 * Run.TimeNow",
+        "M2Quota": "0"
+      }
+    },
+    {
+      "name": "R07_Buffer_Same",
+      "replications": 10,
+      "controls": {
+        "HorizonMin": "2400",
+        "ArrivalMeanMin": "10",
+        "BufferCap": "25",
+        "SetupMin": "15",
+        "CV": "0.1",
+        "MTBFMin": "6000",
+        "MTTRMin": "240",
+        "FailOn": "1",
+        "Policy": "1",
+        "AgeMin": "120",
+        "AddM4": "0",
+        "CostHour": "100",
+        "InvestmentPerMachine": "500000",
+        "NowMin": "60 * Run.TimeNow",
+        "M2Quota": "0"
+      }
+    },
+    {
+      "name": "R08_Buffer_Age",
+      "replications": 10,
+      "controls": {
+        "HorizonMin": "2400",
+        "ArrivalMeanMin": "10",
+        "BufferCap": "25",
+        "SetupMin": "15",
+        "CV": "0.1",
+        "MTBFMin": "6000",
+        "MTTRMin": "240",
+        "FailOn": "1",
+        "Policy": "2",
+        "AgeMin": "120",
+        "AddM4": "0",
+        "CostHour": "100",
+        "InvestmentPerMachine": "500000",
+        "NowMin": "60 * Run.TimeNow",
+        "M2Quota": "0"
+      }
+    },
+    {
+      "name": "R09_Setup_Same",
+      "replications": 10,
+      "controls": {
+        "HorizonMin": "2400",
+        "ArrivalMeanMin": "10",
+        "BufferCap": "50",
+        "SetupMin": "7.5",
+        "CV": "0.1",
+        "MTBFMin": "6000",
+        "MTTRMin": "240",
+        "FailOn": "1",
+        "Policy": "1",
+        "AgeMin": "120",
+        "AddM4": "0",
+        "CostHour": "100",
+        "InvestmentPerMachine": "500000",
+        "NowMin": "60 * Run.TimeNow",
+        "M2Quota": "0"
+      }
+    },
+    {
+      "name": "R10_Setup_Age",
+      "replications": 10,
+      "controls": {
+        "HorizonMin": "2400",
+        "ArrivalMeanMin": "10",
+        "BufferCap": "50",
+        "SetupMin": "7.5",
+        "CV": "0.1",
+        "MTBFMin": "6000",
+        "MTTRMin": "240",
+        "FailOn": "1",
+        "Policy": "2",
+        "AgeMin": "120",
+        "AddM4": "0",
+        "CostHour": "100",
+        "InvestmentPerMachine": "500000",
+        "NowMin": "60 * Run.TimeNow",
+        "M2Quota": "0"
+      }
+    },
+    {
+      "name": "R11_M4_Same",
+      "replications": 10,
+      "controls": {
+        "HorizonMin": "2400",
+        "ArrivalMeanMin": "10",
+        "BufferCap": "50",
+        "SetupMin": "15",
+        "CV": "0.1",
+        "MTBFMin": "6000",
+        "MTTRMin": "240",
+        "FailOn": "1",
+        "Policy": "1",
+        "AgeMin": "120",
+        "AddM4": "1",
+        "CostHour": "100",
+        "InvestmentPerMachine": "500000",
+        "NowMin": "60 * Run.TimeNow",
+        "M2Quota": "0"
+      }
+    },
+    {
+      "name": "R12_M4_Age",
+      "replications": 10,
+      "controls": {
+        "HorizonMin": "2400",
+        "ArrivalMeanMin": "10",
+        "BufferCap": "50",
+        "SetupMin": "15",
+        "CV": "0.1",
+        "MTBFMin": "6000",
+        "MTTRMin": "240",
+        "FailOn": "1",
+        "Policy": "2",
+        "AgeMin": "120",
+        "AddM4": "1",
+        "CostHour": "100",
+        "InvestmentPerMachine": "500000",
+        "NowMin": "60 * Run.TimeNow",
+        "M2Quota": "0"
+      }
+    }
+  ]
+}

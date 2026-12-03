@@ -1,0 +1,38 @@
+[
+  {
+    "scenario": "P00",
+    "native_events": 2574,
+    "replay_events": 2574,
+    "different": 0,
+    "first": null,
+    "compact_done": 258,
+    "conservation_error": 0
+  },
+  {
+    "scenario": "P12",
+    "native_events": 3412,
+    "replay_events": 3412,
+    "different": 0,
+    "first": null,
+    "compact_done": 352,
+    "conservation_error": 0
+  },
+  {
+    "scenario": "B",
+    "native_events": 5539,
+    "replay_events": 5539,
+    "different": 0,
+    "first": null,
+    "compact_done": 412,
+    "conservation_error": 0
+  },
+  {
+    "scenario": "C",
+    "native_events": 5898,
+    "replay_events": 5898,
+    "different": 0,
+    "first": null,
+    "compact_done": 477,
+    "conservation_error": 0
+  }
+]

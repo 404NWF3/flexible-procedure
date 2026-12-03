@@ -1,0 +1,482 @@
+[
+  {
+    "scenario": "P00",
+    "rep": 1,
+    "native_events": 7198,
+    "replay_events": 7198,
+    "different": 0,
+    "first": null
+  },
+  {
+    "scenario": "P00",
+    "rep": 2,
+    "native_events": 8204,
+    "replay_events": 8204,
+    "different": 0,
+    "first": null
+  },
+  {
+    "scenario": "P00",
+    "rep": 3,
+    "native_events": 8557,
+    "replay_events": 8557,
+    "different": 0,
+    "first": null
+  },
+  {
+    "scenario": "P00",
+    "rep": 4,
+    "native_events": 7856,
+    "replay_events": 7856,
+    "different": 0,
+    "first": null
+  },
+  {
+    "scenario": "P00",
+    "rep": 5,
+    "native_events": 8571,
+    "replay_events": 8571,
+    "different": 0,
+    "first": null
+  },
+  {
+    "scenario": "P00",
+    "rep": 6,
+    "native_events": 6641,
+    "replay_events": 6641,
+    "different": 0,
+    "first": null
+  },
+  {
+    "scenario": "P00",
+    "rep": 7,
+    "native_events": 8674,
+    "replay_events": 8674,
+    "different": 0,
+    "first": null
+  },
+  {
+    "scenario": "P00",
+    "rep": 8,
+    "native_events": 8635,
+    "replay_events": 8635,
+    "different": 0,
+    "first": null
+  },
+  {
+    "scenario": "P00",
+    "rep": 9,
+    "native_events": 8928,
+    "replay_events": 8928,
+    "different": 0,
+    "first": null
+  },
+  {
+    "scenario": "P00",
+    "rep": 10,
+    "native_events": 9391,
+    "replay_events": 9391,
+    "different": 0,
+    "first": null
+  },
+  {
+    "scenario": "P00",
+    "rep": 11,
+    "native_events": 8617,
+    "replay_events": 8617,
+    "different": 0,
+    "first": null
+  },
+  {
+    "scenario": "P00",
+    "rep": 12,
+    "native_events": 8679,
+    "replay_events": 8679,
+    "different": 0,
+    "first": null
+  },
+  {
+    "scenario": "P00",
+    "rep": 13,
+    "native_events": 8643,
+    "replay_events": 8643,
+    "different": 0,
+    "first": null
+  },
+  {
+    "scenario": "P00",
+    "rep": 14,
+    "native_events": 8432,
+    "replay_events": 8432,
+    "different": 0,
+    "first": null
+  },
+  {
+    "scenario": "P00",
+    "rep": 15,
+    "native_events": 7979,
+    "replay_events": 7979,
+    "different": 0,
+    "first": null
+  },
+  {
+    "scenario": "P00",
+    "rep": 16,
+    "native_events": 8767,
+    "replay_events": 8767,
+    "different": 0,
+    "first": null
+  },
+  {
+    "scenario": "P00",
+    "rep": 17,
+    "native_events": 8418,
+    "replay_events": 8418,
+    "different": 0,
+    "first": null
+  },
+  {
+    "scenario": "P00",
+    "rep": 18,
+    "native_events": 8511,
+    "replay_events": 8511,
+    "different": 0,
+    "first": null
+  },
+  {
+    "scenario": "P00",
+    "rep": 19,
+    "native_events": 8027,
+    "replay_events": 8027,
+    "different": 0,
+    "first": null
+  },
+  {
+    "scenario": "P00",
+    "rep": 20,
+    "native_events": 8325,
+    "replay_events": 8325,
+    "different": 0,
+    "first": null
+  },
+  {
+    "scenario": "P00",
+    "rep": 21,
+    "native_events": 8397,
+    "replay_events": 8397,
+    "different": 0,
+    "first": null
+  },
+  {
+    "scenario": "P00",
+    "rep": 22,
+    "native_events": 7818,
+    "replay_events": 7818,
+    "different": 0,
+    "first": null
+  },
+  {
+    "scenario": "P00",
+    "rep": 23,
+    "native_events": 8505,
+    "replay_events": 8505,
+    "different": 0,
+    "first": null
+  },
+  {
+    "scenario": "P00",
+    "rep": 24,
+    "native_events": 8331,
+    "replay_events": 8331,
+    "different": 0,
+    "first": null
+  },
+  {
+    "scenario": "P00",
+    "rep": 25,
+    "native_events": 8727,
+    "replay_events": 8727,
+    "different": 0,
+    "first": null
+  },
+  {
+    "scenario": "P00",
+    "rep": 26,
+    "native_events": 8381,
+    "replay_events": 8381,
+    "different": 0,
+    "first": null
+  },
+  {
+    "scenario": "P00",
+    "rep": 27,
+    "native_events": 8468,
+    "replay_events": 8468,
+    "different": 0,
+    "first": null
+  },
+  {
+    "scenario": "P00",
+    "rep": 28,
+    "native_events": 8260,
+    "replay_events": 8260,
+    "different": 0,
+    "first": null
+  },
+  {
+    "scenario": "P00",
+    "rep": 29,
+    "native_events": 8105,
+    "replay_events": 8105,
+    "different": 0,
+    "first": null
+  },
+  {
+    "scenario": "P00",
+    "rep": 30,
+    "native_events": 7746,
+    "replay_events": 7746,
+    "different": 0,
+    "first": null
+  },
+  {
+    "scenario": "P12",
+    "rep": 1,
+    "native_events": 8501,
+    "replay_events": 8501,
+    "different": 0,
+    "first": null
+  },
+  {
+    "scenario": "P12",
+    "rep": 2,
+    "native_events": 8301,
+    "replay_events": 8301,
+    "different": 0,
+    "first": null
+  },
+  {
+    "scenario": "P12",
+    "rep": 3,
+    "native_events": 8622,
+    "replay_events": 8622,
+    "different": 0,
+    "first": null
+  },
+  {
+    "scenario": "P12",
+    "rep": 4,
+    "native_events": 7902,
+    "replay_events": 7902,
+    "different": 0,
+    "first": null
+  },
+  {
+    "scenario": "P12",
+    "rep": 5,
+    "native_events": 8865,
+    "replay_events": 8865,
+    "different": 0,
+    "first": null
+  },
+  {
+    "scenario": "P12",
+    "rep": 6,
+    "native_events": 8449,
+    "replay_events": 8449,
+    "different": 0,
+    "first": null
+  },
+  {
+    "scenario": "P12",
+    "rep": 7,
+    "native_events": 8674,
+    "replay_events": 8674,
+    "different": 0,
+    "first": null
+  },
+  {
+    "scenario": "P12",
+    "rep": 8,
+    "native_events": 8640,
+    "replay_events": 8640,
+    "different": 0,
+    "first": null
+  },
+  {
+    "scenario": "P12",
+    "rep": 9,
+    "native_events": 8928,
+    "replay_events": 8928,
+    "different": 0,
+    "first": null
+  },
+  {
+    "scenario": "P12",
+    "rep": 10,
+    "native_events": 9391,
+    "replay_events": 9391,
+    "different": 0,
+    "first": null
+  },
+  {
+    "scenario": "P12",
+    "rep": 11,
+    "native_events": 8617,
+    "replay_events": 8617,
+    "different": 0,
+    "first": null
+  },
+  {
+    "scenario": "P12",
+    "rep": 12,
+    "native_events": 8679,
+    "replay_events": 8679,
+    "different": 0,
+    "first": null
+  },
+  {
+    "scenario": "P12",
+    "rep": 13,
+    "native_events": 8643,
+    "replay_events": 8643,
+    "different": 0,
+    "first": null
+  },
+  {
+    "scenario": "P12",
+    "rep": 14,
+    "native_events": 8432,
+    "replay_events": 8432,
+    "different": 0,
+    "first": null
+  },
+  {
+    "scenario": "P12",
+    "rep": 15,
+    "native_events": 8298,
+    "replay_events": 8298,
+    "different": 0,
+    "first": null
+  },
+  {
+    "scenario": "P12",
+    "rep": 16,
+    "native_events": 8767,
+    "replay_events": 8767,
+    "different": 0,
+    "first": null
+  },
+  {
+    "scenario": "P12",
+    "rep": 17,
+    "native_events": 8418,
+    "replay_events": 8418,
+    "different": 0,
+    "first": null
+  },
+  {
+    "scenario": "P12",
+    "rep": 18,
+    "native_events": 8511,
+    "replay_events": 8511,
+    "different": 0,
+    "first": null
+  },
+  {
+    "scenario": "P12",
+    "rep": 19,
+    "native_events": 8482,
+    "replay_events": 8482,
+    "different": 0,
+    "first": null
+  },
+  {
+    "scenario": "P12",
+    "rep": 20,
+    "native_events": 8325,
+    "replay_events": 8325,
+    "different": 0,
+    "first": null
+  },
+  {
+    "scenario": "P12",
+    "rep": 21,
+    "native_events": 8397,
+    "replay_events": 8397,
+    "different": 0,
+    "first": null
+  },
+  {
+    "scenario": "P12",
+    "rep": 22,
+    "native_events": 7959,
+    "replay_events": 7959,
+    "different": 0,
+    "first": null
+  },
+  {
+    "scenario": "P12",
+    "rep": 23,
+    "native_events": 8505,
+    "replay_events": 8505,
+    "different": 0,
+    "first": null
+  },
+  {
+    "scenario": "P12",
+    "rep": 24,
+    "native_events": 8520,
+    "replay_events": 8520,
+    "different": 0,
+    "first": null
+  },
+  {
+    "scenario": "P12",
+    "rep": 25,
+    "native_events": 8727,
+    "replay_events": 8727,
+    "different": 0,
+    "first": null
+  },
+  {
+    "scenario": "P12",
+    "rep": 26,
+    "native_events": 8381,
+    "replay_events": 8381,
+    "different": 0,
+    "first": null
+  },
+  {
+    "scenario": "P12",
+    "rep": 27,
+    "native_events": 8545,
+    "replay_events": 8545,
+    "different": 0,
+    "first": null
+  },
+  {
+    "scenario": "P12",
+    "rep": 28,
+    "native_events": 8260,
+    "replay_events": 8260,
+    "different": 0,
+    "first": null
+  },
+  {
+    "scenario": "P12",
+    "rep": 29,
+    "native_events": 8411,
+    "replay_events": 8411,
+    "different": 0,
+    "first": null
+  },
+  {
+    "scenario": "P12",
+    "rep": 30,
+    "native_events": 7746,
+    "replay_events": 7746,
+    "different": 0,
+    "first": null
+  }
+]

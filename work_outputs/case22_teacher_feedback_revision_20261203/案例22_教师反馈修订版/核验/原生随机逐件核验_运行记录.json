@@ -1,0 +1,498 @@
+[
+  {
+    "scenario": "P12",
+    "replication": 4,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 10.6719175
+  },
+  {
+    "scenario": "P00",
+    "replication": 4,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 10.6771321
+  },
+  {
+    "scenario": "P00",
+    "replication": 6,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 11.5611705
+  },
+  {
+    "scenario": "P00",
+    "replication": 1,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 12.9271032
+  },
+  {
+    "scenario": "P12",
+    "replication": 2,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 13.8020529
+  },
+  {
+    "scenario": "P00",
+    "replication": 2,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 14.5647945
+  },
+  {
+    "scenario": "P00",
+    "replication": 3,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 15.3180584
+  },
+  {
+    "scenario": "P00",
+    "replication": 5,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 16.1278312
+  },
+  {
+    "scenario": "P12",
+    "replication": 3,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 16.8235478
+  },
+  {
+    "scenario": "P12",
+    "replication": 6,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 17.6302077
+  },
+  {
+    "scenario": "P12",
+    "replication": 7,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 18.2663733
+  },
+  {
+    "scenario": "P12",
+    "replication": 1,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 19.0781648
+  },
+  {
+    "scenario": "P00",
+    "replication": 7,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 19.5992496
+  },
+  {
+    "scenario": "P12",
+    "replication": 5,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 20.1436127
+  },
+  {
+    "scenario": "C",
+    "replication": 1,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 24.1177946
+  },
+  {
+    "scenario": "B",
+    "replication": 1,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 25.2150545
+  },
+  {
+    "scenario": "P12",
+    "replication": 8,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 15.1130194
+  },
+  {
+    "scenario": "P00",
+    "replication": 8,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 16.9309279
+  },
+  {
+    "scenario": "P00",
+    "replication": 9,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 17.5550614
+  },
+  {
+    "scenario": "P00",
+    "replication": 11,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 14.8226169
+  },
+  {
+    "scenario": "P12",
+    "replication": 9,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 17.1704389
+  },
+  {
+    "scenario": "P00",
+    "replication": 12,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 15.0907336
+  },
+  {
+    "scenario": "P12",
+    "replication": 12,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 15.0834854
+  },
+  {
+    "scenario": "P12",
+    "replication": 11,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 17.2965547
+  },
+  {
+    "scenario": "P00",
+    "replication": 13,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 15.9159828
+  },
+  {
+    "scenario": "P00",
+    "replication": 10,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 21.2181472
+  },
+  {
+    "scenario": "P12",
+    "replication": 10,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 20.9731731
+  },
+  {
+    "scenario": "P00",
+    "replication": 14,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 16.5203695
+  },
+  {
+    "scenario": "P12",
+    "replication": 13,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 17.5093856
+  },
+  {
+    "scenario": "P12",
+    "replication": 14,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 16.9040718
+  },
+  {
+    "scenario": "P12",
+    "replication": 15,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 15.3966445
+  },
+  {
+    "scenario": "P00",
+    "replication": 15,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 17.3644613
+  },
+  {
+    "scenario": "P12",
+    "replication": 16,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 15.9791558
+  },
+  {
+    "scenario": "P00",
+    "replication": 16,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 17.9376639
+  },
+  {
+    "scenario": "P00",
+    "replication": 17,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 16.8744742
+  },
+  {
+    "scenario": "P12",
+    "replication": 17,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 16.6371613
+  },
+  {
+    "scenario": "P00",
+    "replication": 18,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 16.8116626
+  },
+  {
+    "scenario": "P12",
+    "replication": 22,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 11.4794878
+  },
+  {
+    "scenario": "P00",
+    "replication": 22,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 12.85844
+  },
+  {
+    "scenario": "P12",
+    "replication": 18,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 18.1414115
+  },
+  {
+    "scenario": "P12",
+    "replication": 19,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 17.4274483
+  },
+  {
+    "scenario": "P12",
+    "replication": 20,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 15.9316178
+  },
+  {
+    "scenario": "P00",
+    "replication": 20,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 17.8948716
+  },
+  {
+    "scenario": "P00",
+    "replication": 19,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 19.8126002
+  },
+  {
+    "scenario": "P00",
+    "replication": 21,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 17.6252817
+  },
+  {
+    "scenario": "P12",
+    "replication": 21,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 17.581661
+  },
+  {
+    "scenario": "P00",
+    "replication": 23,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 20.3708487
+  },
+  {
+    "scenario": "P12",
+    "replication": 23,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 20.7599666
+  },
+  {
+    "scenario": "P12",
+    "replication": 24,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 20.018607
+  },
+  {
+    "scenario": "P00",
+    "replication": 24,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 22.0603618
+  },
+  {
+    "scenario": "P12",
+    "replication": 26,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 18.4180679
+  },
+  {
+    "scenario": "P00",
+    "replication": 30,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 14.60328
+  },
+  {
+    "scenario": "P00",
+    "replication": 26,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 20.7816471
+  },
+  {
+    "scenario": "P12",
+    "replication": 25,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 22.5503141
+  },
+  {
+    "scenario": "P00",
+    "replication": 25,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 24.0049402
+  },
+  {
+    "scenario": "P12",
+    "replication": 27,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 20.6006793
+  },
+  {
+    "scenario": "P00",
+    "replication": 27,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 21.2465286
+  },
+  {
+    "scenario": "P12",
+    "replication": 30,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 18.0551215
+  },
+  {
+    "scenario": "P00",
+    "replication": 29,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 19.6725609
+  },
+  {
+    "scenario": "P12",
+    "replication": 29,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 20.030443
+  },
+  {
+    "scenario": "P12",
+    "replication": 28,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 21.4875628
+  },
+  {
+    "scenario": "P00",
+    "replication": 28,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 21.766707
+  }
+]

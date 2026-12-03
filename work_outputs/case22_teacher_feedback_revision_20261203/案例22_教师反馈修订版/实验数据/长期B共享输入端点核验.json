@@ -1,0 +1,369 @@
+{
+  "scenario": "B",
+  "Simio_replication": 1,
+  "hours": 20000,
+  "input_batches": 120278,
+  "arrival_count": 1503955,
+  "measure_count": 51,
+  "mismatches": 0,
+  "absolute_tolerance": 1e-05,
+  "measures": [
+    {
+      "measure": "ArrivedP1",
+      "Simio": 452124,
+      "SimPy": 452124,
+      "difference": 0,
+      "within": true
+    },
+    {
+      "measure": "ArrivedP2",
+      "Simio": 375749,
+      "SimPy": 375749,
+      "difference": 0,
+      "within": true
+    },
+    {
+      "measure": "ArrivedP3",
+      "Simio": 375570,
+      "SimPy": 375570,
+      "difference": 0,
+      "within": true
+    },
+    {
+      "measure": "ArrivedP4",
+      "Simio": 300512,
+      "SimPy": 300512,
+      "difference": 0,
+      "within": true
+    },
+    {
+      "measure": "P1",
+      "Simio": 73467,
+      "SimPy": 73467,
+      "difference": 0,
+      "within": true
+    },
+    {
+      "measure": "P2",
+      "Simio": 61262,
+      "SimPy": 61262,
+      "difference": 0,
+      "within": true
+    },
+    {
+      "measure": "P3",
+      "Simio": 62520,
+      "SimPy": 62520,
+      "difference": 0,
+      "within": true
+    },
+    {
+      "measure": "P4",
+      "Simio": 48986,
+      "SimPy": 48986,
+      "difference": 0,
+      "within": true
+    },
+    {
+      "measure": "ExternalP1",
+      "Simio": 378561,
+      "SimPy": 378561,
+      "difference": 0,
+      "within": true
+    },
+    {
+      "measure": "ExternalP2",
+      "Simio": 314469,
+      "SimPy": 314469,
+      "difference": 0,
+      "within": true
+    },
+    {
+      "measure": "ExternalP3",
+      "Simio": 313001,
+      "SimPy": 313001,
+      "difference": 0,
+      "within": true
+    },
+    {
+      "measure": "ExternalP4",
+      "Simio": 251483,
+      "SimPy": 251483,
+      "difference": 0,
+      "within": true
+    },
+    {
+      "measure": "WipP1",
+      "Simio": 96,
+      "SimPy": 96,
+      "difference": 0,
+      "within": true
+    },
+    {
+      "measure": "WipP2",
+      "Simio": 18,
+      "SimPy": 18,
+      "difference": 0,
+      "within": true
+    },
+    {
+      "measure": "WipP3",
+      "Simio": 49,
+      "SimPy": 49,
+      "difference": 0,
+      "within": true
+    },
+    {
+      "measure": "WipP4",
+      "Simio": 43,
+      "SimPy": 43,
+      "difference": 0,
+      "within": true
+    },
+    {
+      "measure": "Wip",
+      "Simio": 206,
+      "SimPy": 206,
+      "difference": 0,
+      "within": true
+    },
+    {
+      "measure": "External",
+      "Simio": 1257514,
+      "SimPy": 1257514,
+      "difference": 0,
+      "within": true
+    },
+    {
+      "measure": "Done",
+      "Simio": 246235,
+      "SimPy": 246235,
+      "difference": 0,
+      "within": true
+    },
+    {
+      "measure": "ActiveHours",
+      "Simio": 93661.96656473822,
+      "SimPy": 93661.96656473853,
+      "difference": 3.055902197957039e-10,
+      "within": true
+    },
+    {
+      "measure": "Competitions",
+      "Simio": 98053,
+      "SimPy": 98053,
+      "difference": 0,
+      "within": true
+    },
+    {
+      "measure": "WinsP1",
+      "Simio": 73540,
+      "SimPy": 73540,
+      "difference": 0,
+      "within": true
+    },
+    {
+      "measure": "PendingP1",
+      "Simio": 0,
+      "SimPy": 0,
+      "difference": 0,
+      "within": true
+    },
+    {
+      "measure": "M2AdmittedP1",
+      "Simio": 73554,
+      "SimPy": 73554,
+      "difference": 0,
+      "within": true
+    },
+    {
+      "measure": "PendingP3",
+      "Simio": 313001,
+      "SimPy": 313001,
+      "difference": 0,
+      "within": true
+    },
+    {
+      "measure": "M2AdmittedP3",
+      "Simio": 62569,
+      "SimPy": 62569,
+      "difference": 0,
+      "within": true
+    },
+    {
+      "measure": "M1Blocked",
+      "Simio": 63.64994056878688,
+      "SimPy": 63.64994056878676,
+      "difference": -1.2079226507921703e-13,
+      "within": true
+    },
+    {
+      "measure": "M1Active",
+      "Simio": 34.819614324183895,
+      "SimPy": 34.81961432418403,
+      "difference": 1.3500311979441904e-13,
+      "within": true
+    },
+    {
+      "measure": "DispatchN1",
+      "Simio": 183822,
+      "SimPy": 183822,
+      "difference": 0,
+      "within": true
+    },
+    {
+      "measure": "WaitM1",
+      "Simio": 326.3276356383178,
+      "SimPy": 326.32763563831605,
+      "difference": -1.7621459846850485e-12,
+      "within": true
+    },
+    {
+      "measure": "CensoredN1",
+      "Simio": 50,
+      "SimPy": 50,
+      "difference": 0,
+      "within": true
+    },
+    {
+      "measure": "M2Blocked",
+      "Simio": 15.229456491630627,
+      "SimPy": 15.229456491630375,
+      "difference": -2.5224267119483557e-13,
+      "within": true
+    },
+    {
+      "measure": "M2Active",
+      "Simio": 81.85488081454918,
+      "SimPy": 81.85488081454945,
+      "difference": 2.7000623958883807e-13,
+      "within": true
+    },
+    {
+      "measure": "DispatchN2",
+      "Simio": 136073,
+      "SimPy": 136073,
+      "difference": 0,
+      "within": true
+    },
+    {
+      "measure": "WaitM2",
+      "Simio": 440.5939959741424,
+      "SimPy": 440.5939959741368,
+      "difference": -5.5706550483591855e-12,
+      "within": true
+    },
+    {
+      "measure": "CensoredN2",
+      "Simio": 50,
+      "SimPy": 50,
+      "difference": 0,
+      "within": true
+    },
+    {
+      "measure": "M3Blocked",
+      "Simio": 37.69912255810961,
+      "SimPy": 37.699122558110105,
+      "difference": 4.973799150320701e-13,
+      "within": true
+    },
+    {
+      "measure": "M3Active",
+      "Simio": 53.141709464832815,
+      "SimPy": 53.14170946483321,
+      "difference": 3.979039320256561e-13,
+      "within": true
+    },
+    {
+      "measure": "DispatchN3",
+      "Simio": 197284,
+      "SimPy": 197284,
+      "difference": 0,
+      "within": true
+    },
+    {
+      "measure": "WaitM3",
+      "Simio": 195.44065122192185,
+      "SimPy": 195.44065122191927,
+      "difference": -2.5863755581667647e-12,
+      "within": true
+    },
+    {
+      "measure": "CensoredN3",
+      "Simio": 50,
+      "SimPy": 50,
+      "difference": 0,
+      "within": true
+    },
+    {
+      "measure": "M4Blocked",
+      "Simio": 3.829576925113391,
+      "SimPy": 3.8295769251139307,
+      "difference": 5.395683899678261e-13,
+      "within": true
+    },
+    {
+      "measure": "M4Active",
+      "Simio": 91.12933724416428,
+      "SimPy": 91.12933724416428,
+      "difference": 0.0,
+      "within": true
+    },
+    {
+      "measure": "DispatchN4",
+      "Simio": 183716,
+      "SimPy": 183716,
+      "difference": 0,
+      "within": true
+    },
+    {
+      "measure": "WaitM4",
+      "Simio": 274.7912152676711,
+      "SimPy": 274.7912152676727,
+      "difference": 1.6484591469634324e-12,
+      "within": true
+    },
+    {
+      "measure": "CensoredN4",
+      "Simio": 50,
+      "SimPy": 50,
+      "difference": 0,
+      "within": true
+    },
+    {
+      "measure": "M5Blocked",
+      "Simio": 0,
+      "SimPy": 0.0,
+      "difference": 0.0,
+      "within": true
+    },
+    {
+      "measure": "M5Active",
+      "Simio": 59.70148359347212,
+      "SimPy": 59.70148359347222,
+      "difference": 9.947598300641403e-14,
+      "within": true
+    },
+    {
+      "measure": "DispatchN5",
+      "Simio": 246235,
+      "SimPy": 246235,
+      "difference": 0,
+      "within": true
+    },
+    {
+      "measure": "WaitM5",
+      "Simio": 60.118072439868854,
+      "SimPy": 60.11807243986828,
+      "difference": -5.755396159656812e-13,
+      "within": true
+    },
+    {
+      "measure": "CensoredN5",
+      "Simio": 0,
+      "SimPy": 0,
+      "difference": 0,
+      "within": true
+    }
+  ]
+}
