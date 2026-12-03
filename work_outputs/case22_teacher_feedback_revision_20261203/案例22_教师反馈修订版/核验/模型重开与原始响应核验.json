@@ -1,0 +1,72 @@
+{
+  "Case22_M2Quota_Native.spfx": {
+    "sha256": "dadd600b74417741426b6b7757eef06b3cea31e3e72f41d3221754c97468f45a",
+    "zero_design_errors": true,
+    "selected_experiment": "Case22_Quota_Short",
+    "end_minutes": 2400.0,
+    "model_default_controls": {
+      "HorizonMin": "2400",
+      "Policy": "0",
+      "M2Quota": "0",
+      "AddM4": "0"
+    },
+    "experiments": [
+      "Case22_Comparison",
+      "Case22_Economics_2400min",
+      "Case22_RunLength_2400min",
+      "Case22_RunLength_4800min",
+      "Case22_RunLength_9600min",
+      "Case22_RunLength_19200min",
+      "Case22_Lesson5_Parameter_Rule_2400min",
+      "Case22_CrossPlatform_2400min_30Rep",
+      "Case22_Quota_Short"
+    ],
+    "replications": 9,
+    "reloaded_response_rows": 2907,
+    "classroom_asset_entries": 71
+  },
+  "Case22_M2Quota_20000h.spfx": {
+    "sha256": "bc884a0294df7fed275f3fb421d241c0819da3ee6a7d62a81cd304d25e18d9be",
+    "zero_design_errors": true,
+    "selected_experiment": "Case22_Calendar_20000h",
+    "end_minutes": 1200000.0,
+    "model_default_controls": {
+      "HorizonMin": "1200000",
+      "Policy": "1",
+      "M2Quota": "1",
+      "AddM4": "0"
+    },
+    "experiments": [
+      "Case22_Calendar_20000h"
+    ],
+    "replications": 90,
+    "reloaded_response_rows": 5220,
+    "classroom_asset_entries": 71
+  },
+  "Case22_Calendar_2400.spfx": {
+    "sha256": "4cb0b64fd09245d79161e47bb973e9e59eaf478e36d3491fa11c90f15b8b6156",
+    "zero_design_errors": true,
+    "selected_experiment": "Case22_Calendar_2400",
+    "end_minutes": 2400.0,
+    "model_default_controls": {
+      "HorizonMin": "2400",
+      "Policy": "1",
+      "M2Quota": "1",
+      "AddM4": "0"
+    },
+    "experiments": [
+      "Case22_Calendar_2400"
+    ],
+    "replications": 9,
+    "reloaded_response_rows": 522,
+    "classroom_asset_entries": 71
+  },
+  "submitted": {
+    "docx": "467386361ef494a6360d034d4906821d70126d44c2c5ef01828045144cd735a8",
+    "model": "c974d3d000ccfa5fc67ecfddef0c1d63255779f774b209187f8906f93bedd13e"
+  },
+  "extension_sha256": {
+    "Case22Group7Calendar.dll": "b66d90ca8826cd15dcfdf34c99420ae333884eadcf81ff5e7c881f79a0cda418",
+    "Case22Group7Observer.dll": "2cf5fa36864056cb70eaf27201e8ed5e21c9f0e1df76d8064908f7d01c514b0a"
+  }
+}

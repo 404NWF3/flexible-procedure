@@ -1,0 +1,74 @@
+[
+  {
+    "scenario": "C_QuotaFamilyAddM4",
+    "replication": 3,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 0.9454596
+  },
+  {
+    "scenario": "A_FIFO",
+    "replication": 1,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 0.9565381
+  },
+  {
+    "scenario": "B_QuotaFamily",
+    "replication": 1,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 0.950886
+  },
+  {
+    "scenario": "B_QuotaFamily",
+    "replication": 3,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 0.9463946
+  },
+  {
+    "scenario": "A_FIFO",
+    "replication": 2,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 0.9491677
+  },
+  {
+    "scenario": "C_QuotaFamilyAddM4",
+    "replication": 2,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 0.9479183
+  },
+  {
+    "scenario": "A_FIFO",
+    "replication": 3,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 0.9472282
+  },
+  {
+    "scenario": "B_QuotaFamily",
+    "replication": 2,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 0.9486988
+  },
+  {
+    "scenario": "C_QuotaFamilyAddM4",
+    "replication": 1,
+    "status": "Completed",
+    "error": "",
+    "ending_hours": 40.0,
+    "seconds": 0.9501461
+  }
+]

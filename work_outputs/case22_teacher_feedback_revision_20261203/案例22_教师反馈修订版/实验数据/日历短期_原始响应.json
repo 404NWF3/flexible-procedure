@@ -1,0 +1,5749 @@
+{
+  "experiment_name": "Case22_Calendar_2400",
+  "summary": [
+    {
+      "scenario": "A_FIFO",
+      "response": "EndMin",
+      "expression": "CalEndMin",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 2400
+    },
+    {
+      "scenario": "A_FIFO",
+      "response": "Arrived",
+      "expression": "CalArrived",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 3106.3333333333335
+    },
+    {
+      "scenario": "A_FIFO",
+      "response": "Done",
+      "expression": "CalDone",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 324.6666666666667
+    },
+    {
+      "scenario": "A_FIFO",
+      "response": "P1",
+      "expression": "CalP1",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 20
+    },
+    {
+      "scenario": "A_FIFO",
+      "response": "P2",
+      "expression": "CalP2",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 13.333333333333334
+    },
+    {
+      "scenario": "A_FIFO",
+      "response": "P3",
+      "expression": "CalP3",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 279
+    },
+    {
+      "scenario": "A_FIFO",
+      "response": "P4",
+      "expression": "CalP4",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 12.333333333333334
+    },
+    {
+      "scenario": "A_FIFO",
+      "response": "External",
+      "expression": "CalExternal",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 2674.3333333333335
+    },
+    {
+      "scenario": "A_FIFO",
+      "response": "Wip",
+      "expression": "CalWip",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 107.33333333333333
+    },
+    {
+      "scenario": "A_FIFO",
+      "response": "M1Blocked",
+      "expression": "CalM1Blocked",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 86.29051566385243
+    },
+    {
+      "scenario": "A_FIFO",
+      "response": "M2Active",
+      "expression": "CalM2Active",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 91.25501147067213
+    },
+    {
+      "scenario": "A_FIFO",
+      "response": "M4Active",
+      "expression": "CalM4Active",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 24.48224676946756
+    },
+    {
+      "scenario": "A_FIFO",
+      "response": "SetupHours",
+      "expression": "CalSetupHours",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 44.40285591180581
+    },
+    {
+      "scenario": "A_FIFO",
+      "response": "ActiveHours",
+      "expression": "CalActiveHours",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 150.45604729796045
+    },
+    {
+      "scenario": "A_FIFO",
+      "response": "Value",
+      "expression": "CalValue",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 79850
+    },
+    {
+      "scenario": "A_FIFO",
+      "response": "Cost",
+      "expression": "CalCost",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 15045.604729796047
+    },
+    {
+      "scenario": "A_FIFO",
+      "response": "Capex",
+      "expression": "CalCapex",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 0
+    },
+    {
+      "scenario": "A_FIFO",
+      "response": "Net",
+      "expression": "CalNet",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 64804.39527020396
+    },
+    {
+      "scenario": "A_FIFO",
+      "response": "Competitions",
+      "expression": "CalCompetitions",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 281
+    },
+    {
+      "scenario": "A_FIFO",
+      "response": "WinsP1",
+      "expression": "CalWinsP1",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 5.666666666666667
+    },
+    {
+      "scenario": "A_FIFO",
+      "response": "WaitM1",
+      "expression": "CalWaitM1",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 353.27848147594864
+    },
+    {
+      "scenario": "A_FIFO",
+      "response": "WaitM3",
+      "expression": "CalWaitM3",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 1.8990211023030372
+    },
+    {
+      "scenario": "A_FIFO",
+      "response": "PendingP1",
+      "expression": "CalPendingP1",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 1.6666666666666667
+    },
+    {
+      "scenario": "A_FIFO",
+      "response": "PendingP3",
+      "expression": "CalPendingP3",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 434
+    },
+    {
+      "scenario": "A_FIFO",
+      "response": "Error",
+      "expression": "CalError",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 0
+    },
+    {
+      "scenario": "A_FIFO",
+      "response": "ArrivedP1",
+      "expression": "CalArrivedP1",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 942.3333333333334
+    },
+    {
+      "scenario": "A_FIFO",
+      "response": "ExternalP1",
+      "expression": "CalExternalP1",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 900.6666666666666
+    },
+    {
+      "scenario": "A_FIFO",
+      "response": "WipP1",
+      "expression": "CalWipP1",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 21.666666666666668
+    },
+    {
+      "scenario": "A_FIFO",
+      "response": "ArrivedP2",
+      "expression": "CalArrivedP2",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 771
+    },
+    {
+      "scenario": "A_FIFO",
+      "response": "ExternalP2",
+      "expression": "CalExternalP2",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 737
+    },
+    {
+      "scenario": "A_FIFO",
+      "response": "WipP2",
+      "expression": "CalWipP2",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 20.666666666666668
+    },
+    {
+      "scenario": "A_FIFO",
+      "response": "ArrivedP3",
+      "expression": "CalArrivedP3",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 766
+    },
+    {
+      "scenario": "A_FIFO",
+      "response": "ExternalP3",
+      "expression": "CalExternalP3",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 434
+    },
+    {
+      "scenario": "A_FIFO",
+      "response": "WipP3",
+      "expression": "CalWipP3",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 53
+    },
+    {
+      "scenario": "A_FIFO",
+      "response": "ArrivedP4",
+      "expression": "CalArrivedP4",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 627
+    },
+    {
+      "scenario": "A_FIFO",
+      "response": "ExternalP4",
+      "expression": "CalExternalP4",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 602.6666666666666
+    },
+    {
+      "scenario": "A_FIFO",
+      "response": "WipP4",
+      "expression": "CalWipP4",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 12
+    },
+    {
+      "scenario": "A_FIFO",
+      "response": "M2AdmittedP1",
+      "expression": "CalM2AdmittedP1",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 21
+    },
+    {
+      "scenario": "A_FIFO",
+      "response": "M2AdmittedWaitSumP1",
+      "expression": "CalM2AdmittedWaitSumP1",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 3138.5128631157295
+    },
+    {
+      "scenario": "A_FIFO",
+      "response": "M2CensoredWaitSumP1",
+      "expression": "CalM2CensoredWaitSumP1",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 1003.4318887491876
+    },
+    {
+      "scenario": "A_FIFO",
+      "response": "M2AdmittedP3",
+      "expression": "CalM2AdmittedP3",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 332
+    },
+    {
+      "scenario": "A_FIFO",
+      "response": "M2AdmittedWaitSumP3",
+      "expression": "CalM2AdmittedWaitSumP3",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 220763.35028611578
+    },
+    {
+      "scenario": "A_FIFO",
+      "response": "M2CensoredWaitSumP3",
+      "expression": "CalM2CensoredWaitSumP3",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 283921.0907868003
+    },
+    {
+      "scenario": "A_FIFO",
+      "response": "DispatchN1",
+      "expression": "CalDispatchN1",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 50
+    },
+    {
+      "scenario": "A_FIFO",
+      "response": "CensoredN1",
+      "expression": "CalCensoredN1",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 50
+    },
+    {
+      "scenario": "A_FIFO",
+      "response": "CensoredSum1",
+      "expression": "CalCensoredSum1",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 101302.30481781416
+    },
+    {
+      "scenario": "A_FIFO",
+      "response": "DispatchN2",
+      "expression": "CalDispatchN2",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 303
+    },
+    {
+      "scenario": "A_FIFO",
+      "response": "CensoredN2",
+      "expression": "CalCensoredN2",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 50
+    },
+    {
+      "scenario": "A_FIFO",
+      "response": "CensoredSum2",
+      "expression": "CalCensoredSum2",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 7412.184806781402
+    },
+    {
+      "scenario": "A_FIFO",
+      "response": "DispatchN3",
+      "expression": "CalDispatchN3",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 315.3333333333333
+    },
+    {
+      "scenario": "A_FIFO",
+      "response": "CensoredN3",
+      "expression": "CalCensoredN3",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 0.6666666666666666
+    },
+    {
+      "scenario": "A_FIFO",
+      "response": "CensoredSum3",
+      "expression": "CalCensoredSum3",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 5.766772047646707
+    },
+    {
+      "scenario": "A_FIFO",
+      "response": "DispatchN4",
+      "expression": "CalDispatchN4",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 46
+    },
+    {
+      "scenario": "A_FIFO",
+      "response": "CensoredN4",
+      "expression": "CalCensoredN4",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 1
+    },
+    {
+      "scenario": "A_FIFO",
+      "response": "CensoredSum4",
+      "expression": "CalCensoredSum4",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 4.553188066138318
+    },
+    {
+      "scenario": "A_FIFO",
+      "response": "DispatchN5",
+      "expression": "CalDispatchN5",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 325.3333333333333
+    },
+    {
+      "scenario": "A_FIFO",
+      "response": "CensoredN5",
+      "expression": "CalCensoredN5",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 0
+    },
+    {
+      "scenario": "A_FIFO",
+      "response": "CensoredSum5",
+      "expression": "CalCensoredSum5",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 0
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "response": "EndMin",
+      "expression": "CalEndMin",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 2400
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "response": "Arrived",
+      "expression": "CalArrived",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 3106.3333333333335
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "response": "Done",
+      "expression": "CalDone",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 414.6666666666667
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "response": "P1",
+      "expression": "CalP1",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 133.66666666666666
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "response": "P2",
+      "expression": "CalP2",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 105.33333333333333
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "response": "P3",
+      "expression": "CalP3",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 78
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "response": "P4",
+      "expression": "CalP4",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 97.66666666666667
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "response": "External",
+      "expression": "CalExternal",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 2505.3333333333335
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "response": "Wip",
+      "expression": "CalWip",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 186.33333333333334
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "response": "M1Blocked",
+      "expression": "CalM1Blocked",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 60.281552983447455
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "response": "M2Active",
+      "expression": "CalM2Active",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 78.92709146029335
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "response": "M4Active",
+      "expression": "CalM4Active",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 86.40082571826662
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "response": "SetupHours",
+      "expression": "CalSetupHours",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 14.090979976912145
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "response": "ActiveHours",
+      "expression": "CalActiveHours",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 176.94394688201965
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "response": "Value",
+      "expression": "CalValue",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 94493.33333333333
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "response": "Cost",
+      "expression": "CalCost",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 17694.394688201963
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "response": "Capex",
+      "expression": "CalCapex",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 0
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "response": "Net",
+      "expression": "CalNet",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 76798.93864513136
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "response": "Competitions",
+      "expression": "CalCompetitions",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 195.33333333333334
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "response": "WinsP1",
+      "expression": "CalWinsP1",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 147
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "response": "WaitM1",
+      "expression": "CalWaitM1",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 248.7170738884904
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "response": "WaitM3",
+      "expression": "CalWaitM3",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 142.2808044405078
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "response": "PendingP1",
+      "expression": "CalPendingP1",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 0.3333333333333333
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "response": "PendingP3",
+      "expression": "CalPendingP3",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 635
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "response": "Error",
+      "expression": "CalError",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 0
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "response": "ArrivedP1",
+      "expression": "CalArrivedP1",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 942.3333333333334
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "response": "ExternalP1",
+      "expression": "CalExternalP1",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 747
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "response": "WipP1",
+      "expression": "CalWipP1",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 61.666666666666664
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "response": "ArrivedP2",
+      "expression": "CalArrivedP2",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 771
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "response": "ExternalP2",
+      "expression": "CalExternalP2",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 612
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "response": "WipP2",
+      "expression": "CalWipP2",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 53.666666666666664
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "response": "ArrivedP3",
+      "expression": "CalArrivedP3",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 766
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "response": "ExternalP3",
+      "expression": "CalExternalP3",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 635
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "response": "WipP3",
+      "expression": "CalWipP3",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 53
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "response": "ArrivedP4",
+      "expression": "CalArrivedP4",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 627
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "response": "ExternalP4",
+      "expression": "CalExternalP4",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 511.3333333333333
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "response": "WipP4",
+      "expression": "CalWipP4",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 18
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "response": "M2AdmittedP1",
+      "expression": "CalM2AdmittedP1",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 173
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "response": "M2AdmittedWaitSumP1",
+      "expression": "CalM2AdmittedWaitSumP1",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 1959.0660275607097
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "response": "M2CensoredWaitSumP1",
+      "expression": "CalM2CensoredWaitSumP1",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 1.984374090654228
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "response": "M2AdmittedP3",
+      "expression": "CalM2AdmittedP3",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 131
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "response": "M2AdmittedWaitSumP3",
+      "expression": "CalM2AdmittedWaitSumP3",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 91986.46888328037
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "response": "M2CensoredWaitSumP3",
+      "expression": "CalM2CensoredWaitSumP3",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 617779.4150447622
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "response": "DispatchN1",
+      "expression": "CalDispatchN1",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 420
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "response": "CensoredN1",
+      "expression": "CalCensoredN1",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 50
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "response": "CensoredSum1",
+      "expression": "CalCensoredSum1",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 13309.24039973681
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "response": "DispatchN2",
+      "expression": "CalDispatchN2",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 254
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "response": "CensoredN2",
+      "expression": "CalCensoredN2",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 50
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "response": "CensoredSum2",
+      "expression": "CalCensoredSum2",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 22705.165224861117
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "response": "DispatchN3",
+      "expression": "CalDispatchN3",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 358.6666666666667
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "response": "CensoredN3",
+      "expression": "CalCensoredN3",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 34
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "response": "CensoredSum3",
+      "expression": "CalCensoredSum3",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 4707.6674447524
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "response": "DispatchN4",
+      "expression": "CalDispatchN4",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 338.6666666666667
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "response": "CensoredN4",
+      "expression": "CalCensoredN4",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 45.333333333333336
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "response": "CensoredSum4",
+      "expression": "CalCensoredSum4",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 4966.781493511403
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "response": "DispatchN5",
+      "expression": "CalDispatchN5",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 415.6666666666667
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "response": "CensoredN5",
+      "expression": "CalCensoredN5",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 0
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "response": "CensoredSum5",
+      "expression": "CalCensoredSum5",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 0
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "response": "EndMin",
+      "expression": "CalEndMin",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 2400
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "response": "Arrived",
+      "expression": "CalArrived",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 3106.3333333333335
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "response": "Done",
+      "expression": "CalDone",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 547.3333333333334
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "response": "P1",
+      "expression": "CalP1",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 186.33333333333334
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "response": "P2",
+      "expression": "CalP2",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 161
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "response": "P3",
+      "expression": "CalP3",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 91.33333333333333
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "response": "P4",
+      "expression": "CalP4",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 108.66666666666667
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "response": "External",
+      "expression": "CalExternal",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 2436.6666666666665
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "response": "Wip",
+      "expression": "CalWip",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 122.33333333333333
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "response": "M1Blocked",
+      "expression": "CalM1Blocked",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 53.22151420846203
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "response": "M2Active",
+      "expression": "CalM2Active",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 91.25501147067213
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "response": "M4Active",
+      "expression": "CalM4Active",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 60.015172374833504
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "response": "SetupHours",
+      "expression": "CalSetupHours",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 20.515621840566208
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "response": "ActiveHours",
+      "expression": "CalActiveHours",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 222.8901521059407
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "response": "Value",
+      "expression": "CalValue",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 121680
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "response": "Cost",
+      "expression": "CalCost",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 22289.01521059407
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "response": "Capex",
+      "expression": "CalCapex",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 500000
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "response": "Net",
+      "expression": "CalNet",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": -400609.01521059405
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "response": "Competitions",
+      "expression": "CalCompetitions",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 249
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "response": "WinsP1",
+      "expression": "CalWinsP1",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 187.33333333333334
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "response": "WaitM1",
+      "expression": "CalWaitM1",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 212.55509521959303
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "response": "WaitM3",
+      "expression": "CalWaitM3",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 55.66888476985802
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "response": "PendingP1",
+      "expression": "CalPendingP1",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 1.3333333333333333
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "response": "PendingP3",
+      "expression": "CalPendingP3",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 633.3333333333334
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "response": "Error",
+      "expression": "CalError",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 0
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "response": "ArrivedP1",
+      "expression": "CalArrivedP1",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 942.3333333333334
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "response": "ExternalP1",
+      "expression": "CalExternalP1",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 717.6666666666666
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "response": "WipP1",
+      "expression": "CalWipP1",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 38.333333333333336
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "response": "ArrivedP2",
+      "expression": "CalArrivedP2",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 771
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "response": "ExternalP2",
+      "expression": "CalExternalP2",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 588.3333333333334
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "response": "WipP2",
+      "expression": "CalWipP2",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 21.666666666666668
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "response": "ArrivedP3",
+      "expression": "CalArrivedP3",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 766
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "response": "ExternalP3",
+      "expression": "CalExternalP3",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 633.3333333333334
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "response": "WipP3",
+      "expression": "CalWipP3",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 41.333333333333336
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "response": "ArrivedP4",
+      "expression": "CalArrivedP4",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 627
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "response": "ExternalP4",
+      "expression": "CalExternalP4",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 497.3333333333333
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "response": "WipP4",
+      "expression": "CalWipP4",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 21
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "response": "M2AdmittedP1",
+      "expression": "CalM2AdmittedP1",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 213.33333333333334
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "response": "M2AdmittedWaitSumP1",
+      "expression": "CalM2AdmittedWaitSumP1",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 2533.139171928609
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "response": "M2CensoredWaitSumP1",
+      "expression": "CalM2CensoredWaitSumP1",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 12.079706946053497
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "response": "M2AdmittedP3",
+      "expression": "CalM2AdmittedP3",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 132.66666666666666
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "response": "M2AdmittedWaitSumP3",
+      "expression": "CalM2AdmittedWaitSumP3",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 89391.30462651611
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "response": "M2CensoredWaitSumP3",
+      "expression": "CalM2CensoredWaitSumP3",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 615118.9139132081
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "response": "DispatchN1",
+      "expression": "CalDispatchN1",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 487
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "response": "CensoredN1",
+      "expression": "CalCensoredN1",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 50
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "response": "CensoredSum1",
+      "expression": "CalCensoredSum1",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 14648.842085085043
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "response": "DispatchN2",
+      "expression": "CalDispatchN2",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 296
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "response": "CensoredN2",
+      "expression": "CalCensoredN2",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 50
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "response": "CensoredSum2",
+      "expression": "CalCensoredSum2",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 23701.63208973159
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "response": "DispatchN3",
+      "expression": "CalDispatchN3",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 441.3333333333333
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "response": "CensoredN3",
+      "expression": "CalCensoredN3",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 15.333333333333334
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "response": "CensoredSum3",
+      "expression": "CalCensoredSum3",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 2171.467783034088
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "response": "DispatchN4",
+      "expression": "CalDispatchN4",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 457.6666666666667
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "response": "CensoredN4",
+      "expression": "CalCensoredN4",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 0.6666666666666666
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "response": "CensoredSum4",
+      "expression": "CalCensoredSum4",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 0.8205796811986753
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "response": "DispatchN5",
+      "expression": "CalDispatchN5",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 548.3333333333334
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "response": "CensoredN5",
+      "expression": "CalCensoredN5",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 0.3333333333333333
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "response": "CensoredSum5",
+      "expression": "CalCensoredSum5",
+      "replications_required": 3,
+      "replications_completed": 3,
+      "available": true,
+      "mean": 1.5007513288105656
+    }
+  ],
+  "replications": [
+    {
+      "scenario": "A_FIFO",
+      "replication": 1,
+      "response": "EndMin",
+      "expression": "CalEndMin",
+      "available": true,
+      "value": 2400
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 2,
+      "response": "EndMin",
+      "expression": "CalEndMin",
+      "available": true,
+      "value": 2400
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 3,
+      "response": "EndMin",
+      "expression": "CalEndMin",
+      "available": true,
+      "value": 2400
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 1,
+      "response": "Arrived",
+      "expression": "CalArrived",
+      "available": true,
+      "value": 3234
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 2,
+      "response": "Arrived",
+      "expression": "CalArrived",
+      "available": true,
+      "value": 2918
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 3,
+      "response": "Arrived",
+      "expression": "CalArrived",
+      "available": true,
+      "value": 3167
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 1,
+      "response": "Done",
+      "expression": "CalDone",
+      "available": true,
+      "value": 263
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 2,
+      "response": "Done",
+      "expression": "CalDone",
+      "available": true,
+      "value": 350
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 3,
+      "response": "Done",
+      "expression": "CalDone",
+      "available": true,
+      "value": 361
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 1,
+      "response": "P1",
+      "expression": "CalP1",
+      "available": true,
+      "value": 14
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 2,
+      "response": "P1",
+      "expression": "CalP1",
+      "available": true,
+      "value": 19
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 3,
+      "response": "P1",
+      "expression": "CalP1",
+      "available": true,
+      "value": 27
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 1,
+      "response": "P2",
+      "expression": "CalP2",
+      "available": true,
+      "value": 9
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 2,
+      "response": "P2",
+      "expression": "CalP2",
+      "available": true,
+      "value": 14
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 3,
+      "response": "P2",
+      "expression": "CalP2",
+      "available": true,
+      "value": 17
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 1,
+      "response": "P3",
+      "expression": "CalP3",
+      "available": true,
+      "value": 233
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 2,
+      "response": "P3",
+      "expression": "CalP3",
+      "available": true,
+      "value": 303
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 3,
+      "response": "P3",
+      "expression": "CalP3",
+      "available": true,
+      "value": 301
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 1,
+      "response": "P4",
+      "expression": "CalP4",
+      "available": true,
+      "value": 7
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 2,
+      "response": "P4",
+      "expression": "CalP4",
+      "available": true,
+      "value": 14
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 3,
+      "response": "P4",
+      "expression": "CalP4",
+      "available": true,
+      "value": 16
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 1,
+      "response": "External",
+      "expression": "CalExternal",
+      "available": true,
+      "value": 2860
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 2,
+      "response": "External",
+      "expression": "CalExternal",
+      "available": true,
+      "value": 2463
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 3,
+      "response": "External",
+      "expression": "CalExternal",
+      "available": true,
+      "value": 2700
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 1,
+      "response": "Wip",
+      "expression": "CalWip",
+      "available": true,
+      "value": 111
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 2,
+      "response": "Wip",
+      "expression": "CalWip",
+      "available": true,
+      "value": 105
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 3,
+      "response": "Wip",
+      "expression": "CalWip",
+      "available": true,
+      "value": 106
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 1,
+      "response": "M1Blocked",
+      "expression": "CalM1Blocked",
+      "available": true,
+      "value": 90.46441128669835
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 2,
+      "response": "M1Blocked",
+      "expression": "CalM1Blocked",
+      "available": true,
+      "value": 85.04818479625602
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 3,
+      "response": "M1Blocked",
+      "expression": "CalM1Blocked",
+      "available": true,
+      "value": 83.35895090860295
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 1,
+      "response": "M2Active",
+      "expression": "CalM2Active",
+      "available": true,
+      "value": 76.69277111581273
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 2,
+      "response": "M2Active",
+      "expression": "CalM2Active",
+      "available": true,
+      "value": 98.18282622436126
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 3,
+      "response": "M2Active",
+      "expression": "CalM2Active",
+      "available": true,
+      "value": 98.88943707184241
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 1,
+      "response": "M4Active",
+      "expression": "CalM4Active",
+      "available": true,
+      "value": 14.239459105139964
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 2,
+      "response": "M4Active",
+      "expression": "CalM4Active",
+      "available": true,
+      "value": 29.113708863055795
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 3,
+      "response": "M4Active",
+      "expression": "CalM4Active",
+      "available": true,
+      "value": 30.093572340206915
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 1,
+      "response": "SetupHours",
+      "expression": "CalSetupHours",
+      "available": true,
+      "value": 33.41672040417565
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 2,
+      "response": "SetupHours",
+      "expression": "CalSetupHours",
+      "available": true,
+      "value": 50.5
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 3,
+      "response": "SetupHours",
+      "expression": "CalSetupHours",
+      "available": true,
+      "value": 49.2918473312418
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 1,
+      "response": "ActiveHours",
+      "expression": "CalActiveHours",
+      "available": true,
+      "value": 119.81888687058168
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 2,
+      "response": "ActiveHours",
+      "expression": "CalActiveHours",
+      "available": true,
+      "value": 163.49918527694922
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 3,
+      "response": "ActiveHours",
+      "expression": "CalActiveHours",
+      "available": true,
+      "value": 168.05006974635052
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 1,
+      "response": "Value",
+      "expression": "CalValue",
+      "available": true,
+      "value": 64770
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 2,
+      "response": "Value",
+      "expression": "CalValue",
+      "available": true,
+      "value": 86270
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 3,
+      "response": "Value",
+      "expression": "CalValue",
+      "available": true,
+      "value": 88510
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 1,
+      "response": "Cost",
+      "expression": "CalCost",
+      "available": true,
+      "value": 11981.888687058168
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 2,
+      "response": "Cost",
+      "expression": "CalCost",
+      "available": true,
+      "value": 16349.918527694921
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 3,
+      "response": "Cost",
+      "expression": "CalCost",
+      "available": true,
+      "value": 16805.006974635053
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 1,
+      "response": "Capex",
+      "expression": "CalCapex",
+      "available": true,
+      "value": 0
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 2,
+      "response": "Capex",
+      "expression": "CalCapex",
+      "available": true,
+      "value": 0
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 3,
+      "response": "Capex",
+      "expression": "CalCapex",
+      "available": true,
+      "value": 0
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 1,
+      "response": "Net",
+      "expression": "CalNet",
+      "available": true,
+      "value": 52788.11131294183
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 2,
+      "response": "Net",
+      "expression": "CalNet",
+      "available": true,
+      "value": 69920.08147230509
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 3,
+      "response": "Net",
+      "expression": "CalNet",
+      "available": true,
+      "value": 71704.99302536495
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 1,
+      "response": "Competitions",
+      "expression": "CalCompetitions",
+      "available": true,
+      "value": 232
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 2,
+      "response": "Competitions",
+      "expression": "CalCompetitions",
+      "available": true,
+      "value": 304
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 3,
+      "response": "Competitions",
+      "expression": "CalCompetitions",
+      "available": true,
+      "value": 307
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 1,
+      "response": "WinsP1",
+      "expression": "CalWinsP1",
+      "available": true,
+      "value": 6
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 2,
+      "response": "WinsP1",
+      "expression": "CalWinsP1",
+      "available": true,
+      "value": 5
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 3,
+      "response": "WinsP1",
+      "expression": "CalWinsP1",
+      "available": true,
+      "value": 6
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 1,
+      "response": "WaitM1",
+      "expression": "CalWaitM1",
+      "available": true,
+      "value": 502.2582355540785
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 2,
+      "response": "WaitM1",
+      "expression": "CalWaitM1",
+      "available": true,
+      "value": 245.20796692944006
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 3,
+      "response": "WaitM1",
+      "expression": "CalWaitM1",
+      "available": true,
+      "value": 312.3692419443273
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 1,
+      "response": "WaitM3",
+      "expression": "CalWaitM3",
+      "available": true,
+      "value": 2.106176315741545
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 2,
+      "response": "WaitM3",
+      "expression": "CalWaitM3",
+      "available": true,
+      "value": 1.497866570665105
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 3,
+      "response": "WaitM3",
+      "expression": "CalWaitM3",
+      "available": true,
+      "value": 2.093020420502461
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 1,
+      "response": "PendingP1",
+      "expression": "CalPendingP1",
+      "available": true,
+      "value": 1
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 2,
+      "response": "PendingP1",
+      "expression": "CalPendingP1",
+      "available": true,
+      "value": 2
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 3,
+      "response": "PendingP1",
+      "expression": "CalPendingP1",
+      "available": true,
+      "value": 2
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 1,
+      "response": "PendingP3",
+      "expression": "CalPendingP3",
+      "available": true,
+      "value": 526
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 2,
+      "response": "PendingP3",
+      "expression": "CalPendingP3",
+      "available": true,
+      "value": 381
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 3,
+      "response": "PendingP3",
+      "expression": "CalPendingP3",
+      "available": true,
+      "value": 395
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 1,
+      "response": "Error",
+      "expression": "CalError",
+      "available": true,
+      "value": 0
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 2,
+      "response": "Error",
+      "expression": "CalError",
+      "available": true,
+      "value": 0
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 3,
+      "response": "Error",
+      "expression": "CalError",
+      "available": true,
+      "value": 0
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 1,
+      "response": "ArrivedP1",
+      "expression": "CalArrivedP1",
+      "available": true,
+      "value": 978
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 2,
+      "response": "ArrivedP1",
+      "expression": "CalArrivedP1",
+      "available": true,
+      "value": 857
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 3,
+      "response": "ArrivedP1",
+      "expression": "CalArrivedP1",
+      "available": true,
+      "value": 992
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 1,
+      "response": "ExternalP1",
+      "expression": "CalExternalP1",
+      "available": true,
+      "value": 944
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 2,
+      "response": "ExternalP1",
+      "expression": "CalExternalP1",
+      "available": true,
+      "value": 821
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 3,
+      "response": "ExternalP1",
+      "expression": "CalExternalP1",
+      "available": true,
+      "value": 937
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 1,
+      "response": "WipP1",
+      "expression": "CalWipP1",
+      "available": true,
+      "value": 20
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 2,
+      "response": "WipP1",
+      "expression": "CalWipP1",
+      "available": true,
+      "value": 17
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 3,
+      "response": "WipP1",
+      "expression": "CalWipP1",
+      "available": true,
+      "value": 28
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 1,
+      "response": "ArrivedP2",
+      "expression": "CalArrivedP2",
+      "available": true,
+      "value": 794
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 2,
+      "response": "ArrivedP2",
+      "expression": "CalArrivedP2",
+      "available": true,
+      "value": 730
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 3,
+      "response": "ArrivedP2",
+      "expression": "CalArrivedP2",
+      "available": true,
+      "value": 789
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 1,
+      "response": "ExternalP2",
+      "expression": "CalExternalP2",
+      "available": true,
+      "value": 762
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 2,
+      "response": "ExternalP2",
+      "expression": "CalExternalP2",
+      "available": true,
+      "value": 692
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 3,
+      "response": "ExternalP2",
+      "expression": "CalExternalP2",
+      "available": true,
+      "value": 757
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 1,
+      "response": "WipP2",
+      "expression": "CalWipP2",
+      "available": true,
+      "value": 23
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 2,
+      "response": "WipP2",
+      "expression": "CalWipP2",
+      "available": true,
+      "value": 24
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 3,
+      "response": "WipP2",
+      "expression": "CalWipP2",
+      "available": true,
+      "value": 15
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 1,
+      "response": "ArrivedP3",
+      "expression": "CalArrivedP3",
+      "available": true,
+      "value": 813
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 2,
+      "response": "ArrivedP3",
+      "expression": "CalArrivedP3",
+      "available": true,
+      "value": 737
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 3,
+      "response": "ArrivedP3",
+      "expression": "CalArrivedP3",
+      "available": true,
+      "value": 748
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 1,
+      "response": "ExternalP3",
+      "expression": "CalExternalP3",
+      "available": true,
+      "value": 526
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 2,
+      "response": "ExternalP3",
+      "expression": "CalExternalP3",
+      "available": true,
+      "value": 381
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 3,
+      "response": "ExternalP3",
+      "expression": "CalExternalP3",
+      "available": true,
+      "value": 395
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 1,
+      "response": "WipP3",
+      "expression": "CalWipP3",
+      "available": true,
+      "value": 54
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 2,
+      "response": "WipP3",
+      "expression": "CalWipP3",
+      "available": true,
+      "value": 53
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 3,
+      "response": "WipP3",
+      "expression": "CalWipP3",
+      "available": true,
+      "value": 52
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 1,
+      "response": "ArrivedP4",
+      "expression": "CalArrivedP4",
+      "available": true,
+      "value": 649
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 2,
+      "response": "ArrivedP4",
+      "expression": "CalArrivedP4",
+      "available": true,
+      "value": 594
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 3,
+      "response": "ArrivedP4",
+      "expression": "CalArrivedP4",
+      "available": true,
+      "value": 638
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 1,
+      "response": "ExternalP4",
+      "expression": "CalExternalP4",
+      "available": true,
+      "value": 628
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 2,
+      "response": "ExternalP4",
+      "expression": "CalExternalP4",
+      "available": true,
+      "value": 569
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 3,
+      "response": "ExternalP4",
+      "expression": "CalExternalP4",
+      "available": true,
+      "value": 611
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 1,
+      "response": "WipP4",
+      "expression": "CalWipP4",
+      "available": true,
+      "value": 14
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 2,
+      "response": "WipP4",
+      "expression": "CalWipP4",
+      "available": true,
+      "value": 11
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 3,
+      "response": "WipP4",
+      "expression": "CalWipP4",
+      "available": true,
+      "value": 11
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 1,
+      "response": "M2AdmittedP1",
+      "expression": "CalM2AdmittedP1",
+      "available": true,
+      "value": 15
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 2,
+      "response": "M2AdmittedP1",
+      "expression": "CalM2AdmittedP1",
+      "available": true,
+      "value": 19
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 3,
+      "response": "M2AdmittedP1",
+      "expression": "CalM2AdmittedP1",
+      "available": true,
+      "value": 29
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 1,
+      "response": "M2AdmittedWaitSumP1",
+      "expression": "CalM2AdmittedWaitSumP1",
+      "available": true,
+      "value": 3655.3984862448083
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 2,
+      "response": "M2AdmittedWaitSumP1",
+      "expression": "CalM2AdmittedWaitSumP1",
+      "available": true,
+      "value": 2058.9321200577806
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 3,
+      "response": "M2AdmittedWaitSumP1",
+      "expression": "CalM2AdmittedWaitSumP1",
+      "available": true,
+      "value": 3701.2079830446
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 1,
+      "response": "M2CensoredWaitSumP1",
+      "expression": "CalM2CensoredWaitSumP1",
+      "available": true,
+      "value": 686.8932555167121
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 2,
+      "response": "M2CensoredWaitSumP1",
+      "expression": "CalM2CensoredWaitSumP1",
+      "available": true,
+      "value": 2023.3807501625088
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 3,
+      "response": "M2CensoredWaitSumP1",
+      "expression": "CalM2CensoredWaitSumP1",
+      "available": true,
+      "value": 300.02166056834176
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 1,
+      "response": "M2AdmittedP3",
+      "expression": "CalM2AdmittedP3",
+      "available": true,
+      "value": 287
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 2,
+      "response": "M2AdmittedP3",
+      "expression": "CalM2AdmittedP3",
+      "available": true,
+      "value": 356
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 3,
+      "response": "M2AdmittedP3",
+      "expression": "CalM2AdmittedP3",
+      "available": true,
+      "value": 353
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 1,
+      "response": "M2AdmittedWaitSumP3",
+      "expression": "CalM2AdmittedWaitSumP3",
+      "available": true,
+      "value": 210141.0447696963
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 2,
+      "response": "M2AdmittedWaitSumP3",
+      "expression": "CalM2AdmittedWaitSumP3",
+      "available": true,
+      "value": 234731.5319190601
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 3,
+      "response": "M2AdmittedWaitSumP3",
+      "expression": "CalM2AdmittedWaitSumP3",
+      "available": true,
+      "value": 217417.47416959095
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 1,
+      "response": "M2CensoredWaitSumP3",
+      "expression": "CalM2CensoredWaitSumP3",
+      "available": true,
+      "value": 433547.1135417705
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 2,
+      "response": "M2CensoredWaitSumP3",
+      "expression": "CalM2CensoredWaitSumP3",
+      "available": true,
+      "value": 230182.85196967365
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 3,
+      "response": "M2CensoredWaitSumP3",
+      "expression": "CalM2CensoredWaitSumP3",
+      "available": true,
+      "value": 188033.30684895685
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 1,
+      "response": "DispatchN1",
+      "expression": "CalDispatchN1",
+      "available": true,
+      "value": 37
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 2,
+      "response": "DispatchN1",
+      "expression": "CalDispatchN1",
+      "available": true,
+      "value": 49
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 3,
+      "response": "DispatchN1",
+      "expression": "CalDispatchN1",
+      "available": true,
+      "value": 64
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 1,
+      "response": "CensoredN1",
+      "expression": "CalCensoredN1",
+      "available": true,
+      "value": 50
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 2,
+      "response": "CensoredN1",
+      "expression": "CalCensoredN1",
+      "available": true,
+      "value": 50
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 3,
+      "response": "CensoredN1",
+      "expression": "CalCensoredN1",
+      "available": true,
+      "value": 50
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 1,
+      "response": "CensoredSum1",
+      "expression": "CalCensoredSum1",
+      "available": true,
+      "value": 100468.57356732985
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 2,
+      "response": "CensoredSum1",
+      "expression": "CalCensoredSum1",
+      "available": true,
+      "value": 106743.28002112891
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 3,
+      "response": "CensoredSum1",
+      "expression": "CalCensoredSum1",
+      "available": true,
+      "value": 96695.06086498375
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 1,
+      "response": "DispatchN2",
+      "expression": "CalDispatchN2",
+      "available": true,
+      "value": 252
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 2,
+      "response": "DispatchN2",
+      "expression": "CalDispatchN2",
+      "available": true,
+      "value": 325
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 3,
+      "response": "DispatchN2",
+      "expression": "CalDispatchN2",
+      "available": true,
+      "value": 332
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 1,
+      "response": "CensoredN2",
+      "expression": "CalCensoredN2",
+      "available": true,
+      "value": 50
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 2,
+      "response": "CensoredN2",
+      "expression": "CalCensoredN2",
+      "available": true,
+      "value": 50
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 3,
+      "response": "CensoredN2",
+      "expression": "CalCensoredN2",
+      "available": true,
+      "value": 50
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 1,
+      "response": "CensoredSum2",
+      "expression": "CalCensoredSum2",
+      "available": true,
+      "value": 7582.563741470055
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 2,
+      "response": "CensoredSum2",
+      "expression": "CalCensoredSum2",
+      "available": true,
+      "value": 7152.654575964727
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 3,
+      "response": "CensoredSum2",
+      "expression": "CalCensoredSum2",
+      "available": true,
+      "value": 7501.336102909423
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 1,
+      "response": "DispatchN3",
+      "expression": "CalDispatchN3",
+      "available": true,
+      "value": 260
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 2,
+      "response": "DispatchN3",
+      "expression": "CalDispatchN3",
+      "available": true,
+      "value": 338
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 3,
+      "response": "DispatchN3",
+      "expression": "CalDispatchN3",
+      "available": true,
+      "value": 348
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 1,
+      "response": "CensoredN3",
+      "expression": "CalCensoredN3",
+      "available": true,
+      "value": 2
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 2,
+      "response": "CensoredN3",
+      "expression": "CalCensoredN3",
+      "available": true,
+      "value": 0
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 3,
+      "response": "CensoredN3",
+      "expression": "CalCensoredN3",
+      "available": true,
+      "value": 0
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 1,
+      "response": "CensoredSum3",
+      "expression": "CalCensoredSum3",
+      "available": true,
+      "value": 17.30031614294012
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 2,
+      "response": "CensoredSum3",
+      "expression": "CalCensoredSum3",
+      "available": true,
+      "value": 0
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 3,
+      "response": "CensoredSum3",
+      "expression": "CalCensoredSum3",
+      "available": true,
+      "value": 0
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 1,
+      "response": "DispatchN4",
+      "expression": "CalDispatchN4",
+      "available": true,
+      "value": 31
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 2,
+      "response": "DispatchN4",
+      "expression": "CalDispatchN4",
+      "available": true,
+      "value": 47
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 3,
+      "response": "DispatchN4",
+      "expression": "CalDispatchN4",
+      "available": true,
+      "value": 60
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 1,
+      "response": "CensoredN4",
+      "expression": "CalCensoredN4",
+      "available": true,
+      "value": 3
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 2,
+      "response": "CensoredN4",
+      "expression": "CalCensoredN4",
+      "available": true,
+      "value": 0
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 3,
+      "response": "CensoredN4",
+      "expression": "CalCensoredN4",
+      "available": true,
+      "value": 0
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 1,
+      "response": "CensoredSum4",
+      "expression": "CalCensoredSum4",
+      "available": true,
+      "value": 13.659564198414955
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 2,
+      "response": "CensoredSum4",
+      "expression": "CalCensoredSum4",
+      "available": true,
+      "value": 0
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 3,
+      "response": "CensoredSum4",
+      "expression": "CalCensoredSum4",
+      "available": true,
+      "value": 0
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 1,
+      "response": "DispatchN5",
+      "expression": "CalDispatchN5",
+      "available": true,
+      "value": 263
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 2,
+      "response": "DispatchN5",
+      "expression": "CalDispatchN5",
+      "available": true,
+      "value": 351
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 3,
+      "response": "DispatchN5",
+      "expression": "CalDispatchN5",
+      "available": true,
+      "value": 362
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 1,
+      "response": "CensoredN5",
+      "expression": "CalCensoredN5",
+      "available": true,
+      "value": 0
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 2,
+      "response": "CensoredN5",
+      "expression": "CalCensoredN5",
+      "available": true,
+      "value": 0
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 3,
+      "response": "CensoredN5",
+      "expression": "CalCensoredN5",
+      "available": true,
+      "value": 0
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 1,
+      "response": "CensoredSum5",
+      "expression": "CalCensoredSum5",
+      "available": true,
+      "value": 0
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 2,
+      "response": "CensoredSum5",
+      "expression": "CalCensoredSum5",
+      "available": true,
+      "value": 0
+    },
+    {
+      "scenario": "A_FIFO",
+      "replication": 3,
+      "response": "CensoredSum5",
+      "expression": "CalCensoredSum5",
+      "available": true,
+      "value": 0
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 1,
+      "response": "EndMin",
+      "expression": "CalEndMin",
+      "available": true,
+      "value": 2400
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 2,
+      "response": "EndMin",
+      "expression": "CalEndMin",
+      "available": true,
+      "value": 2400
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 3,
+      "response": "EndMin",
+      "expression": "CalEndMin",
+      "available": true,
+      "value": 2400
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 1,
+      "response": "Arrived",
+      "expression": "CalArrived",
+      "available": true,
+      "value": 3234
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 2,
+      "response": "Arrived",
+      "expression": "CalArrived",
+      "available": true,
+      "value": 2918
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 3,
+      "response": "Arrived",
+      "expression": "CalArrived",
+      "available": true,
+      "value": 3167
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 1,
+      "response": "Done",
+      "expression": "CalDone",
+      "available": true,
+      "value": 402
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 2,
+      "response": "Done",
+      "expression": "CalDone",
+      "available": true,
+      "value": 394
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 3,
+      "response": "Done",
+      "expression": "CalDone",
+      "available": true,
+      "value": 448
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 1,
+      "response": "P1",
+      "expression": "CalP1",
+      "available": true,
+      "value": 147
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 2,
+      "response": "P1",
+      "expression": "CalP1",
+      "available": true,
+      "value": 96
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 3,
+      "response": "P1",
+      "expression": "CalP1",
+      "available": true,
+      "value": 158
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 1,
+      "response": "P2",
+      "expression": "CalP2",
+      "available": true,
+      "value": 112
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 2,
+      "response": "P2",
+      "expression": "CalP2",
+      "available": true,
+      "value": 116
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 3,
+      "response": "P2",
+      "expression": "CalP2",
+      "available": true,
+      "value": 88
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 1,
+      "response": "P3",
+      "expression": "CalP3",
+      "available": true,
+      "value": 62
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 2,
+      "response": "P3",
+      "expression": "CalP3",
+      "available": true,
+      "value": 86
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 3,
+      "response": "P3",
+      "expression": "CalP3",
+      "available": true,
+      "value": 86
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 1,
+      "response": "P4",
+      "expression": "CalP4",
+      "available": true,
+      "value": 81
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 2,
+      "response": "P4",
+      "expression": "CalP4",
+      "available": true,
+      "value": 96
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 3,
+      "response": "P4",
+      "expression": "CalP4",
+      "available": true,
+      "value": 116
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 1,
+      "response": "External",
+      "expression": "CalExternal",
+      "available": true,
+      "value": 2655
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 2,
+      "response": "External",
+      "expression": "CalExternal",
+      "available": true,
+      "value": 2340
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 3,
+      "response": "External",
+      "expression": "CalExternal",
+      "available": true,
+      "value": 2521
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 1,
+      "response": "Wip",
+      "expression": "CalWip",
+      "available": true,
+      "value": 177
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 2,
+      "response": "Wip",
+      "expression": "CalWip",
+      "available": true,
+      "value": 184
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 3,
+      "response": "Wip",
+      "expression": "CalWip",
+      "available": true,
+      "value": 198
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 1,
+      "response": "M1Blocked",
+      "expression": "CalM1Blocked",
+      "available": true,
+      "value": 61.57239811668389
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 2,
+      "response": "M1Blocked",
+      "expression": "CalM1Blocked",
+      "available": true,
+      "value": 63.03195065947371
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 3,
+      "response": "M1Blocked",
+      "expression": "CalM1Blocked",
+      "available": true,
+      "value": 56.24031017418478
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 1,
+      "response": "M2Active",
+      "expression": "CalM2Active",
+      "available": true,
+      "value": 71.2915905456562
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 2,
+      "response": "M2Active",
+      "expression": "CalM2Active",
+      "available": true,
+      "value": 80.34941336056119
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 3,
+      "response": "M2Active",
+      "expression": "CalM2Active",
+      "available": true,
+      "value": 85.14027047466269
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 1,
+      "response": "M4Active",
+      "expression": "CalM4Active",
+      "available": true,
+      "value": 82.11121858815906
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 2,
+      "response": "M4Active",
+      "expression": "CalM4Active",
+      "available": true,
+      "value": 82.54657901605667
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 3,
+      "response": "M4Active",
+      "expression": "CalM4Active",
+      "available": true,
+      "value": 94.54467955058412
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 1,
+      "response": "SetupHours",
+      "expression": "CalSetupHours",
+      "available": true,
+      "value": 11.749999999999996
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 2,
+      "response": "SetupHours",
+      "expression": "CalSetupHours",
+      "available": true,
+      "value": 14.52293993073644
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 3,
+      "response": "SetupHours",
+      "expression": "CalSetupHours",
+      "available": true,
+      "value": 16
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 1,
+      "response": "ActiveHours",
+      "expression": "CalActiveHours",
+      "available": true,
+      "value": 166.83397608118264
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 2,
+      "response": "ActiveHours",
+      "expression": "CalActiveHours",
+      "available": true,
+      "value": 173.6023368801716
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 3,
+      "response": "ActiveHours",
+      "expression": "CalActiveHours",
+      "available": true,
+      "value": 190.39552768470463
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 1,
+      "response": "Value",
+      "expression": "CalValue",
+      "available": true,
+      "value": 89360
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 2,
+      "response": "Value",
+      "expression": "CalValue",
+      "available": true,
+      "value": 90380
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 3,
+      "response": "Value",
+      "expression": "CalValue",
+      "available": true,
+      "value": 103740
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 1,
+      "response": "Cost",
+      "expression": "CalCost",
+      "available": true,
+      "value": 16683.397608118263
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 2,
+      "response": "Cost",
+      "expression": "CalCost",
+      "available": true,
+      "value": 17360.23368801716
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 3,
+      "response": "Cost",
+      "expression": "CalCost",
+      "available": true,
+      "value": 19039.552768470465
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 1,
+      "response": "Capex",
+      "expression": "CalCapex",
+      "available": true,
+      "value": 0
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 2,
+      "response": "Capex",
+      "expression": "CalCapex",
+      "available": true,
+      "value": 0
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 3,
+      "response": "Capex",
+      "expression": "CalCapex",
+      "available": true,
+      "value": 0
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 1,
+      "response": "Net",
+      "expression": "CalNet",
+      "available": true,
+      "value": 72676.60239188174
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 2,
+      "response": "Net",
+      "expression": "CalNet",
+      "available": true,
+      "value": 73019.76631198284
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 3,
+      "response": "Net",
+      "expression": "CalNet",
+      "available": true,
+      "value": 84700.44723152954
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 1,
+      "response": "Competitions",
+      "expression": "CalCompetitions",
+      "available": true,
+      "value": 195
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 2,
+      "response": "Competitions",
+      "expression": "CalCompetitions",
+      "available": true,
+      "value": 189
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 3,
+      "response": "Competitions",
+      "expression": "CalCompetitions",
+      "available": true,
+      "value": 202
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 1,
+      "response": "WinsP1",
+      "expression": "CalWinsP1",
+      "available": true,
+      "value": 147
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 2,
+      "response": "WinsP1",
+      "expression": "CalWinsP1",
+      "available": true,
+      "value": 142
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 3,
+      "response": "WinsP1",
+      "expression": "CalWinsP1",
+      "available": true,
+      "value": 152
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 1,
+      "response": "WaitM1",
+      "expression": "CalWaitM1",
+      "available": true,
+      "value": 280.4882183271084
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 2,
+      "response": "WaitM1",
+      "expression": "CalWaitM1",
+      "available": true,
+      "value": 252.7834793265649
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 3,
+      "response": "WaitM1",
+      "expression": "CalWaitM1",
+      "available": true,
+      "value": 212.8795240117979
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 1,
+      "response": "WaitM3",
+      "expression": "CalWaitM3",
+      "available": true,
+      "value": 91.67708829811427
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 2,
+      "response": "WaitM3",
+      "expression": "CalWaitM3",
+      "available": true,
+      "value": 200.10218016134638
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 3,
+      "response": "WaitM3",
+      "expression": "CalWaitM3",
+      "available": true,
+      "value": 135.0631448620628
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 1,
+      "response": "PendingP1",
+      "expression": "CalPendingP1",
+      "available": true,
+      "value": 0
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 2,
+      "response": "PendingP1",
+      "expression": "CalPendingP1",
+      "available": true,
+      "value": 1
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 3,
+      "response": "PendingP1",
+      "expression": "CalPendingP1",
+      "available": true,
+      "value": 0
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 1,
+      "response": "PendingP3",
+      "expression": "CalPendingP3",
+      "available": true,
+      "value": 697
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 2,
+      "response": "PendingP3",
+      "expression": "CalPendingP3",
+      "available": true,
+      "value": 594
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 3,
+      "response": "PendingP3",
+      "expression": "CalPendingP3",
+      "available": true,
+      "value": 614
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 1,
+      "response": "Error",
+      "expression": "CalError",
+      "available": true,
+      "value": 0
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 2,
+      "response": "Error",
+      "expression": "CalError",
+      "available": true,
+      "value": 0
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 3,
+      "response": "Error",
+      "expression": "CalError",
+      "available": true,
+      "value": 0
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 1,
+      "response": "ArrivedP1",
+      "expression": "CalArrivedP1",
+      "available": true,
+      "value": 978
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 2,
+      "response": "ArrivedP1",
+      "expression": "CalArrivedP1",
+      "available": true,
+      "value": 857
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 3,
+      "response": "ArrivedP1",
+      "expression": "CalArrivedP1",
+      "available": true,
+      "value": 992
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 1,
+      "response": "ExternalP1",
+      "expression": "CalExternalP1",
+      "available": true,
+      "value": 786
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 2,
+      "response": "ExternalP1",
+      "expression": "CalExternalP1",
+      "available": true,
+      "value": 683
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 3,
+      "response": "ExternalP1",
+      "expression": "CalExternalP1",
+      "available": true,
+      "value": 772
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 1,
+      "response": "WipP1",
+      "expression": "CalWipP1",
+      "available": true,
+      "value": 45
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 2,
+      "response": "WipP1",
+      "expression": "CalWipP1",
+      "available": true,
+      "value": 78
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 3,
+      "response": "WipP1",
+      "expression": "CalWipP1",
+      "available": true,
+      "value": 62
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 1,
+      "response": "ArrivedP2",
+      "expression": "CalArrivedP2",
+      "available": true,
+      "value": 794
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 2,
+      "response": "ArrivedP2",
+      "expression": "CalArrivedP2",
+      "available": true,
+      "value": 730
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 3,
+      "response": "ArrivedP2",
+      "expression": "CalArrivedP2",
+      "available": true,
+      "value": 789
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 1,
+      "response": "ExternalP2",
+      "expression": "CalExternalP2",
+      "available": true,
+      "value": 634
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 2,
+      "response": "ExternalP2",
+      "expression": "CalExternalP2",
+      "available": true,
+      "value": 581
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 3,
+      "response": "ExternalP2",
+      "expression": "CalExternalP2",
+      "available": true,
+      "value": 621
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 1,
+      "response": "WipP2",
+      "expression": "CalWipP2",
+      "available": true,
+      "value": 48
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 2,
+      "response": "WipP2",
+      "expression": "CalWipP2",
+      "available": true,
+      "value": 33
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 3,
+      "response": "WipP2",
+      "expression": "CalWipP2",
+      "available": true,
+      "value": 80
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 1,
+      "response": "ArrivedP3",
+      "expression": "CalArrivedP3",
+      "available": true,
+      "value": 813
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 2,
+      "response": "ArrivedP3",
+      "expression": "CalArrivedP3",
+      "available": true,
+      "value": 737
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 3,
+      "response": "ArrivedP3",
+      "expression": "CalArrivedP3",
+      "available": true,
+      "value": 748
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 1,
+      "response": "ExternalP3",
+      "expression": "CalExternalP3",
+      "available": true,
+      "value": 697
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 2,
+      "response": "ExternalP3",
+      "expression": "CalExternalP3",
+      "available": true,
+      "value": 594
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 3,
+      "response": "ExternalP3",
+      "expression": "CalExternalP3",
+      "available": true,
+      "value": 614
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 1,
+      "response": "WipP3",
+      "expression": "CalWipP3",
+      "available": true,
+      "value": 54
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 2,
+      "response": "WipP3",
+      "expression": "CalWipP3",
+      "available": true,
+      "value": 57
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 3,
+      "response": "WipP3",
+      "expression": "CalWipP3",
+      "available": true,
+      "value": 48
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 1,
+      "response": "ArrivedP4",
+      "expression": "CalArrivedP4",
+      "available": true,
+      "value": 649
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 2,
+      "response": "ArrivedP4",
+      "expression": "CalArrivedP4",
+      "available": true,
+      "value": 594
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 3,
+      "response": "ArrivedP4",
+      "expression": "CalArrivedP4",
+      "available": true,
+      "value": 638
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 1,
+      "response": "ExternalP4",
+      "expression": "CalExternalP4",
+      "available": true,
+      "value": 538
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 2,
+      "response": "ExternalP4",
+      "expression": "CalExternalP4",
+      "available": true,
+      "value": 482
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 3,
+      "response": "ExternalP4",
+      "expression": "CalExternalP4",
+      "available": true,
+      "value": 514
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 1,
+      "response": "WipP4",
+      "expression": "CalWipP4",
+      "available": true,
+      "value": 30
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 2,
+      "response": "WipP4",
+      "expression": "CalWipP4",
+      "available": true,
+      "value": 16
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 3,
+      "response": "WipP4",
+      "expression": "CalWipP4",
+      "available": true,
+      "value": 8
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 1,
+      "response": "M2AdmittedP1",
+      "expression": "CalM2AdmittedP1",
+      "available": true,
+      "value": 161
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 2,
+      "response": "M2AdmittedP1",
+      "expression": "CalM2AdmittedP1",
+      "available": true,
+      "value": 171
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 3,
+      "response": "M2AdmittedP1",
+      "expression": "CalM2AdmittedP1",
+      "available": true,
+      "value": 187
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 1,
+      "response": "M2AdmittedWaitSumP1",
+      "expression": "CalM2AdmittedWaitSumP1",
+      "available": true,
+      "value": 2649.3389975156574
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 2,
+      "response": "M2AdmittedWaitSumP1",
+      "expression": "CalM2AdmittedWaitSumP1",
+      "available": true,
+      "value": 1988.269694323642
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 3,
+      "response": "M2AdmittedWaitSumP1",
+      "expression": "CalM2AdmittedWaitSumP1",
+      "available": true,
+      "value": 1239.589390842829
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 1,
+      "response": "M2CensoredWaitSumP1",
+      "expression": "CalM2CensoredWaitSumP1",
+      "available": true,
+      "value": -4.092726157978177e-12
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 2,
+      "response": "M2CensoredWaitSumP1",
+      "expression": "CalM2CensoredWaitSumP1",
+      "available": true,
+      "value": 5.953122271966095
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 3,
+      "response": "M2CensoredWaitSumP1",
+      "expression": "CalM2CensoredWaitSumP1",
+      "available": true,
+      "value": 6.821210263296962e-13
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 1,
+      "response": "M2AdmittedP3",
+      "expression": "CalM2AdmittedP3",
+      "available": true,
+      "value": 116
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 2,
+      "response": "M2AdmittedP3",
+      "expression": "CalM2AdmittedP3",
+      "available": true,
+      "value": 143
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 3,
+      "response": "M2AdmittedP3",
+      "expression": "CalM2AdmittedP3",
+      "available": true,
+      "value": 134
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 1,
+      "response": "M2AdmittedWaitSumP3",
+      "expression": "CalM2AdmittedWaitSumP3",
+      "available": true,
+      "value": 78886.02833684074
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 2,
+      "response": "M2AdmittedWaitSumP3",
+      "expression": "CalM2AdmittedWaitSumP3",
+      "available": true,
+      "value": 96338.6345091892
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 3,
+      "response": "M2AdmittedWaitSumP3",
+      "expression": "CalM2AdmittedWaitSumP3",
+      "available": true,
+      "value": 100734.74380381113
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 1,
+      "response": "M2CensoredWaitSumP3",
+      "expression": "CalM2CensoredWaitSumP3",
+      "available": true,
+      "value": 745078.7105824925
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 2,
+      "response": "M2CensoredWaitSumP3",
+      "expression": "CalM2CensoredWaitSumP3",
+      "available": true,
+      "value": 578400.9010445452
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 3,
+      "response": "M2CensoredWaitSumP3",
+      "expression": "CalM2CensoredWaitSumP3",
+      "available": true,
+      "value": 529858.6335072487
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 1,
+      "response": "DispatchN1",
+      "expression": "CalDispatchN1",
+      "available": true,
+      "value": 413
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 2,
+      "response": "DispatchN1",
+      "expression": "CalDispatchN1",
+      "available": true,
+      "value": 385
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 3,
+      "response": "DispatchN1",
+      "expression": "CalDispatchN1",
+      "available": true,
+      "value": 462
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 1,
+      "response": "CensoredN1",
+      "expression": "CalCensoredN1",
+      "available": true,
+      "value": 50
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 2,
+      "response": "CensoredN1",
+      "expression": "CalCensoredN1",
+      "available": true,
+      "value": 50
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 3,
+      "response": "CensoredN1",
+      "expression": "CalCensoredN1",
+      "available": true,
+      "value": 50
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 1,
+      "response": "CensoredSum1",
+      "expression": "CalCensoredSum1",
+      "available": true,
+      "value": 2932.1801286652126
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 2,
+      "response": "CensoredSum1",
+      "expression": "CalCensoredSum1",
+      "available": true,
+      "value": 20956.20580619847
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 3,
+      "response": "CensoredSum1",
+      "expression": "CalCensoredSum1",
+      "available": true,
+      "value": 16039.335264346744
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 1,
+      "response": "DispatchN2",
+      "expression": "CalDispatchN2",
+      "available": true,
+      "value": 227
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 2,
+      "response": "DispatchN2",
+      "expression": "CalDispatchN2",
+      "available": true,
+      "value": 264
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 3,
+      "response": "DispatchN2",
+      "expression": "CalDispatchN2",
+      "available": true,
+      "value": 271
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 1,
+      "response": "CensoredN2",
+      "expression": "CalCensoredN2",
+      "available": true,
+      "value": 50
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 2,
+      "response": "CensoredN2",
+      "expression": "CalCensoredN2",
+      "available": true,
+      "value": 50
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 3,
+      "response": "CensoredN2",
+      "expression": "CalCensoredN2",
+      "available": true,
+      "value": 50
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 1,
+      "response": "CensoredSum2",
+      "expression": "CalCensoredSum2",
+      "available": true,
+      "value": 31933.23507181876
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 2,
+      "response": "CensoredSum2",
+      "expression": "CalCensoredSum2",
+      "available": true,
+      "value": 12639.470624477244
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 3,
+      "response": "CensoredSum2",
+      "expression": "CalCensoredSum2",
+      "available": true,
+      "value": 23542.78997828735
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 1,
+      "response": "DispatchN3",
+      "expression": "CalDispatchN3",
+      "available": true,
+      "value": 347
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 2,
+      "response": "DispatchN3",
+      "expression": "CalDispatchN3",
+      "available": true,
+      "value": 352
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 3,
+      "response": "DispatchN3",
+      "expression": "CalDispatchN3",
+      "available": true,
+      "value": 377
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 1,
+      "response": "CensoredN3",
+      "expression": "CalCensoredN3",
+      "available": true,
+      "value": 25
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 2,
+      "response": "CensoredN3",
+      "expression": "CalCensoredN3",
+      "available": true,
+      "value": 27
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 3,
+      "response": "CensoredN3",
+      "expression": "CalCensoredN3",
+      "available": true,
+      "value": 50
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 1,
+      "response": "CensoredSum3",
+      "expression": "CalCensoredSum3",
+      "available": true,
+      "value": 548.0649712742616
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 2,
+      "response": "CensoredSum3",
+      "expression": "CalCensoredSum3",
+      "available": true,
+      "value": 2138.760905313702
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 3,
+      "response": "CensoredSum3",
+      "expression": "CalCensoredSum3",
+      "available": true,
+      "value": 11436.176457669237
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 1,
+      "response": "DispatchN4",
+      "expression": "CalDispatchN4",
+      "available": true,
+      "value": 342
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 2,
+      "response": "DispatchN4",
+      "expression": "CalDispatchN4",
+      "available": true,
+      "value": 310
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 3,
+      "response": "DispatchN4",
+      "expression": "CalDispatchN4",
+      "available": true,
+      "value": 364
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 1,
+      "response": "CensoredN4",
+      "expression": "CalCensoredN4",
+      "available": true,
+      "value": 45
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 2,
+      "response": "CensoredN4",
+      "expression": "CalCensoredN4",
+      "available": true,
+      "value": 50
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 3,
+      "response": "CensoredN4",
+      "expression": "CalCensoredN4",
+      "available": true,
+      "value": 41
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 1,
+      "response": "CensoredSum4",
+      "expression": "CalCensoredSum4",
+      "available": true,
+      "value": 3364.808846683784
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 2,
+      "response": "CensoredSum4",
+      "expression": "CalCensoredSum4",
+      "available": true,
+      "value": 5362.358031030848
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 3,
+      "response": "CensoredSum4",
+      "expression": "CalCensoredSum4",
+      "available": true,
+      "value": 6173.177602819576
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 1,
+      "response": "DispatchN5",
+      "expression": "CalDispatchN5",
+      "available": true,
+      "value": 403
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 2,
+      "response": "DispatchN5",
+      "expression": "CalDispatchN5",
+      "available": true,
+      "value": 395
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 3,
+      "response": "DispatchN5",
+      "expression": "CalDispatchN5",
+      "available": true,
+      "value": 449
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 1,
+      "response": "CensoredN5",
+      "expression": "CalCensoredN5",
+      "available": true,
+      "value": 0
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 2,
+      "response": "CensoredN5",
+      "expression": "CalCensoredN5",
+      "available": true,
+      "value": 0
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 3,
+      "response": "CensoredN5",
+      "expression": "CalCensoredN5",
+      "available": true,
+      "value": 0
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 1,
+      "response": "CensoredSum5",
+      "expression": "CalCensoredSum5",
+      "available": true,
+      "value": 0
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 2,
+      "response": "CensoredSum5",
+      "expression": "CalCensoredSum5",
+      "available": true,
+      "value": 0
+    },
+    {
+      "scenario": "B_QuotaFamily",
+      "replication": 3,
+      "response": "CensoredSum5",
+      "expression": "CalCensoredSum5",
+      "available": true,
+      "value": 0
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 1,
+      "response": "EndMin",
+      "expression": "CalEndMin",
+      "available": true,
+      "value": 2400
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 2,
+      "response": "EndMin",
+      "expression": "CalEndMin",
+      "available": true,
+      "value": 2400
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 3,
+      "response": "EndMin",
+      "expression": "CalEndMin",
+      "available": true,
+      "value": 2400
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 1,
+      "response": "Arrived",
+      "expression": "CalArrived",
+      "available": true,
+      "value": 3234
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 2,
+      "response": "Arrived",
+      "expression": "CalArrived",
+      "available": true,
+      "value": 2918
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 3,
+      "response": "Arrived",
+      "expression": "CalArrived",
+      "available": true,
+      "value": 3167
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 1,
+      "response": "Done",
+      "expression": "CalDone",
+      "available": true,
+      "value": 479
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 2,
+      "response": "Done",
+      "expression": "CalDone",
+      "available": true,
+      "value": 582
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 3,
+      "response": "Done",
+      "expression": "CalDone",
+      "available": true,
+      "value": 581
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 1,
+      "response": "P1",
+      "expression": "CalP1",
+      "available": true,
+      "value": 180
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 2,
+      "response": "P1",
+      "expression": "CalP1",
+      "available": true,
+      "value": 161
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 3,
+      "response": "P1",
+      "expression": "CalP1",
+      "available": true,
+      "value": 218
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 1,
+      "response": "P2",
+      "expression": "CalP2",
+      "available": true,
+      "value": 132
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 2,
+      "response": "P2",
+      "expression": "CalP2",
+      "available": true,
+      "value": 185
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 3,
+      "response": "P2",
+      "expression": "CalP2",
+      "available": true,
+      "value": 166
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 1,
+      "response": "P3",
+      "expression": "CalP3",
+      "available": true,
+      "value": 62
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 2,
+      "response": "P3",
+      "expression": "CalP3",
+      "available": true,
+      "value": 119
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 3,
+      "response": "P3",
+      "expression": "CalP3",
+      "available": true,
+      "value": 93
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 1,
+      "response": "P4",
+      "expression": "CalP4",
+      "available": true,
+      "value": 105
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 2,
+      "response": "P4",
+      "expression": "CalP4",
+      "available": true,
+      "value": 117
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 3,
+      "response": "P4",
+      "expression": "CalP4",
+      "available": true,
+      "value": 104
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 1,
+      "response": "External",
+      "expression": "CalExternal",
+      "available": true,
+      "value": 2651
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 2,
+      "response": "External",
+      "expression": "CalExternal",
+      "available": true,
+      "value": 2182
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 3,
+      "response": "External",
+      "expression": "CalExternal",
+      "available": true,
+      "value": 2477
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 1,
+      "response": "Wip",
+      "expression": "CalWip",
+      "available": true,
+      "value": 104
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 2,
+      "response": "Wip",
+      "expression": "CalWip",
+      "available": true,
+      "value": 154
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 3,
+      "response": "Wip",
+      "expression": "CalWip",
+      "available": true,
+      "value": 109
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 1,
+      "response": "M1Blocked",
+      "expression": "CalM1Blocked",
+      "available": true,
+      "value": 60.439111169570495
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 2,
+      "response": "M1Blocked",
+      "expression": "CalM1Blocked",
+      "available": true,
+      "value": 49.47016425030954
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 3,
+      "response": "M1Blocked",
+      "expression": "CalM1Blocked",
+      "available": true,
+      "value": 49.75526720550606
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 1,
+      "response": "M2Active",
+      "expression": "CalM2Active",
+      "available": true,
+      "value": 76.69277111581272
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 2,
+      "response": "M2Active",
+      "expression": "CalM2Active",
+      "available": true,
+      "value": 98.18282622436126
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 3,
+      "response": "M2Active",
+      "expression": "CalM2Active",
+      "available": true,
+      "value": 98.88943707184241
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 1,
+      "response": "M4Active",
+      "expression": "CalM4Active",
+      "available": true,
+      "value": 56.22264324240943
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 2,
+      "response": "M4Active",
+      "expression": "CalM4Active",
+      "available": true,
+      "value": 61.01205176923475
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 3,
+      "response": "M4Active",
+      "expression": "CalM4Active",
+      "available": true,
+      "value": 62.81082211285634
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 1,
+      "response": "SetupHours",
+      "expression": "CalSetupHours",
+      "available": true,
+      "value": 18.499999999999996
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 2,
+      "response": "SetupHours",
+      "expression": "CalSetupHours",
+      "available": true,
+      "value": 22.12934712121138
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 3,
+      "response": "SetupHours",
+      "expression": "CalSetupHours",
+      "available": true,
+      "value": 20.917518400487246
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 1,
+      "response": "ActiveHours",
+      "expression": "CalActiveHours",
+      "available": true,
+      "value": 192.88806627839404
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 2,
+      "response": "ActiveHours",
+      "expression": "CalActiveHours",
+      "available": true,
+      "value": 239.44400510803683
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 3,
+      "response": "ActiveHours",
+      "expression": "CalActiveHours",
+      "available": true,
+      "value": 236.33838493139126
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 1,
+      "response": "Value",
+      "expression": "CalValue",
+      "available": true,
+      "value": 106760
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 2,
+      "response": "Value",
+      "expression": "CalValue",
+      "available": true,
+      "value": 130350
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 3,
+      "response": "Value",
+      "expression": "CalValue",
+      "available": true,
+      "value": 127930
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 1,
+      "response": "Cost",
+      "expression": "CalCost",
+      "available": true,
+      "value": 19288.806627839404
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 2,
+      "response": "Cost",
+      "expression": "CalCost",
+      "available": true,
+      "value": 23944.400510803684
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 3,
+      "response": "Cost",
+      "expression": "CalCost",
+      "available": true,
+      "value": 23633.838493139127
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 1,
+      "response": "Capex",
+      "expression": "CalCapex",
+      "available": true,
+      "value": 500000
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 2,
+      "response": "Capex",
+      "expression": "CalCapex",
+      "available": true,
+      "value": 500000
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 3,
+      "response": "Capex",
+      "expression": "CalCapex",
+      "available": true,
+      "value": 500000
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 1,
+      "response": "Net",
+      "expression": "CalNet",
+      "available": true,
+      "value": -412528.8066278394
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 2,
+      "response": "Net",
+      "expression": "CalNet",
+      "available": true,
+      "value": -393594.4005108037
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 3,
+      "response": "Net",
+      "expression": "CalNet",
+      "available": true,
+      "value": -395703.83849313913
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 1,
+      "response": "Competitions",
+      "expression": "CalCompetitions",
+      "available": true,
+      "value": 229
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 2,
+      "response": "Competitions",
+      "expression": "CalCompetitions",
+      "available": true,
+      "value": 243
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 3,
+      "response": "Competitions",
+      "expression": "CalCompetitions",
+      "available": true,
+      "value": 275
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 1,
+      "response": "WinsP1",
+      "expression": "CalWinsP1",
+      "available": true,
+      "value": 172
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 2,
+      "response": "WinsP1",
+      "expression": "CalWinsP1",
+      "available": true,
+      "value": 183
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 3,
+      "response": "WinsP1",
+      "expression": "CalWinsP1",
+      "available": true,
+      "value": 207
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 1,
+      "response": "WaitM1",
+      "expression": "CalWaitM1",
+      "available": true,
+      "value": 245.33128197869297
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 2,
+      "response": "WaitM1",
+      "expression": "CalWaitM1",
+      "available": true,
+      "value": 208.6398855778428
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 3,
+      "response": "WaitM1",
+      "expression": "CalWaitM1",
+      "available": true,
+      "value": 183.69411810224327
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 1,
+      "response": "WaitM3",
+      "expression": "CalWaitM3",
+      "available": true,
+      "value": 35.64269369755697
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 2,
+      "response": "WaitM3",
+      "expression": "CalWaitM3",
+      "available": true,
+      "value": 83.05395230202576
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 3,
+      "response": "WaitM3",
+      "expression": "CalWaitM3",
+      "available": true,
+      "value": 48.31000830999133
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 1,
+      "response": "PendingP1",
+      "expression": "CalPendingP1",
+      "available": true,
+      "value": 2
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 2,
+      "response": "PendingP1",
+      "expression": "CalPendingP1",
+      "available": true,
+      "value": 2
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 3,
+      "response": "PendingP1",
+      "expression": "CalPendingP1",
+      "available": true,
+      "value": 0
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 1,
+      "response": "PendingP3",
+      "expression": "CalPendingP3",
+      "available": true,
+      "value": 705
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 2,
+      "response": "PendingP3",
+      "expression": "CalPendingP3",
+      "available": true,
+      "value": 569
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 3,
+      "response": "PendingP3",
+      "expression": "CalPendingP3",
+      "available": true,
+      "value": 626
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 1,
+      "response": "Error",
+      "expression": "CalError",
+      "available": true,
+      "value": 0
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 2,
+      "response": "Error",
+      "expression": "CalError",
+      "available": true,
+      "value": 0
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 3,
+      "response": "Error",
+      "expression": "CalError",
+      "available": true,
+      "value": 0
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 1,
+      "response": "ArrivedP1",
+      "expression": "CalArrivedP1",
+      "available": true,
+      "value": 978
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 2,
+      "response": "ArrivedP1",
+      "expression": "CalArrivedP1",
+      "available": true,
+      "value": 857
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 3,
+      "response": "ArrivedP1",
+      "expression": "CalArrivedP1",
+      "available": true,
+      "value": 992
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 1,
+      "response": "ExternalP1",
+      "expression": "CalExternalP1",
+      "available": true,
+      "value": 782
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 2,
+      "response": "ExternalP1",
+      "expression": "CalExternalP1",
+      "available": true,
+      "value": 624
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 3,
+      "response": "ExternalP1",
+      "expression": "CalExternalP1",
+      "available": true,
+      "value": 747
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 1,
+      "response": "WipP1",
+      "expression": "CalWipP1",
+      "available": true,
+      "value": 16
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 2,
+      "response": "WipP1",
+      "expression": "CalWipP1",
+      "available": true,
+      "value": 72
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 3,
+      "response": "WipP1",
+      "expression": "CalWipP1",
+      "available": true,
+      "value": 27
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 1,
+      "response": "ArrivedP2",
+      "expression": "CalArrivedP2",
+      "available": true,
+      "value": 794
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 2,
+      "response": "ArrivedP2",
+      "expression": "CalArrivedP2",
+      "available": true,
+      "value": 730
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 3,
+      "response": "ArrivedP2",
+      "expression": "CalArrivedP2",
+      "available": true,
+      "value": 789
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 1,
+      "response": "ExternalP2",
+      "expression": "CalExternalP2",
+      "available": true,
+      "value": 631
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 2,
+      "response": "ExternalP2",
+      "expression": "CalExternalP2",
+      "available": true,
+      "value": 535
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 3,
+      "response": "ExternalP2",
+      "expression": "CalExternalP2",
+      "available": true,
+      "value": 599
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 1,
+      "response": "WipP2",
+      "expression": "CalWipP2",
+      "available": true,
+      "value": 31
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 2,
+      "response": "WipP2",
+      "expression": "CalWipP2",
+      "available": true,
+      "value": 10
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 3,
+      "response": "WipP2",
+      "expression": "CalWipP2",
+      "available": true,
+      "value": 24
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 1,
+      "response": "ArrivedP3",
+      "expression": "CalArrivedP3",
+      "available": true,
+      "value": 813
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 2,
+      "response": "ArrivedP3",
+      "expression": "CalArrivedP3",
+      "available": true,
+      "value": 737
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 3,
+      "response": "ArrivedP3",
+      "expression": "CalArrivedP3",
+      "available": true,
+      "value": 748
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 1,
+      "response": "ExternalP3",
+      "expression": "CalExternalP3",
+      "available": true,
+      "value": 705
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 2,
+      "response": "ExternalP3",
+      "expression": "CalExternalP3",
+      "available": true,
+      "value": 569
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 3,
+      "response": "ExternalP3",
+      "expression": "CalExternalP3",
+      "available": true,
+      "value": 626
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 1,
+      "response": "WipP3",
+      "expression": "CalWipP3",
+      "available": true,
+      "value": 46
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 2,
+      "response": "WipP3",
+      "expression": "CalWipP3",
+      "available": true,
+      "value": 49
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 3,
+      "response": "WipP3",
+      "expression": "CalWipP3",
+      "available": true,
+      "value": 29
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 1,
+      "response": "ArrivedP4",
+      "expression": "CalArrivedP4",
+      "available": true,
+      "value": 649
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 2,
+      "response": "ArrivedP4",
+      "expression": "CalArrivedP4",
+      "available": true,
+      "value": 594
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 3,
+      "response": "ArrivedP4",
+      "expression": "CalArrivedP4",
+      "available": true,
+      "value": 638
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 1,
+      "response": "ExternalP4",
+      "expression": "CalExternalP4",
+      "available": true,
+      "value": 533
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 2,
+      "response": "ExternalP4",
+      "expression": "CalExternalP4",
+      "available": true,
+      "value": 454
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 3,
+      "response": "ExternalP4",
+      "expression": "CalExternalP4",
+      "available": true,
+      "value": 505
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 1,
+      "response": "WipP4",
+      "expression": "CalWipP4",
+      "available": true,
+      "value": 11
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 2,
+      "response": "WipP4",
+      "expression": "CalWipP4",
+      "available": true,
+      "value": 23
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 3,
+      "response": "WipP4",
+      "expression": "CalWipP4",
+      "available": true,
+      "value": 29
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 1,
+      "response": "M2AdmittedP1",
+      "expression": "CalM2AdmittedP1",
+      "available": true,
+      "value": 186
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 2,
+      "response": "M2AdmittedP1",
+      "expression": "CalM2AdmittedP1",
+      "available": true,
+      "value": 212
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 3,
+      "response": "M2AdmittedP1",
+      "expression": "CalM2AdmittedP1",
+      "available": true,
+      "value": 242
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 1,
+      "response": "M2AdmittedWaitSumP1",
+      "expression": "CalM2AdmittedWaitSumP1",
+      "available": true,
+      "value": 2850.014831853587
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 2,
+      "response": "M2AdmittedWaitSumP1",
+      "expression": "CalM2AdmittedWaitSumP1",
+      "available": true,
+      "value": 2361.1498580679495
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 3,
+      "response": "M2AdmittedWaitSumP1",
+      "expression": "CalM2AdmittedWaitSumP1",
+      "available": true,
+      "value": 2388.2528258642906
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 1,
+      "response": "M2CensoredWaitSumP1",
+      "expression": "CalM2CensoredWaitSumP1",
+      "available": true,
+      "value": 22.82109489125196
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 2,
+      "response": "M2CensoredWaitSumP1",
+      "expression": "CalM2CensoredWaitSumP1",
+      "available": true,
+      "value": 13.4180259469058
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 3,
+      "response": "M2CensoredWaitSumP1",
+      "expression": "CalM2CensoredWaitSumP1",
+      "available": true,
+      "value": 2.7284841053187847e-12
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 1,
+      "response": "M2AdmittedP3",
+      "expression": "CalM2AdmittedP3",
+      "available": true,
+      "value": 108
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 2,
+      "response": "M2AdmittedP3",
+      "expression": "CalM2AdmittedP3",
+      "available": true,
+      "value": 168
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 3,
+      "response": "M2AdmittedP3",
+      "expression": "CalM2AdmittedP3",
+      "available": true,
+      "value": 122
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 1,
+      "response": "M2AdmittedWaitSumP3",
+      "expression": "CalM2AdmittedWaitSumP3",
+      "available": true,
+      "value": 59076.976574741086
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 2,
+      "response": "M2AdmittedWaitSumP3",
+      "expression": "CalM2AdmittedWaitSumP3",
+      "available": true,
+      "value": 129256.73834728287
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 3,
+      "response": "M2AdmittedWaitSumP3",
+      "expression": "CalM2AdmittedWaitSumP3",
+      "available": true,
+      "value": 79840.19895752435
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 1,
+      "response": "M2CensoredWaitSumP3",
+      "expression": "CalM2CensoredWaitSumP3",
+      "available": true,
+      "value": 761922.5687596736
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 2,
+      "response": "M2CensoredWaitSumP3",
+      "expression": "CalM2CensoredWaitSumP3",
+      "available": true,
+      "value": 529949.8825357609
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 3,
+      "response": "M2CensoredWaitSumP3",
+      "expression": "CalM2CensoredWaitSumP3",
+      "available": true,
+      "value": 553484.2904441896
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 1,
+      "response": "DispatchN1",
+      "expression": "CalDispatchN1",
+      "available": true,
+      "value": 425
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 2,
+      "response": "DispatchN1",
+      "expression": "CalDispatchN1",
+      "available": true,
+      "value": 518
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 3,
+      "response": "DispatchN1",
+      "expression": "CalDispatchN1",
+      "available": true,
+      "value": 518
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 1,
+      "response": "CensoredN1",
+      "expression": "CalCensoredN1",
+      "available": true,
+      "value": 50
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 2,
+      "response": "CensoredN1",
+      "expression": "CalCensoredN1",
+      "available": true,
+      "value": 50
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 3,
+      "response": "CensoredN1",
+      "expression": "CalCensoredN1",
+      "available": true,
+      "value": 50
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 1,
+      "response": "CensoredSum1",
+      "expression": "CalCensoredSum1",
+      "available": true,
+      "value": 14508.01945681652
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 2,
+      "response": "CensoredSum1",
+      "expression": "CalCensoredSum1",
+      "available": true,
+      "value": 10202.384617603173
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 3,
+      "response": "CensoredSum1",
+      "expression": "CalCensoredSum1",
+      "available": true,
+      "value": 19236.12218083543
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 1,
+      "response": "DispatchN2",
+      "expression": "CalDispatchN2",
+      "available": true,
+      "value": 244
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 2,
+      "response": "DispatchN2",
+      "expression": "CalDispatchN2",
+      "available": true,
+      "value": 330
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 3,
+      "response": "DispatchN2",
+      "expression": "CalDispatchN2",
+      "available": true,
+      "value": 314
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 1,
+      "response": "CensoredN2",
+      "expression": "CalCensoredN2",
+      "available": true,
+      "value": 50
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 2,
+      "response": "CensoredN2",
+      "expression": "CalCensoredN2",
+      "available": true,
+      "value": 50
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 3,
+      "response": "CensoredN2",
+      "expression": "CalCensoredN2",
+      "available": true,
+      "value": 50
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 1,
+      "response": "CensoredSum2",
+      "expression": "CalCensoredSum2",
+      "available": true,
+      "value": 42832.79518115065
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 2,
+      "response": "CensoredSum2",
+      "expression": "CalCensoredSum2",
+      "available": true,
+      "value": 13257.659530341709
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 3,
+      "response": "CensoredSum2",
+      "expression": "CalCensoredSum2",
+      "available": true,
+      "value": 15014.441557702406
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 1,
+      "response": "DispatchN3",
+      "expression": "CalDispatchN3",
+      "available": true,
+      "value": 375
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 2,
+      "response": "DispatchN3",
+      "expression": "CalDispatchN3",
+      "available": true,
+      "value": 470
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 3,
+      "response": "DispatchN3",
+      "expression": "CalDispatchN3",
+      "available": true,
+      "value": 479
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 1,
+      "response": "CensoredN3",
+      "expression": "CalCensoredN3",
+      "available": true,
+      "value": 0
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 2,
+      "response": "CensoredN3",
+      "expression": "CalCensoredN3",
+      "available": true,
+      "value": 46
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 3,
+      "response": "CensoredN3",
+      "expression": "CalCensoredN3",
+      "available": true,
+      "value": 0
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 1,
+      "response": "CensoredSum3",
+      "expression": "CalCensoredSum3",
+      "available": true,
+      "value": 0
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 2,
+      "response": "CensoredSum3",
+      "expression": "CalCensoredSum3",
+      "available": true,
+      "value": 6514.403349102264
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 3,
+      "response": "CensoredSum3",
+      "expression": "CalCensoredSum3",
+      "available": true,
+      "value": 0
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 1,
+      "response": "DispatchN4",
+      "expression": "CalDispatchN4",
+      "available": true,
+      "value": 418
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 2,
+      "response": "DispatchN4",
+      "expression": "CalDispatchN4",
+      "available": true,
+      "value": 464
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 3,
+      "response": "DispatchN4",
+      "expression": "CalDispatchN4",
+      "available": true,
+      "value": 491
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 1,
+      "response": "CensoredN4",
+      "expression": "CalCensoredN4",
+      "available": true,
+      "value": 0
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 2,
+      "response": "CensoredN4",
+      "expression": "CalCensoredN4",
+      "available": true,
+      "value": 0
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 3,
+      "response": "CensoredN4",
+      "expression": "CalCensoredN4",
+      "available": true,
+      "value": 2
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 1,
+      "response": "CensoredSum4",
+      "expression": "CalCensoredSum4",
+      "available": true,
+      "value": 0
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 2,
+      "response": "CensoredSum4",
+      "expression": "CalCensoredSum4",
+      "available": true,
+      "value": 0
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 3,
+      "response": "CensoredSum4",
+      "expression": "CalCensoredSum4",
+      "available": true,
+      "value": 2.461739043596026
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 1,
+      "response": "DispatchN5",
+      "expression": "CalDispatchN5",
+      "available": true,
+      "value": 479
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 2,
+      "response": "DispatchN5",
+      "expression": "CalDispatchN5",
+      "available": true,
+      "value": 584
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 3,
+      "response": "DispatchN5",
+      "expression": "CalDispatchN5",
+      "available": true,
+      "value": 582
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 1,
+      "response": "CensoredN5",
+      "expression": "CalCensoredN5",
+      "available": true,
+      "value": 0
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 2,
+      "response": "CensoredN5",
+      "expression": "CalCensoredN5",
+      "available": true,
+      "value": 1
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 3,
+      "response": "CensoredN5",
+      "expression": "CalCensoredN5",
+      "available": true,
+      "value": 0
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 1,
+      "response": "CensoredSum5",
+      "expression": "CalCensoredSum5",
+      "available": true,
+      "value": 0
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 2,
+      "response": "CensoredSum5",
+      "expression": "CalCensoredSum5",
+      "available": true,
+      "value": 4.502253986431697
+    },
+    {
+      "scenario": "C_QuotaFamilyAddM4",
+      "replication": 3,
+      "response": "CensoredSum5",
+      "expression": "CalCensoredSum5",
+      "available": true,
+      "value": 0
+    }
+  ]
+}

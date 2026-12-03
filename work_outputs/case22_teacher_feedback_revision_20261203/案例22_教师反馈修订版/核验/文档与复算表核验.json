@@ -1,0 +1,35 @@
+{
+  "MS_Word_opened_report": true,
+  "WPS_layout": {
+    "report_pages": 39,
+    "matrix_pages": 1,
+    "located_tables": {
+      "表11a一周FIFO": 12,
+      "表11b长期FIFO": 12,
+      "表11-4一周独立": 15,
+      "表11-5一周已派工": 15,
+      "表11-6固定输入": 15,
+      "表40a同条件": 34,
+      "表40b长期工位": 35,
+      "表40c长期B": 35,
+      "表40d20,000": 35,
+      "十八、教师评价": 39
+    }
+  },
+  "major_headings": 18,
+  "figures_retained": 10,
+  "original_teaching_rubric_preserved": true,
+  "xlsx_cached_C_minus_B_万元": {
+    "Simio": 853.2038690286917,
+    "SimPy": 852.171455318144
+  },
+  "material_checks": {
+    "short_25_scenarios_x10_x4": 1000,
+    "long_2_platforms_x3_scenarios_x30_x4": 720
+  },
+  "sha256": {
+    "教师意见逐条回应.docx": "6c696bd1e76606bebc2503125badf058c62f93e265c64d51ca732da0e4a138a8",
+    "第7组_案例22_实验设计与仿真运行报告_教师反馈修订版.docx": "9f330de58b2657681e4f6f49d7f7e08996c0de35b695224987b0e540658ba14f",
+    "长期场景与经济复算.xlsx": "5332178a46c2e2d3594eda4c70a51d8b566c5a42017a3c4869e03e1752398c8d"
+  }
+}

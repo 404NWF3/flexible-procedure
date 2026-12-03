@@ -1,0 +1,312 @@
+{
+  "experiment_name": "Case22_Calendar_2400",
+  "start_time": "2026-11-20T08:00:00",
+  "run_minutes": 2400,
+  "warmup_minutes": 0,
+  "replications": 3,
+  "responses": [
+    {
+      "name": "EndMin",
+      "expression": "CalEndMin"
+    },
+    {
+      "name": "Arrived",
+      "expression": "CalArrived"
+    },
+    {
+      "name": "Done",
+      "expression": "CalDone"
+    },
+    {
+      "name": "P1",
+      "expression": "CalP1"
+    },
+    {
+      "name": "P2",
+      "expression": "CalP2"
+    },
+    {
+      "name": "P3",
+      "expression": "CalP3"
+    },
+    {
+      "name": "P4",
+      "expression": "CalP4"
+    },
+    {
+      "name": "External",
+      "expression": "CalExternal"
+    },
+    {
+      "name": "Wip",
+      "expression": "CalWip"
+    },
+    {
+      "name": "M1Blocked",
+      "expression": "CalM1Blocked"
+    },
+    {
+      "name": "M2Active",
+      "expression": "CalM2Active"
+    },
+    {
+      "name": "M4Active",
+      "expression": "CalM4Active"
+    },
+    {
+      "name": "SetupHours",
+      "expression": "CalSetupHours"
+    },
+    {
+      "name": "ActiveHours",
+      "expression": "CalActiveHours"
+    },
+    {
+      "name": "Value",
+      "expression": "CalValue"
+    },
+    {
+      "name": "Cost",
+      "expression": "CalCost"
+    },
+    {
+      "name": "Capex",
+      "expression": "CalCapex"
+    },
+    {
+      "name": "Net",
+      "expression": "CalNet"
+    },
+    {
+      "name": "Competitions",
+      "expression": "CalCompetitions"
+    },
+    {
+      "name": "WinsP1",
+      "expression": "CalWinsP1"
+    },
+    {
+      "name": "WaitM1",
+      "expression": "CalWaitM1"
+    },
+    {
+      "name": "WaitM3",
+      "expression": "CalWaitM3"
+    },
+    {
+      "name": "PendingP1",
+      "expression": "CalPendingP1"
+    },
+    {
+      "name": "PendingP3",
+      "expression": "CalPendingP3"
+    },
+    {
+      "name": "Error",
+      "expression": "CalError"
+    },
+    {
+      "name": "ArrivedP1",
+      "expression": "CalArrivedP1"
+    },
+    {
+      "name": "ExternalP1",
+      "expression": "CalExternalP1"
+    },
+    {
+      "name": "WipP1",
+      "expression": "CalWipP1"
+    },
+    {
+      "name": "ArrivedP2",
+      "expression": "CalArrivedP2"
+    },
+    {
+      "name": "ExternalP2",
+      "expression": "CalExternalP2"
+    },
+    {
+      "name": "WipP2",
+      "expression": "CalWipP2"
+    },
+    {
+      "name": "ArrivedP3",
+      "expression": "CalArrivedP3"
+    },
+    {
+      "name": "ExternalP3",
+      "expression": "CalExternalP3"
+    },
+    {
+      "name": "WipP3",
+      "expression": "CalWipP3"
+    },
+    {
+      "name": "ArrivedP4",
+      "expression": "CalArrivedP4"
+    },
+    {
+      "name": "ExternalP4",
+      "expression": "CalExternalP4"
+    },
+    {
+      "name": "WipP4",
+      "expression": "CalWipP4"
+    },
+    {
+      "name": "M2AdmittedP1",
+      "expression": "CalM2AdmittedP1"
+    },
+    {
+      "name": "M2AdmittedWaitSumP1",
+      "expression": "CalM2AdmittedWaitSumP1"
+    },
+    {
+      "name": "M2CensoredWaitSumP1",
+      "expression": "CalM2CensoredWaitSumP1"
+    },
+    {
+      "name": "M2AdmittedP3",
+      "expression": "CalM2AdmittedP3"
+    },
+    {
+      "name": "M2AdmittedWaitSumP3",
+      "expression": "CalM2AdmittedWaitSumP3"
+    },
+    {
+      "name": "M2CensoredWaitSumP3",
+      "expression": "CalM2CensoredWaitSumP3"
+    },
+    {
+      "name": "DispatchN1",
+      "expression": "CalDispatchN1"
+    },
+    {
+      "name": "CensoredN1",
+      "expression": "CalCensoredN1"
+    },
+    {
+      "name": "CensoredSum1",
+      "expression": "CalCensoredSum1"
+    },
+    {
+      "name": "DispatchN2",
+      "expression": "CalDispatchN2"
+    },
+    {
+      "name": "CensoredN2",
+      "expression": "CalCensoredN2"
+    },
+    {
+      "name": "CensoredSum2",
+      "expression": "CalCensoredSum2"
+    },
+    {
+      "name": "DispatchN3",
+      "expression": "CalDispatchN3"
+    },
+    {
+      "name": "CensoredN3",
+      "expression": "CalCensoredN3"
+    },
+    {
+      "name": "CensoredSum3",
+      "expression": "CalCensoredSum3"
+    },
+    {
+      "name": "DispatchN4",
+      "expression": "CalDispatchN4"
+    },
+    {
+      "name": "CensoredN4",
+      "expression": "CalCensoredN4"
+    },
+    {
+      "name": "CensoredSum4",
+      "expression": "CalCensoredSum4"
+    },
+    {
+      "name": "DispatchN5",
+      "expression": "CalDispatchN5"
+    },
+    {
+      "name": "CensoredN5",
+      "expression": "CalCensoredN5"
+    },
+    {
+      "name": "CensoredSum5",
+      "expression": "CalCensoredSum5"
+    }
+  ],
+  "scenarios": [
+    {
+      "name": "A_FIFO",
+      "controls": {
+        "HorizonMin": "2400",
+        "ArrivalMeanMin": "10",
+        "BufferCap": "50",
+        "SetupMin": "15",
+        "CV": "0.1",
+        "MTBFMin": "6000",
+        "MTTRMin": "240",
+        "FailOn": "1",
+        "Policy": "0",
+        "AgeMin": "120",
+        "AddM4": "0",
+        "CostHour": "100",
+        "InvestmentPerMachine": "500000",
+        "NowMin": "60 * Run.TimeNow",
+        "M2Quota": "0",
+        "CalendarMode": "1",
+        "CalendarReplay": "0"
+      },
+      "replications": 3
+    },
+    {
+      "name": "B_QuotaFamily",
+      "controls": {
+        "HorizonMin": "2400",
+        "ArrivalMeanMin": "10",
+        "BufferCap": "50",
+        "SetupMin": "15",
+        "CV": "0.1",
+        "MTBFMin": "6000",
+        "MTTRMin": "240",
+        "FailOn": "1",
+        "Policy": "1",
+        "AgeMin": "120",
+        "AddM4": "0",
+        "CostHour": "100",
+        "InvestmentPerMachine": "500000",
+        "NowMin": "60 * Run.TimeNow",
+        "M2Quota": "1",
+        "CalendarMode": "1",
+        "CalendarReplay": "0"
+      },
+      "replications": 3
+    },
+    {
+      "name": "C_QuotaFamilyAddM4",
+      "controls": {
+        "HorizonMin": "2400",
+        "ArrivalMeanMin": "10",
+        "BufferCap": "50",
+        "SetupMin": "15",
+        "CV": "0.1",
+        "MTBFMin": "6000",
+        "MTTRMin": "240",
+        "FailOn": "1",
+        "Policy": "1",
+        "AgeMin": "120",
+        "AddM4": "1",
+        "CostHour": "100",
+        "InvestmentPerMachine": "500000",
+        "NowMin": "60 * Run.TimeNow",
+        "M2Quota": "1",
+        "CalendarMode": "1",
+        "CalendarReplay": "0"
+      },
+      "replications": 3
+    }
+  ]
+}
